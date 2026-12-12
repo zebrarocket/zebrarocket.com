@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="hosted" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Zebra Rocket Hangman: guess the word before the drawing is finished. 26 modes, a daily puzzle, an adventure, AI opponents and meanings for every word." />
+    <title>Zebra Rocket Hangman</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="Hangman" />
+    <link rel="stylesheet" href="app.css" />
+    <script>
+      // The iPhone app draws under the notch and the home bar; styles.css keeps the page clear of them.
+      if (location.protocol === 'capacitor:') document.querySelector('meta[name=viewport]').content += ', viewport-fit=cover';
+    </script>
+    <script>
+      // Apply the saved theme before the first paint so the page never flashes the wrong colours.
+      (function () {
+        var root = document.documentElement;
+        try {
+          var s = JSON.parse(localStorage.getItem('hangman.v1.settings') || '{}');
+          // Same rules as src/common-theme/themes.ts: old 'light'/'dark' become the classic themes.
+          var ids = ['classic-light', 'paper-white', 'mint-fresh', 'sky-blue', 'classic-dark', 'midnight-navy', 'plum-charcoal', 'forest-night'];
+          var theme = s.theme === 'light' ? 'classic-light' : s.theme === 'dark' ? 'classic-dark' : s.theme;
+          if (theme === 'system') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'classic-dark' : 'classic-light';
+          if (ids.indexOf(theme) < 0) theme = 'classic-light';
+          root.dataset.palette = theme;
+          root.dataset.theme = ids.indexOf(theme) >= 4 ? 'dark' : 'light';
+          root.dataset.motion = s.reduceMotion ? 'reduced' : 'full';
+        } catch (e) {
+          root.dataset.palette = 'classic-light';
+          root.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Hangman needs JavaScript to run.</noscript>
+    <script src="app.js"></script>
+  </body>
+</html>
