@@ -7,47 +7,51 @@
 <meta name="description" content="How Zebra Rocket Chess handles your information.">
 <link rel="canonical" href="https://zebrarocket.com/chess/privacy/">
 <link rel="icon" href="../../logo.svg" type="image/svg+xml">
+<script>(d=>{d.classList.add('js');try{const t=localStorage.getItem('zebra-rocket-theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch{}})(document.documentElement)</script>
 <link rel="stylesheet" href="../../style.css">
 </head>
-<body>
+<body data-app="chess">
 <header class="top">
-  <a class="brand" href="../../"><img src="../../logo.svg" alt="" width="36" height="36"><span>Zebra Rocket</span></a>
-  <nav><a href="../../#apps">Apps</a><a href="../../privacy/">Privacy</a><a href="../../support/">Support</a></nav>
+  <a class="brand" href="../../" aria-label="Zebra Rocket"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 184 184" class="logo" width="64" height="64" aria-hidden="true"><defs><path id="top-solid" d="M20 20H166L132 55H20Z"/><!-- one bar of the Z with its zebra slashes cut out; the bottom bar is the same, turned round --><path id="top-bar" fill-rule="evenodd" d="M20 20H166L132 55H20ZM38 20H50Q50 38 34 50Q42 34 38 20ZM62 55H74Q74 38 90 26Q84 40 62 55ZM100 20H112Q112 36 96 48Q104 34 100 20Z"/><path id="top-body" d="M0-84C17-60 25-26 25 3C25 21 22 35 18 46H-18C-22 35-25 21-25 3C-25-26-17-60 0-84Z"/><path id="top-fin" d="M22 4C34 14 40 30 39 54L17 42Z"/><path id="top-fire" d="M-14 50H14C15 65 8 74 0 86C-8 74-15 65-14 50Z"/><clipPath id="top-clip"><use href="#top-body"/></clipPath><mask id="top-gap" maskUnits="userSpaceOnUse" x="-4000" y="-200" width="8200" height="600"><rect x="-4000" y="-200" width="8200" height="600" fill="#fff"/><g transform="translate(101 99) rotate(45)" stroke="#000" stroke-width="11" stroke-linejoin="round"><g class="gap"><use href="#top-body"/><use href="#top-fin"/><use href="#top-fin" transform="scale(-1 1)"/><use href="#top-fire"/></g></g></mask></defs><!-- "solid" fills the slashes: at a small size they make the top bar look like a W. The big opening hides it. --><g class="bars" fill="currentColor" mask="url(#top-gap)"><g class="bar"><use href="#top-bar"/><use class="solid" href="#top-solid"/></g><g transform="rotate(180 100 100)"><g class="bar"><use href="#top-bar"/><use class="solid" href="#top-solid"/></g></g></g><g transform="translate(101 99) rotate(45)"><g class="ship"><g class="fire"><use href="#top-fire" fill="#ff5a1f"/><path d="M-7 50H7C8 59 4 64 0 70C-4 64-8 59-7 50Z" fill="#ffc02e"/></g><g fill="#ff5a1f"><use href="#top-fin"/><use href="#top-fin" transform="scale(-1 1)"/></g><use href="#top-body" fill="#fff"/><g clip-path="url(#top-clip)" fill="#15141b"><path d="M-30-90H30V-52Q0-42-30-52Z"/><path d="M30-41Q8-45-12-35Q8-37 30-31Z"/><path d="M-30 15Q-14 19-2 37Q-15 31-30 30Z"/><!-- the stripes in the middle make an upright R; the window is its hole --><path transform="rotate(-45) scale(.93)" d="M-18-27Q-6-24 4-25C15-25 20-18 20-9C20-2 16 4 9 6Q13 15 25 25Q8 22-2 7L-5 7Q-5 18-9 29Q-17 17-18-27Z"/></g><use href="#top-body" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle transform="rotate(-45)" cx="3" cy="-9.5" r="5.5" fill="#ff5a1f" stroke="#fff" stroke-width="3.5"/></g></g></svg><span class="name" aria-hidden="true"><b>ebra</b><b>ocket</b></span></a>
+  <div class="menu">
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav id="menu" aria-label="Main"><a href="../../">Home</a><a href="../../about/">About</a><a href="../../support/">Support</a><a href="../../privacy/">Privacy</a><a href="../../settings/">Settings</a></nav>
+  </div>
 </header>
 <main>
 
 <section class="prose">
 <p class="crumbs"><a href="../">Zebra Rocket Chess</a> › Privacy policy</p>
 <h1>Privacy policy: Zebra Rocket Chess</h1>
-<p class="small">Last updated 12 December 2026</p>
+<p class="small">Last updated 13 December 2026</p>
 
 <h2>Who we are</h2>
 <p>Zebra Rocket Chess is made by Zebra Rocket, a small Australian app maker (Zebra Rocket is a registered business name). Questions about privacy: <a href="mailto:privacy@zebrarocket.com">privacy@zebrarocket.com</a>.</p>
 
 <h2>In short</h2>
-<ul><li>Everything you add stays on your device. Nothing is sent to us or anyone else.</li><li>The camera is used only when you choose Chess Vision or real-board play, and the pictures never leave your device.</li><li>No account, no ads, no tracking.</li></ul>
+<ul><li>Everything you add stays on your device. Only if you choose to sign in, a locked copy that we cannot read is kept in your account.</li><li>The camera is used only when you choose Scan a board or real-board play, and the pictures never leave your device.</li><li>No account needed, no ads, no tracking.</li></ul>
 
 <h2>Information the app keeps</h2>
 <ul><li>Your games, settings, puzzle progress and statistics, kept in the app's storage on your device.</li></ul>
 
 <h2>Information sent over the internet</h2>
-<p>The app connects to the internet only for the following:</p><ul><li>Nothing during normal use: the puzzles come with the app. A puzzle's &quot;view on Lichess&quot; link opens lichess.org in your browser only when you tap it.</li></ul><p>These requests carry what is needed for them (for example the word or picture being fetched) and, as with any internet request, your device's IP address. They carry no account, name or tracking identifier from us.</p>
+<p>The app connects to the internet only for the following:</p><ul><li>Nothing during normal use: the puzzles come with the app. A puzzle's &quot;view on Lichess&quot; link opens lichess.org in your browser only when you tap it.</li><li>Only if you sign in: locked copies of what the app saves go to our account server.</li></ul><p>These requests carry what is needed for them (for example the word or picture being fetched) and, as with any internet request, your device's IP address. Only what goes to the account server is tied to your account; nothing carries a tracking identifier.</p>
 
 <h2>Device permissions</h2>
 <p>The app asks for these permissions only when you use the feature that needs them. You can refuse or withdraw any of them in your phone's or browser's settings; only that feature stops working.</p>
-<ul><li><strong>Camera</strong>: to read a board from a photo (Chess Vision) or follow a real board while you play. Pictures are processed on your device and are not saved or sent anywhere. The positions read from them are listed under Recent scans in the app until you clear the list.</li></ul>
+<ul><li><strong>Camera</strong>: to read a board from a photo (Scan a board) or follow a real board while you play. Pictures are processed on your device and are not saved or sent anywhere. The positions read from them are listed under Recent scans in the app until you clear the list.</li></ul>
 
 <h2>Accounts, advertising and analytics</h2>
-<p>The app has no sign-in or user accounts with us. It shows no advertising, and it contains no analytics, tracking or crash-reporting services. We do not sell, rent or share your information.</p>
+<p><strong>Signing in is not switched on yet; it is coming later.</strong> Until then there are no accounts, and nothing you do in an app is sent to us. You do not need an account to use the app. A Zebra Rocket account is free and optional, and needs no email address or phone number. Signing in keeps what you do in the app the same on all your devices. It is locked on your device before it is sent, so we cannot read it. <a href="../../account/">What an account keeps</a> It shows no advertising, and it contains no analytics, tracking or crash-reporting services. We do not sell, rent or share your information.</p>
 
 <h2>More details</h2>
 <ul><li>Wi-Fi play and coaching rooms run on your own computer and are switched off each time it starts. Players on your home network join with a private link; nothing goes to the internet.</li><li>Games, positions and backup files you share or save go only where you send them. A backup file holds all your data from the app, so keep it somewhere safe.</li><li>Puzzles are from the Lichess puzzle database (lichess.org), released under CC0.</li></ul>
 
 <h2>Children</h2>
-<p>The app is for a general audience and is not directed at children. It collects no personal information from anyone, children included.</p>
+<p>The app is for a general audience and is not directed at children. Without an account it collects no personal information from anyone, children included.</p>
 
 <h2>Keeping and deleting your information</h2>
-<p>Your information stays on your device until you delete it in the app, clear the app's data or uninstall the app. In a web browser, clearing the site's data removes it.</p>
+<p>Your information stays on your device until you delete it in the app, clear the app's data or uninstall the app. In a web browser, clearing the site's data removes it. If you sign in, the locked copy in your account follows what you delete in the app, and all of it goes when you delete the account (in the account window of any app).</p>
 
 <h2>Security</h2>
 <p>Your information stays under your control on your own device. Keep your device locked and up to date, and keep any backup files you export somewhere safe.</p>
@@ -61,7 +65,8 @@
 </main>
 <footer>
   <p>© 2026 Zebra Rocket · Australia</p>
-  <p><a href="../../privacy/">Privacy</a> · <a href="../../support/">Support</a> · <a href="mailto:support@zebrarocket.com">support@zebrarocket.com</a></p>
+  <p><a href="../../about/">About</a> · <a href="../../support/">Support</a> · <a href="../../privacy/">Privacy</a> · <a href="../../settings/">Settings</a> · <a href="mailto:support@zebrarocket.com">support@zebrarocket.com</a></p>
 </footer>
+<script src="../../site.js"></script>
 </body>
 </html>

@@ -7,131 +7,385 @@
 <meta name="description" content="Simple apps for everyday life, learning and play.">
 <link rel="canonical" href="https://zebrarocket.com/">
 <link rel="icon" href="./logo.svg" type="image/svg+xml">
+<script>(d=>{d.classList.add('js');try{const t=localStorage.getItem('zebra-rocket-theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch{}})(document.documentElement)</script>
 <link rel="stylesheet" href="./style.css">
+<script>(()=>{let off=false;try{off=localStorage.getItem('zebra-rocket-opening')==='off'}catch{}const ask=location.search==='?opening';if(ask)history.replaceState(history.state,'','./');if(Element.prototype.animate&&(ask||!off&&!location.hash&&(performance.getEntriesByType('navigation')[0]||{}).type!=='back_forward'&&!document.referrer.startsWith(location.origin+'/')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');setTimeout(()=>document.documentElement.classList.remove('intro'),8000)}})()</script>
 </head>
-<body>
+<body class="home">
 <header class="top">
-  <a class="brand" href="./"><img src="./logo.svg" alt="" width="36" height="36"><span>Zebra Rocket</span></a>
-  <nav><a href="./#apps">Apps</a><a href="./privacy/">Privacy</a><a href="./support/">Support</a></nav>
+  <a class="brand" href="./" aria-label="Zebra Rocket"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 184 184" class="logo" width="64" height="64" aria-hidden="true"><defs><path id="top-solid" d="M20 20H166L132 55H20Z"/><!-- one bar of the Z with its zebra slashes cut out; the bottom bar is the same, turned round --><path id="top-bar" fill-rule="evenodd" d="M20 20H166L132 55H20ZM38 20H50Q50 38 34 50Q42 34 38 20ZM62 55H74Q74 38 90 26Q84 40 62 55ZM100 20H112Q112 36 96 48Q104 34 100 20Z"/><path id="top-body" d="M0-84C17-60 25-26 25 3C25 21 22 35 18 46H-18C-22 35-25 21-25 3C-25-26-17-60 0-84Z"/><path id="top-fin" d="M22 4C34 14 40 30 39 54L17 42Z"/><path id="top-fire" d="M-14 50H14C15 65 8 74 0 86C-8 74-15 65-14 50Z"/><clipPath id="top-clip"><use href="#top-body"/></clipPath><mask id="top-gap" maskUnits="userSpaceOnUse" x="-4000" y="-200" width="8200" height="600"><rect x="-4000" y="-200" width="8200" height="600" fill="#fff"/><g transform="translate(101 99) rotate(45)" stroke="#000" stroke-width="11" stroke-linejoin="round"><g class="gap"><use href="#top-body"/><use href="#top-fin"/><use href="#top-fin" transform="scale(-1 1)"/><use href="#top-fire"/></g></g></mask></defs><!-- "solid" fills the slashes: at a small size they make the top bar look like a W. The big opening hides it. --><g class="bars" fill="currentColor" mask="url(#top-gap)"><g class="bar"><use href="#top-bar"/><use class="solid" href="#top-solid"/></g><g transform="rotate(180 100 100)"><g class="bar"><use href="#top-bar"/><use class="solid" href="#top-solid"/></g></g></g><g transform="translate(101 99) rotate(45)"><g class="ship"><g class="fire"><use href="#top-fire" fill="#ff5a1f"/><path d="M-7 50H7C8 59 4 64 0 70C-4 64-8 59-7 50Z" fill="#ffc02e"/></g><g fill="#ff5a1f"><use href="#top-fin"/><use href="#top-fin" transform="scale(-1 1)"/></g><use href="#top-body" fill="#fff"/><g clip-path="url(#top-clip)" fill="#15141b"><path d="M-30-90H30V-52Q0-42-30-52Z"/><path d="M30-41Q8-45-12-35Q8-37 30-31Z"/><path d="M-30 15Q-14 19-2 37Q-15 31-30 30Z"/><!-- the stripes in the middle make an upright R; the window is its hole --><path transform="rotate(-45) scale(.93)" d="M-18-27Q-6-24 4-25C15-25 20-18 20-9C20-2 16 4 9 6Q13 15 25 25Q8 22-2 7L-5 7Q-5 18-9 29Q-17 17-18-27Z"/></g><use href="#top-body" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle transform="rotate(-45)" cx="3" cy="-9.5" r="5.5" fill="#ff5a1f" stroke="#fff" stroke-width="3.5"/></g></g></svg><span class="name" aria-hidden="true"><b>ebra</b><b>ocket</b></span></a>
+  <div class="menu">
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav id="menu" aria-label="Main"><a href="./" aria-current="page">Home</a><a href="./about/">About</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a href="./settings/">Settings</a></nav>
+  </div>
 </header>
 <main>
 
 <section class="hero">
-  <img src="logo.svg" alt="" width="96" height="96">
-  <h1>Zebra Rocket</h1>
-  <p class="lead">Simple apps for everyday life, learning and play.</p>
-  <p class="small">No ads, no tracking, and your information stays on your own devices.</p>
+  <svg class="stripes" viewBox="0 0 1000 600" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><path d="M1000 10Q700 0 470 90Q740 60 1000 95ZM1000 150Q640 130 380 260Q700 200 1000 235ZM1000 290Q700 280 500 380Q760 340 1000 375ZM1000 430Q620 410 340 540Q700 480 1000 515ZM1000 565Q760 560 600 620H1000Z"/></svg>
+  <div class="hero-in">
+    <h1>Simple apps for everyday life, learning and play.</h1>
+    <p>No ads and no tracking. What you make stays on your own device unless you choose to share it or sign in.</p>
+    <div class="buttons"><a class="btn primary" id="last-app" href="chess/play/">Go to Chess</a></div>
+  </div>
 </section>
 <section id="apps">
+<section class="favourites" id="favourites" aria-labelledby="fav">
+<h2 id="fav">Favourites</h2>
+<p class="fav-empty">No favourites yet. Open a section below and tap the star on an app to keep it here.</p>
+<div class="grid" id="fav-apps"></div>
+</section>
+<h2 id="all-apps">Sections</h2>
+<div class="grid sections">
 
-<h2 class="cat">Games</h2>
+<button class="card section" type="button" aria-expanded="false" aria-controls="games">
+  <img src="sections/games.svg" alt="" width="64" height="64">
+  <span class="card-text"><strong>Games</strong><span>Board, word, drawing and guessing games to play alone or together.</span><em>8 apps</em></span>
+  <svg class="chevron" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="panel" id="games" role="region" aria-label="Games">
+<h3>Games</h3>
 <div class="grid">
-  <a class="card" href="chess/">
-    <img src="icons/kubaar-chess.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Chess</strong><span>Play, learn and solve chess with a friendly engine and 110,000 puzzles.</span></span>
-  </a>
-  <a class="card" href="face-reveal/">
-    <img src="icons/face-reveal.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Face Reveal</strong><span>A famous face is revealed bit by bit. Name them as early as you can.</span></span>
-  </a>
-  <a class="card" href="sudoku/">
-    <img src="icons/sudoku.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Sudoku</strong><span>Sudoku that teaches you to solve, not just to guess.</span></span>
-  </a>
-  <a class="card" href="hangman/">
-    <img src="icons/hangman.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Hangman</strong><span>The classic word game with 26 modes, a daily mystery and a story adventure.</span></span>
-  </a>
-  <a class="card" href="charades/">
-    <img src="icons/charades.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Charades</strong><span>The party game for the whole group, with an AI that can act and guess.</span></span>
-  </a>
-  <a class="card" href="drawverse/">
-    <img src="icons/drawverse.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>DrawVerse</strong><span>Draw and guess against AI players or friends on your Wi-Fi.</span></span>
-  </a>
-  <a class="card" href="mystery-masters/">
-    <img src="icons/mystery-masters.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Mystery Masters</strong><span>Ask yes-or-no questions and be first to name the secret character.</span></span>
-  </a>
-  <a class="card" href="mystery-mind/">
-    <img src="icons/mystery-mind.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Mystery Mind</strong><span>Twenty Questions against an AI that runs right on your device.</span></span>
-  </a>
-  <a class="card" href="emoji-quest/">
-    <img src="icons/emoji-quest.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Emoji Quest</strong><span>Guess the movie, place or saying from emoji, words and pictures.</span></span>
-  </a>
+  <div class="app" data-app="chess">
+    <a class="card" href="chess/play/">
+      <img src="icons/chess.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Chess</strong><span>Play, learn and solve chess with a friendly engine and 110,000 puzzles.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Chess: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="sudoku">
+    <a class="card" href="sudoku/play/">
+      <img src="icons/sudoku.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Sudoku</strong><span>Sudoku that teaches you to solve, not just to guess.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Sudoku: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="hangman">
+    <a class="card" href="hangman/play/">
+      <img src="icons/hangman.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Hangman</strong><span>The classic word game with 26 modes, a daily mystery and a story adventure.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Hangman: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="charades">
+    <a class="card" href="charades/play/">
+      <img src="icons/charades.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Charades</strong><span>The party game for the whole group, with an AI that can act and guess.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Charades: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="drawverse">
+    <a class="card" href="drawverse/play/">
+      <img src="icons/drawverse.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>DrawVerse</strong><span>Draw and guess against AI players or friends on your Wi-Fi.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="DrawVerse: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="mystery-masters">
+    <a class="card" href="mystery-masters/play/">
+      <img src="icons/mystery-masters.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Mystery Masters</strong><span>Ask yes-or-no questions and be first to name the secret character.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Mystery Masters: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="mystery-mind">
+    <a class="card" href="mystery-mind/play/">
+      <img src="icons/mystery-mind.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Mystery Mind</strong><span>Twenty Questions against an AI that runs right on your device.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Mystery Mind: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="emoji-quest">
+    <a class="card" href="emoji-quest/play/">
+      <img src="icons/emoji-quest.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Emoji Quest</strong><span>Guess the movie, place or saying from emoji, words and pictures.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Emoji Quest: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+</div>
 </div>
 
-<h2 class="cat">Learning</h2>
+<button class="card section" type="button" aria-expanded="false" aria-controls="learning">
+  <img src="sections/learning.svg" alt="" width="64" height="64">
+  <span class="card-text"><strong>Learning</strong><span>Maths, books and words, at your own pace.</span><em>3 apps</em></span>
+  <svg class="chevron" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="panel" id="learning" role="region" aria-label="Learning">
+<h3>Learning</h3>
 <div class="grid">
-  <a class="card" href="mathverse/">
-    <img src="icons/mathverse.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>MathVerse</strong><span>Maths from counting to calculus, with a patient tutor, games and puzzles.</span></span>
-  </a>
-  <a class="card" href="book-atlas/">
-    <img src="icons/book-atlas.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Book Atlas</strong><span>Discover books from around the world and keep your reading life in one place.</span></span>
-  </a>
-  <a class="card" href="dictionary/">
-    <img src="icons/dictionary.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Dictionary</strong><span>An English dictionary and thesaurus that works offline, with word games.</span></span>
-  </a>
+  <div class="app" data-app="mathverse">
+    <a class="card" href="mathverse/play/">
+      <img src="icons/mathverse.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>MathVerse</strong><span>Maths from counting to calculus, with a patient tutor, games and puzzles.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="MathVerse: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="book-atlas">
+    <a class="card" href="book-atlas/play/">
+      <img src="icons/book-atlas.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Book Atlas</strong><span>Discover books from around the world and keep your reading life in one place.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Book Atlas: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="dictionary">
+    <a class="card" href="dictionary/play/">
+      <img src="icons/dictionary.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Dictionary</strong><span>An English dictionary and thesaurus that works offline, with word games.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Dictionary: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+</div>
 </div>
 
-<h2 class="cat">Everyday</h2>
+<button class="card section" type="button" aria-expanded="false" aria-controls="everyday">
+  <img src="sections/everyday.svg" alt="" width="64" height="64">
+  <span class="card-text"><strong>Everyday</strong><span>Tasks, notes, time capsules and what is happening near you.</span><em>4 apps</em></span>
+  <svg class="chevron" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="panel" id="everyday" role="region" aria-label="Everyday">
+<h3>Everyday</h3>
 <div class="grid">
-  <a class="card" href="postcode/">
-    <img src="icons/postcode.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Post Code</strong><span>Local alerts you control: your suburb, your street, your commute.</span></span>
-  </a>
-  <a class="card" href="todo/">
-    <img src="icons/todo.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>ToDo</strong><span>Type tasks in plain words and let your day plan itself.</span></span>
-  </a>
-  <a class="card" href="notes/">
-    <img src="icons/notes.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Notes</strong><span>Notes, journal, tasks and voice memos, kept on your device.</span></span>
-  </a>
-  <a class="card" href="timevault/">
-    <img src="icons/timevault.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>TimeVault</strong><span>Messages and time capsules that stay sealed until the moment you choose.</span></span>
-  </a>
+  <div class="app" data-app="postcode">
+    <a class="card" href="postcode/">
+      <img src="icons/postcode.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Post Code</strong><span>Local alerts you control: your suburb, your street, your commute.</span></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Post Code: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="todo">
+    <a class="card" href="todo/play/">
+      <img src="icons/todo.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>ToDo</strong><span>Type tasks in plain words and let your day plan itself.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="ToDo: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="notes">
+    <a class="card" href="notes/play/">
+      <img src="icons/notes.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Notes</strong><span>Notes, journal, tasks and voice memos, on your own devices.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Notes: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="timevault">
+    <a class="card" href="timevault/play/">
+      <img src="icons/timevault.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>TimeVault</strong><span>Special cards, messages and time capsules that open at the right moment.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="TimeVault: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+</div>
 </div>
 
-<h2 class="cat">Tools</h2>
+<button class="card section" type="button" aria-expanded="false" aria-controls="tools">
+  <img src="sections/tools.svg" alt="" width="64" height="64">
+  <span class="card-text"><strong>Tools</strong><span>Scan, convert and look after codes, documents and files.</span><em>4 apps</em></span>
+  <svg class="chevron" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="panel" id="tools" role="region" aria-label="Tools">
+<h3>Tools</h3>
 <div class="grid">
-  <a class="card" href="qr-atlas/">
-    <img src="icons/qr-atlas.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>QR Atlas</strong><span>Scan any QR code or barcode and check links before you open them.</span></span>
-  </a>
-  <a class="card" href="scanner-atlas/">
-    <img src="icons/scanner-atlas.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Scanner Atlas</strong><span>Scan, clean up, protect and share documents, all on your device.</span></span>
-  </a>
-  <a class="card" href="file-manager/">
-    <img src="icons/file-manager.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>File Manager</strong><span>A fast, safe file manager for your Windows PC, with trash and undo.</span></span>
-  </a>
-  <a class="card" href="file-converter/">
-    <img src="icons/file-converter.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>File Converter</strong><span>Convert documents, spreadsheets and data files on your PC, and check the result.</span></span>
-  </a>
+  <div class="app" data-app="qr-atlas">
+    <a class="card" href="qr-atlas/play/">
+      <img src="icons/qr-atlas.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>QR Atlas</strong><span>Scan any QR code or barcode and check links before you open them.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="QR Atlas: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="scanner-atlas">
+    <a class="card" href="scanner-atlas/play/">
+      <img src="icons/scanner-atlas.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Scanner Atlas</strong><span>Scan, clean up, protect and share documents, all on your device.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Scanner Atlas: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="file-manager">
+    <a class="card" href="file-manager/">
+      <img src="icons/file-manager.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>File Manager</strong><span>A fast, safe file manager for your Windows PC, with trash and undo.</span></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="File Manager: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+  <div class="app" data-app="file-converter">
+    <a class="card" href="file-converter/play/">
+      <img src="icons/file-converter.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>File Converter</strong><span>Convert documents, spreadsheets and data files in your browser, and check the result.</span><em>Play now</em></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="File Converter: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+</div>
 </div>
 
-<h2 class="cat">Business</h2>
+<button class="card section" type="button" aria-expanded="false" aria-controls="business">
+  <img src="sections/business.svg" alt="" width="64" height="64">
+  <span class="card-text"><strong>Business</strong><span>Help with running a small business.</span><em>1 app</em></span>
+  <svg class="chevron" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="panel" id="business" role="region" aria-label="Business">
+<h3>Business</h3>
 <div class="grid">
-  <a class="card" href="appointments/">
-    <img src="icons/appointment.svg" alt="" width="56" height="56">
-    <span class="card-text"><strong>Appointments</strong><span>Booking software for clinics, studios and salons, run on your own PC.</span></span>
-  </a>
+  <div class="app" data-app="appointments">
+    <a class="card" href="appointments/">
+      <img src="icons/appointment.svg" alt="" width="64" height="64">
+      <span class="card-text"><strong>Appointments</strong><span>Booking software for clinics, studios and salons, run on your own PC.</span></span>
+    </a>
+    <button class="star" type="button" aria-pressed="false" aria-label="Appointments: favourite" title="Add to favourites"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.300 1.100 6.100-5.400-3-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg></button>
+  </div>
+</div>
+</div>
 </div>
 </section>
 </main>
 <footer>
   <p>© 2026 Zebra Rocket · Australia</p>
-  <p><a href="./privacy/">Privacy</a> · <a href="./support/">Support</a> · <a href="mailto:support@zebrarocket.com">support@zebrarocket.com</a></p>
+  <p><a href="./about/">About</a> · <a href="./support/">Support</a> · <a href="./privacy/">Privacy</a> · <a href="./settings/">Settings</a> · <a href="mailto:support@zebrarocket.com">support@zebrarocket.com</a></p>
 </footer>
+<script src="./site.js"></script>
+<div class="intro-bg"></div>
+<script>
+// The home page: favourites and the sections that open. build.cjs puts this file into the page.
+(() => {
+  const KEY = 'zebra-rocket-favourites'; // kept in this browser only
+  const all = (s, from = document) => [...from.querySelectorAll(s)];
+  const apps = new Map(all('.panel .app').map((el) => [el.dataset.app, el]));
+  const shelf = document.getElementById('fav-apps'), empty = document.querySelector('.fav-empty');
+
+  let favourites = [];
+  const load = () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY));
+      favourites = Array.isArray(saved) ? [...new Set(saved)].filter((s) => apps.has(s)) : [];
+    } catch { /* storage blocked or unreadable: keep what this page has */ }
+  };
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(favourites)); } catch { /* lasts until the page closes */ } };
+
+  const show = () => {
+    shelf.replaceChildren(...favourites.map((s) => apps.get(s).cloneNode(true)));
+    empty.hidden = favourites.length > 0;
+    for (const el of all('.app')) {
+      const on = favourites.includes(el.dataset.app), star = el.querySelector('.star');
+      star.setAttribute('aria-pressed', on);
+      star.title = on ? 'Remove from favourites' : 'Add to favourites';
+    }
+  };
+
+  // The thing just pressed stays where it is on the screen when something above it opens or closes.
+  const steady = (el, change) => {
+    const before = el.getBoundingClientRect().top;
+    change();
+    if (el.isConnected) scrollBy({ top: el.getBoundingClientRect().top - before, behavior: 'instant' });
+  };
+
+  document.getElementById('apps').addEventListener('click', (e) => {
+    const star = e.target.closest('.star');
+    if (!star) return;
+    const slug = star.closest('.app').dataset.app;
+    const inShelf = shelf.contains(star), at = favourites.indexOf(slug);
+    load(); // another tab may have changed the list
+    favourites = favourites.includes(slug) ? favourites.filter((s) => s !== slug) : [...favourites, slug];
+    save();
+    steady(star, show);
+    // Removed from the favourites themselves: its star is gone, so move on to the next one.
+    if (inShelf) (all('.star', shelf)[Math.min(at, favourites.length - 1)] || document.querySelector('.section')).focus({ preventScroll: true });
+  });
+  addEventListener('storage', (e) => { if (e.key === KEY || e.key === null) { favourites = []; load(); show(); } });
+
+  // One section open at a time. The choice is kept with this page in the browser's history, so
+  // coming back from an app finds the same section open.
+  const sections = all('.section');
+  const open = (id) => {
+    for (const b of sections) {
+      const on = b.getAttribute('aria-controls') === id;
+      b.setAttribute('aria-expanded', on);
+      document.getElementById(b.getAttribute('aria-controls')).classList.toggle('open', on);
+    }
+  };
+  for (const b of sections) b.addEventListener('click', () => {
+    const id = b.getAttribute('aria-expanded') === 'true' ? null : b.getAttribute('aria-controls');
+    steady(b, () => open(id));
+    history.replaceState({ open: id }, '');
+  });
+  const fromLink = () => sections.some((b) => '#' + b.getAttribute('aria-controls') === location.hash) && location.hash.slice(1);
+  addEventListener('hashchange', () => { if (fromLink()) { open(fromLink()); document.getElementById(fromLink()).scrollIntoView(); } });
+
+  // The orange button: the app the visitor was just in, or else the one build.cjs put there.
+  const lastApp = () => {
+    let el;
+    try { el = apps.get(sessionStorage.getItem('zebra-rocket-last-app')); } catch { /* storage blocked */ }
+    const button = document.getElementById('last-app');
+    if (!el || !button) return;
+    button.href = el.querySelector('.card').href;
+    button.textContent = 'Go to ' + el.querySelector('strong').textContent;
+  };
+  addEventListener('pageshow', lastApp); // also when Back brings this page back as it was
+  lastApp();
+
+  load();
+  show();
+  open((history.state && history.state.open) || fromLink() || null);
+})();
+
+// The opening of the home page: the name is put together part by part on the whole screen, then
+// fades away and the page shows. build.cjs puts this file into the page.
+// The <head> script has already added the class "intro" when the opening should play.
+(() => {
+  const root = document.documentElement;
+  if (!root.classList.contains('intro')) return;
+  const $ = (s) => document.querySelector(s);
+  const brand = $('.brand'), svg = brand.querySelector('.logo');
+  const running = [];
+  // "both": a part that has finished stays as it ended until everything is done. Without it the
+  // black screen would come back for a moment after fading.
+  const play = (el, frames, delay, duration, easing = 'cubic-bezier(.2,.8,.2,1)') => {
+    const a = el.animate(frames, { delay, duration, easing, fill: 'both' });
+    running.push(a);
+    return a;
+  };
+
+  // The whole name (the logo and its letters) fills the screen, in the middle.
+  const r = svg.getBoundingClientRect(), b = brand.getBoundingClientRect();
+  const words = [...document.querySelectorAll('.brand b')];
+  const right = Math.max(...words.map((x) => x.getBoundingClientRect().right));
+  const w = root.clientWidth, h = window.innerHeight;
+  const size = Math.min(w * 0.88 / (right - r.left), h * 0.8 / r.height);
+  const cx = (r.left + right) / 2, cy = r.top + r.height / 2;
+  brand.style.transformOrigin = `${cx - b.left}px ${cy - b.top}px`;
+
+  // One after the other: top bar, bottom bar, rocket, "ebra", "ocket"; a moment to read it; gone.
+  const TOP = 50, BOTTOM = 380, ROCKET = 720, WORDS = 1220, GO = 2100;
+  const away = Math.max(w, h) / (size * r.width / 184); // from outside the screen, in the logo's own units
+  const [top, bottom] = svg.querySelectorAll('.bar');
+  // The bottom bar is turned half round, so its left is the right of the screen.
+  const fromSide = [{ transform: `translateX(${-away}px)` }, { transform: 'none' }];
+  play(top, fromSide, TOP, 450);
+  play(bottom, fromSide, BOTTOM, 450);
+  // The rocket points up and to the right, so "down" for it is the bottom left corner.
+  for (const part of svg.querySelectorAll('.ship, .gap')) play(part, [{ transform: `translateY(${away}px)` }, { transform: 'none' }], ROCKET, 600);
+  running.push(svg.querySelector('.fire').animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(1.35)' }], { duration: 110, direction: 'alternate', iterations: 24 }));
+  words.forEach((word, i) =>
+    play(word, [{ transform: 'translateX(-60%)', opacity: 0 }, { transform: 'none', opacity: 1 }], WORDS + i * 180, 350));
+
+  // The name stays in the middle until it fades away; then it is simply there in the header.
+  const middle = `translate(${w / 2 - cx}px, ${h / 2 - cy}px)`;
+  play(brand, [
+    { transform: `${middle} scale(${size})`, opacity: 1 },
+    { transform: `${middle} scale(${size})`, opacity: 0, offset: 0.5 },
+    { transform: 'none', opacity: 0, offset: 0.5 },
+    { transform: 'none', opacity: 1 },
+  ], GO, 600, 'linear');
+  play($('.intro-bg'), [{ opacity: 1 }, { opacity: 0 }], GO + 280, 320, 'ease');
+  play($('.menu'), [{ opacity: 0 }, { opacity: 1 }], GO + 300, 300, 'ease');
+  play($('.hero-in'), [{ transform: 'translateY(30px)', opacity: 0 }, { transform: 'none', opacity: 1 }], GO + 300, 450);
+
+  const end = () => {
+    root.classList.remove('intro');
+    running.forEach((a) => a.cancel());
+    stop.forEach((e) => removeEventListener(e, end));
+  };
+  // Anyone in a hurry can skip it.
+  const stop = ['pointerdown', 'keydown', 'wheel', 'scroll', 'resize'];
+  stop.forEach((e) => addEventListener(e, end, { passive: true }));
+  Promise.all(running.map((a) => a.finished)).then(end, () => {});
+})();
+</script>
 </body>
 </html>

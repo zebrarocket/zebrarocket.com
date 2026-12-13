@@ -1,8 +1,8 @@
 // Offline play for the public web version. scripts/hosted.cjs fills in the cache name (it changes
 // with every build) and the file list. Only Hangman's own caches are touched: other Zebra Rocket
 // apps share this address.
-const CACHE = 'hangman-dd4242ec9ea1';
-const FILES = ["./","app.css","app.js","favicon.svg","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'hangman-674b5d4e70a3-c7541360';
+const FILES = ["./","app.css","app.js","favicon.svg","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest","words.js"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(

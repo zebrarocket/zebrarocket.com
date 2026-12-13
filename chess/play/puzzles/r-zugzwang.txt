@@ -1,0 +1,948 @@
+0OCd5	8/5p2/2k1p1p1/3rP2p/2K2P1P/3R2P1/8/8 w - -	d3d5 e6d5 c4d4	0	1	r-endgame
+1cBp8	8/4Kpk1/5R2/4P3/5r2/8/8/8 b - -	f4f6 e5f6 g7g6	0	1	r-endgame
+1GiMr	8/4p3/4p1p1/1pkrP1Pp/p1pR1P1P/P1P1K3/1P6/8 b - -	d5d4 c3d4 c5d5	0	1	r-endgame
+1ITyd	8/8/3p1K2/2k1r3/4PR2/8/8/8 w - -	f4f5 c5d4 f5e5 d6e5 f6f5	0	1	r-pin,r-endgame
+1Ytxz	8/8/4Kp2/5R2/4P1k1/8/8/5r2 b - -	f1f5 e4f5 g4g5 e6f7 g5f5	0	1	r-endgame
+2Xadq	8/8/8/2p3p1/2Pp1kP1/R3rP2/5K2/8 w - -	a3e3 d4e3 f2e2 f4g3 e2e3	0	1	r-endgame
+3apgJ	8/8/2Rrk3/p4p2/1p3P2/1P2K3/P7/8 w - -	c6d6 e6d6 e3d4	0	1	r-defence,r-endgame
+3m1vR	8/8/8/8/6p1/5pK1/2RrkP2/8 w - -	c2d2 e2d2 g3g4 d2e2 g4g3	0	1	r-endgame
+5bGsb	8/8/4kp2/4rRp1/1p1pP1K1/1P1P4/2P5/8 b - -	e5f5 e4f5 e6e5 g4f3 e5f5	0	1	r-endgame
+5HyFW	8/8/2k5/1p3p2/1P3P2/2KRr3/8/8 b - -	e3d3 c3d3 c6d5 d3e3 d5c4	0	1	r-endgame
+5Vs84	8/8/5kpK/6R1/7P/8/8/6r1 b - -	g1g5 h4g5 f6f5 h6h7 f5g5	0	1	r-endgame
+7h5zW	2R5/7p/4pk2/6p1/2p2rP1/2P1K2P/8/8 w - -	c8f8 f6e5 f8f4 g5f4 e3f3 e5f6 f3f4	0	1	r-endgame
+7kjEg	8/6p1/3k4/3P1p2/5Pp1/1r1RK1P1/8/8 b - -	b3d3 e3d3 d6d5	0	1	r-endgame
+80JLV	8/6p1/7k/6Rp/7P/5PK1/8/7r b - -	h1g1 g3f4 g1g5 h4g5 h6g6	0	1	r-endgame
+8kRT1	8/8/5k2/6p1/p5Pp/P1K1R2P/1r6/8 b - -	b2b3 c3d4 b3e3 d4e3 f6e5	0	1	r-defence,r-endgame
+AkyiX	8/8/p2rk1p1/1p3p2/1P1R1P1P/P2K4/8/8 w - -	d4d6 e6d6 d3d4	0	1	r-defence,r-endgame
+aqAr3	8/6R1/8/7p/6r1/5KPk/8/8 w - -	g7g4 h5g4 f3f4 h3g2 f4g4	0	1	r-endgame
+asx2Y	8/3k4/4p3/3rP3/1p1pK3/1P1R4/8/8 w - -	d3d4 d5d4 e4d4 d7c6 d4c4	0	1	r-endgame
+aVtqX	8/8/5p2/4kP2/8/r4RK1/8/8 b - -	a3f3 g3f3 e5f5	0	1	r-endgame
+AxBab	8/8/4p1p1/8/1pk2PP1/3p4/P1rR4/1K6 w - -	d2c2 d3c2 b1c2	0	1	r-endgame
+ayn73	8/8/2rk1p2/1pR2Pp1/1P1K2P1/8/8/8 b - -	c6c5 b4c5 d6c6	0	1	r-endgame
+AzDT7	8/8/8/6R1/5K1p/6r1/6Pk/8 w - -	g5g3 h4g3 f4f3 h2g1 f3g3	0	1	r-endgame
+azPhf	8/8/r2p4/3P1k1p/3KR2P/6P1/2P5/8 b - -	a6a4 c2c4 a4c4 d4c4 f5e4	0	1	r-deflection,r-endgame
+B6e9j	8/8/4Kpk1/5Rr1/4P3/8/8/8 b - -	g5f5 e4f5 g6g5	0	1	r-endgame
+B8POD	8/8/3k4/4p1p1/4P1P1/r1RK4/8/8 b - -	a3c3 d3c3 d6c5	0	1	r-defence,r-endgame
+bcyVa	8/8/6R1/5K1p/6r1/6Pk/8/8 w - -	g6g4 h5g4 f5f4 h3h2 f4g4	0	1	r-endgame
+bN4ZW	8/4k3/2rRp3/1pP1Kp2/pP3P2/P7/8/8 b - -	c6d6 c5d6 e7d7 e5d4 d7d6	0	1	r-endgame
+c7aZz	8/8/5k2/p5p1/P5P1/2r1RK2/8/8 b - -	c3e3 f3e3 f6e5	0	1	r-defence,r-endgame
+cblkG	8/8/8/8/7p/6pK/R3rkP1/8 w - -	a2e2 f2e2 h3h4 e2f2 h4h3	0	1	r-endgame
+cBQKI	8/3k4/3r2p1/2Kp1pP1/3R1P2/8/8/8 w - -	d4d5 d6d5 c5d5 d7e7 d5e5	0	1	r-endgame
+ChQZC	8/8/p3R2p/1p4p1/1P1r1kP1/P6P/4K3/8 b - -	d4e4 e6e4 f4e4	0	1	r-endgame
+cn178	8/8/8/5k2/6p1/6P1/2r1RK2/8 b - -	c2e2 f2e2 f5e4	0	1	r-defence,r-endgame
+CPPw9	8/2p1k3/1pPr1p1p/pP3PpP/P2RK1P1/8/8/8 b - -	d6d4 e4d4 e7d6 d4c4 d6e5	0	1	r-endgame
+CRh0G	4R3/4r2p/2p1k1p1/1p2p1P1/pP2K2P/P7/1P6/8 w - -	e8e7 e6e7 e4e5 e7d7 e5f6	0	1	r-endgame
+CtdkG	8/1p6/p1p5/P2p1k2/1P1Pr1p1/2PK2P1/4R3/8 b - -	e4e2 d3e2 f5e4 e2f2 e4d3	0	1	r-endgame
+daqet	8/8/8/6p1/4Rr2/4KPk1/8/8 w - -	e4f4 g5f4 e3e4	0	1	r-endgame
+DfneJ	8/8/2krR1p1/1p3p2/1P3P2/4KP2/8/8 w - -	e6d6 c6d6 e3d4 d6c6 d4e5	0	1	r-endgame
+dNCWt	8/8/8/1Kpk4/2R5/1P6/2r5/8 b - -	c2c4 b3c4 d5d4	0	1	r-endgame
+DxiFt	8/3R1p2/8/5p1p/2k1rP1P/6P1/3K4/8 b - -	e4d4 d7d4 c4d4 d2e2 d4e4	0	1	r-endgame
+EDPCs	8/r2RKp2/5Pk1/6P1/8/8/8/8 b - -	a7d7 e7d7 g6g5 d7e7 g5g6	0	1	r-endgame
+EjGVZ	2R5/8/3k2p1/1r2p2p/4P2P/2K3P1/8/8 b - -	b5c5 c8c5 d6c5	0	1	r-endgame
+eM0NQ	8/8/4krR1/3p3p/3Pp2P/4P1K1/8/8 w - -	g6f6 e6f6 g3f4 f6e6 f4g5	0	1	r-endgame
+EXikb	5R2/8/8/8/4p3/5r2/4kPK1/8 w - -	f8f3 e4f3 g2g3	0	1	r-endgame
+F5aDb	8/2p5/2p5/2P1K1k1/4R1P1/4r3/8/8 b - -	e3e4 e5e4 g5g4	0	1	r-endgame
+f5tzN	8/8/2k3p1/2r1p1Pp/4P2P/2RK4/8/8 b - -	c5c3 d3c3 c6c5	0	1	r-defence,r-endgame
+fbX2S	8/8/4K1p1/5r1k/4RP2/8/8/8 w - -	e4e5 h5g4 e5f5 g6f5 e6e5	0	1	r-pin,r-endgame
+fdiq7	8/8/3r2p1/5p1p/5P1P/6P1/4RK2/3k4 b - -	d6d2 e2d2 d1d2	0	1	r-endgame
+ffHey	8/8/4k1p1/2rRp1P1/1pP1K3/1P6/P7/8 b - -	c5d5 c4d5 e6d6 e4d3 d6d5	0	1	r-endgame
+FvLZT	8/2p5/1p1p1k1p/p2P2pP/P1P3P1/1P1rRK2/8/8 b - -	d3e3 f3e3 f6e5 e3f3 e5d4	0	1	r-endgame
+FXwT8	8/8/8/5k2/6p1/6P1/r3RK2/8 b - -	a2e2 f2e2 f5e4	0	1	r-defence,r-endgame
+gf642	8/8/1r2RKp1/6Pk/7P/8/8/8 b - -	b6e6 f6e6 h5h4 e6f6 h4h5	0	1	r-endgame
+GHcsp	8/8/4p3/5rR1/4kPK1/8/8/8 w - -	g5f5 e6f5 g4g5	0	1	r-endgame
+H34Cz	8/5kp1/6R1/6K1/6P1/8/8/6r1 b - -	g1g4 g5g4 f7g6	0	1	r-deflection,r-endgame
+h5Mtv	8/6p1/5pK1/R2rkP2/8/8/8/8 w - -	a5d5 e5d5 g6g7 d5e5 g7g6	0	1	r-endgame
+hDO61	8/8/8/6p1/5kP1/8/r5RK/8 b - -	a2g2 h2g2 f4g4	0	1	r-endgame
+HeLbY	8/5p2/5kr1/6Rp/5K1P/5P2/8/8 b - -	g6g5 h4g5 f6g6	0	1	r-endgame
+hf8OT	8/8/8/5k2/6p1/6P1/r3RK2/8 b - -	a2e2 f2e2 f5e4	0	1	r-defence,r-endgame
+HgV76	8/1pKR3r/kP6/P7/8/8/8/8 b - -	h7d7 c7d7 a6a5 d7c7 a5a6	0	1	r-endgame
+hj0p7	8/8/8/8/7p/6pK/6P1/R3rk2 w - -	a1e1 f1e1 h3h4 e1f2 h4h3	0	1	r-endgame
+HRRyB	8/8/6k1/5r2/5pK1/1R3P2/8/8 w - -	b3b6 f5f6 b6f6 g6f6 g4f4	0	1	r-attack,r-endgame
+Ib11N	8/8/6k1/7p/6rR/6PK/8/8 w - -	h4g4 h5g4 h3g4	0	1	r-endgame
+iEiSI	8/8/8/1p2k3/pP1Rr3/P1P5/3K4/8 b - -	e4d4 c3d4 e5d4 d2c2 d4c4	0	1	r-endgame
+iH2mP	8/5R2/8/8/4p3/5r2/4kPK1/8 w - -	f7f3 e4f3 g2g3 e2e1 g3f3	0	1	r-endgame
+iowH0	8/5Kpk/6Rr/5P2/8/8/8/8 b - -	h6g6 f5g6 h7h6	0	1	r-endgame
+IPWut	8/1R6/1p1kr3/p1p5/P1P5/2PK4/8/8 w - -	b7b6 d6d7 b6e6 d7e6 d3e4	0	1	r-defence,r-endgame
+iUgSp	8/8/1p6/p4kpK/P5R1/1P5P/8/6r1 b - -	g1g4 h3g4 f5f4 h5g6 f4g4	0	1	r-endgame
+Ix6wK	8/8/K1p5/1r1k4/1P4R1/8/8/8 w - -	g4g5 d5c4 g5b5 c6b5 a6a5 c4c3 a5b5	0	1	r-endgame
+j7YDU	5r2/8/6k1/p1p1pRp1/Pp2P1K1/1P1P4/2P5/8 b - -	f8f5 e4f5 g6f6 g4g3 f6f5	0	1	r-endgame
+jcgvm	1R6/8/8/p7/1r6/kPK5/8/8 w - -	b8b4 a5b4 c3c4 a3a2 c4b4	0	1	r-endgame
+k00YQ	8/3k4/1p4p1/p3RpP1/P1K2P2/1P6/8/3r4 w - -	e5d5 d1d5 c4d5	0	1	r-endgame
+K4PkH	8/8/p3k1p1/1p3p1p/1P3P1P/P1rRK1P1/8/8 b - -	c3d3 e3d3 e6d5 d3c3 d5e4	0	1	r-endgame
+kfaFK	8/4k3/p3r1p1/1p1Rp2p/2pK3P/P1P5/2P3P1/8 w - -	d5e5 e6e5 d4e5	0	1	r-endgame
+kjUrt	8/8/8/6p1/4Rr2/4KPk1/8/8 w - -	e4f4 g5f4 e3e4	0	1	r-endgame
+kNqzF	8/5p2/1pk1p1p1/p2rP2p/P1KR1P1P/1P4P1/8/8 w - -	d4d5 e6d5 c4d4 c6c7 d4d5	0	1	r-endgame
+knrOO	8/8/5kpK/6R1/7P/8/8/6r1 b - -	g1g5 h4g5 f6f5 h6h7 f5g5	0	1	r-endgame
+kxGPj	8/8/8/3k1p2/5Pr1/4pKR1/4P3/8 b - -	g4g3 f3g3 d5e4 g3h3 e4f4	0	1	r-endgame
+lJqiH	8/8/8/4p3/1R1r4/2KPk3/8/8 w - -	b4d4 e5d4 c3c4	0	1	r-endgame
+lSb3A	8/8/5r2/4p3/3kP3/4R3/3K4/8 b - -	f6f2 e3e2 f2e2 d2e2 d4e4	0	1	r-attack,r-endgame
+MEp6X	8/6p1/4p1Pp/3pPp1P/k1pP1P2/1rP5/KR6/8 w - -	b2b3 c4b3 a2b2 a4b5 b2b3	0	1	r-endgame
+mfhGR	7r/8/5p2/4kP2/5R2/4K3/8/8 b - -	h8h3 f4f3 h3f3 e3f3 e5f5	0	1	r-attack,r-endgame
+mhOSf	8/8/pR1rk1p1/P4p1p/3p1P1P/3K2P1/8/8 w - -	b6d6 e6d6 d3d4	0	1	r-endgame
+mkcSE	8/6p1/p2k4/1p1P3p/1P1K3P/P2R1rP1/8/8 b - -	f3d3 d4d3 d6d5	0	1	r-endgame
+mLlWX	8/5pk1/3Rr1p1/4P2p/5K1P/8/8/8 w - -	d6e6 f7e6 f4g5 g7h7 g5f6	0	1	r-endgame
+mNoSO	8/8/8/8/6p1/5pK1/R2rkP2/8 w - -	a2d2 e2d2 g3g4 d2e2 g4g3	0	1	r-endgame
+nnQk7	6R1/3rk1p1/5p2/5P2/4K3/8/8/8 w - -	g8g7 e7d6 g7d7 d6d7 e4d5	0	1	r-defence,r-endgame
+O24WY	8/8/4k1p1/5pP1/5P2/3R1K2/7r/8 b - -	h2h3 f3e2 h3d3 e2d3 e6d5	0	1	r-defence,r-endgame
+O2dVl	6R1/8/8/7p/6r1/5KPk/8/8 w - -	g8g4 h5g4 f3f4 h3h2 f4g4	0	1	r-endgame
+O2IZP	8/8/8/8/6p1/5pK1/R2rkP2/8 w - -	a2d2 e2d2 g3g4 d2e2 g4g3	0	1	r-endgame
+o3j74	8/8/4k2p/6pP/4K1P1/4R3/8/4r3 b - -	e1e3 e4e3 e6e5	0	1	r-defence,r-endgame
+OiNLf	5R2/8/8/5rk1/3p3p/3P3P/5K2/8 w - -	f8f5 g5f5 f2f3	0	1	r-defence,r-endgame
+opFSe	8/1p2k3/p5p1/3R1p1p/5P1P/P2K2P1/1P6/4r3 w - -	d5e5 e1e5 f4e5 e7e6 d3d4	0	1	r-defence,r-endgame
+oQ0QO	8/5p2/7k/6Rp/7P/5PK1/8/2r5 b - -	c1g1 g3f4 g1g5 h4g5 h6g6	0	1	r-endgame
+OQdwE	8/8/6p1/2R4p/4k1rP/7K/6P1/8 w - -	c5c4 e4f5 c4g4 h5g4 h3g3 f5e5 g3g4	0	1	r-endgame
+oQwRA	8/8/5R1p/4p2P/5r2/4kPK1/8/8 w - -	f6f4 e5f4 g3g4	0	1	r-endgame
+OSw0w	8/4k3/2p5/2P2R2/3K4/8/8/4r3 w - -	f5e5 e1e5 d4e5	0	1	r-endgame
+OUOML	8/8/8/8/1p1kRr2/1P3P2/2K5/8 b - -	f4e4 f3e4 d4e4 c2d2 e4d4	0	1	r-defence,r-endgame
+pFODD	8/1p6/2p1k1p1/2P2p2/1P3PpP/r2RK1P1/8/8 b - -	a3d3 e3d3 e6d5 d3c3 d5e4	0	1	r-endgame
+PglNQ	8/3k4/1p1r1p2/1P3P2/3RK3/8/8/8 b - -	d6d4 e4d4 d7d6 d4c4 d6e5	0	1	r-endgame
+q0rCF	8/R2rk3/4p1p1/6Pp/5K1P/5P2/8/8 w - -	a7d7 e7d7 f4e5 d7e7 f3f4	0	1	r-defence,r-endgame
+q6qhX	8/8/8/7p/6pK/R3rkP1/8/8 w - -	a3e3 f3e3 h4h5 e3f3 h5h4	0	1	r-endgame
+q8hfs	8/8/8/5kpK/6R1/7P/8/6r1 b - -	g1g4 h3g4 f5f4 h5h6 f4g4	0	1	r-endgame
+qCovw	8/8/8/5r2/3k2p1/4R1P1/3K4/8 b - -	f5f2 e3e2 f2e2 d2e2 d4e4	0	1	r-attack,r-defence,r-endgame
+qlqtp	8/8/8/5k1p/6pP/6P1/2r1RK2/8 b - -	c2e2 f2e2 f5e4	0	1	r-defence,r-endgame
+QNg7h	2R5/8/8/1p6/2r5/1kPK4/8/8 w - -	c8c4 b5c4 d3d4 b3b2 d4c4	0	1	r-endgame
+quDWA	8/1R6/p1K5/1r6/kP6/8/8/8 w - -	b7b5 a6b5 c6c5 a4a3 c5b5	0	1	r-endgame
+qyXuR	8/5p2/5Pk1/8/r4RK1/8/8/8 b - -	a4f4 g4f4 g6f6	0	1	r-endgame
+rCoBD	8/8/5Kp1/6R1/5P1k/6r1/8/8 b - -	g3g5 f4g5 h4h5 f6f7 h5g5	0	1	r-endgame
+rOsYm	8/8/4r3/3k2p1/4R1Pp/4K2P/8/8 w - -	e4e6 d5e6 e3e4	0	1	r-defence,r-endgame
+rTYOL	8/5p2/7k/6Rp/7P/5PK1/8/r7 b - -	a1g1 g3f4 g1g5 h4g5 h6g6	0	1	r-endgame
+RwvUd	8/8/6pk/5rRp/7P/7K/6P1/8 b - -	f5g5 h4g5 h6g5 h3g3 h5h4	0	1	r-endgame
+S2uNK	8/R3rk2/6p1/6P1/5K2/8/8/8 w - -	a7e7 f7e7 f4e5	0	1	r-defence,r-endgame
+SB6S2	8/R3rk2/6p1/6P1/5K2/8/8/8 w - -	a7e7 f7e7 f4e5	0	1	r-defence,r-endgame
+ScrOo	8/3K1p2/4r1k1/3RP3/8/8/8/8 w - -	d5d6 g6f5 d6e6 f7e6 d7d6 f5e4 d6e6	0	1	r-pin,r-endgame
+si3k6	8/4kpK1/5Rp1/4Pr2/5P2/8/8/8 b - -	f5f6 e5f6 e7e6	0	1	r-endgame
+StCMA	8/8/5R2/6p1/5r2/4KPk1/8/8 w - -	f6f4 g5f4 e3e4	0	1	r-endgame
+stOC8	8/6R1/8/6p1/6k1/6r1/5KP1/8 w - -	g7g5 g4g5 f2g3	0	1	r-deflection,r-endgame
+szrJF	8/8/2k5/p4p1p/P2R1P1P/3K4/8/2r5 w - -	d4c4 c1c4 d3c4	0	1	r-endgame
+t7bsN	8/8/2p5/RrP1K3/2k5/8/8/8 w - -	a5b5 c4b5 e5d6	0	1	r-endgame
+TnX0O	8/5Kpk/6Rr/5P2/8/8/8/8 b - -	h6g6 f5g6 h7h6	0	1	r-endgame
+to9mr	4R3/8/3k4/p1p2r1p/P1P4P/4K3/8/8 b - -	f5e5 e8e5 d6e5	0	1	r-endgame
+ty3F7	4R3/1r4k1/4Kp2/4p2p/4P2P/5P2/8/8 w - -	e8e7 b7e7 e6e7	0	1	r-endgame
+UASTj	8/pR5r/P2p2k1/3P3p/7K/8/8/8 w - -	b7h7 g6h7 h4h5 h7g7 h5g5 g7f7 g5f5	0	1	r-defence,r-endgame
+Ug74H	6k1/5p2/5PrR/5K2/8/8/8/8 w - -	h6g6 f7g6 f5g6	0	1	r-endgame
+uOhat	8/4kp2/1p2r2p/p1p3p1/P1P3P1/1P2RKP1/5P2/8 w - -	e3e6 e7e6 f3e4 h6h5 g4h5	0	1	r-endgame
+uRUBx	8/8/8/6p1/5pK1/1R1rkP2/8/8 w - -	b3d3 e3d3 g4g5 d3e3 g5g4	0	1	r-endgame
+usjNf	8/5p2/4kP2/8/5R2/5K2/8/6r1 b - -	g1f1 f3e4 f1f4 e4f4 e6f6	0	1	r-attack,r-endgame
+uX2gG	8/8/8/6p1/2rRk1Pp/2P4P/3K4/8 b - -	c4d4 c3d4 e4d4 d2e2 d4e4 e2f2 e4f4	0	1	r-endgame
+v9Z8Q	8/1k4p1/3p1p1p/R2PpP1P/2K1P1P1/8/8/1r6 w - -	a5b5 b1b5 c4b5	0	1	r-endgame
+VBJvK	8/8/8/8/7p/6pK/R3rkP1/8 w - -	a2e2 f2e2 h3h4 e2f2 h4h3	0	1	r-endgame
+vUhsF	8/8/2p5/1p1p1k2/1P1Pr2p/2P1RK1P/8/8 w - -	e3e4 d5e4 f3e3 f5e6 e3e4	0	1	r-endgame
+vuymd	8/5ppp/4p3/p1k1P1P1/Pr2RP2/K5P1/8/8 w - -	e4b4 a5b4 a3b3	0	1	r-endgame
+VXUeF	8/8/2p1rk1p/1p1pR3/pP1P1KP1/P1P5/8/8 b - -	e6e5 d4e5 f6e6 f4f3 e6e5	0	1	r-endgame
+whko9	8/8/4p3/4Pk2/4R3/5K2/2r5/8 b - -	c2c3 e4e3 c3e3 f3e3 f5e5	0	1	r-attack,r-endgame
+WnXMR	8/8/5k2/4r1p1/p5P1/P3RK2/8/8 b - -	e5e3 f3e3 f6e5	0	1	r-defence,r-endgame
+x56ii	8/8/5p2/2k2P1r/p1P1RK2/P7/8/8 b - -	h5h4 f4f3 h4e4 f3e4 c5c4	0	1	r-endgame
+xZAaz	8/8/6R1/5K1p/6r1/6Pk/8/8 w - -	g6g4 h5g4 f5f4 h3g2 f4g4	0	1	r-endgame
+Y4tvN	8/8/8/2pr4/K1R5/1P1k4/8/8 b - -	d5d4 a4b5 d4c4 b3c4 d3d4	0	1	r-pin,r-endgame
+y9dCm	R7/8/2k5/1p6/pPr5/P2K4/8/8 w - -	a8c8 c6d5 c8c4 b5c4 d3c3	0	1	r-endgame
+ydCvs	8/8/8/p7/P1kr3R/2p5/K1P5/8 w - -	h4d4 c4d4 a2b3	0	1	r-endgame
+YmuBN	8/8/8/4kpK1/3r1R2/6P1/8/8 b - -	d4f4 g3f4 e5e4	0	1	r-endgame
+Ymy2e	8/8/8/4rp2/5R1K/4k1P1/8/8 b - -	e5e4 h4g5 e4f4 g3f4 e3e4	0	1	r-pin,r-endgame
+ZcuLo	8/8/5R2/4p3/5r2/4kPK1/8/8 w - -	f6f4 e5f4 g3g4 e3e2 g4f4	0	1	r-endgame
+Zjknn	4R3/r5k1/4Kp2/6p1/4P3/7P/8/8 w - -	e8e7 a7e7 e6e7	0	1	r-endgame
+zkw6s	5R2/8/8/8/4p3/5r2/4kPK1/8 w - -	f8f3 e4f3 g2g3	0	1	r-endgame
+Zlkay	8/5p2/2k1pP1p/3pP1pP/3P2P1/rRK5/8/8 b - -	a3b3 c3b3 c6b5	0	1	r-defence,r-endgame
+ZPt8F	8/3R4/6p1/2k2p1p/1p2rP1P/1P4P1/3K4/8 b - -	e4d4 d7d4 c5d4	0	1	r-endgame
+ZvHEa	8/1p6/1Pp1p3/2PpP3/p2Pp1k1/P3KrP1/5R2/8 w - -	f2f3 e4f3 e3f2 g4f5 f2f3	0	1	r-endgame
+ZWaOn	8/8/3k3p/2p1r1p1/p1P3P1/P3RK1P/8/8 b - -	e5e3 f3e3 d6e5 e3d3 e5f4	0	1	r-endgame
+0EgOS	8/8/2r5/p2k3p/P1R5/1K4P1/8/8 w - -	c4c6 d5c6 b3c4 c6d6 c4b5	0	2	r-endgame
+0iaqp	3R4/8/p3k3/Pp3r1p/7P/2PK4/8/8 b - -	f5d5 d8d5 e6d5	0	2	r-endgame
+0su77	8/6p1/4k3/r6R/5PK1/8/8/8 b - -	a5h5 g4h5 e6f5 h5h4 f5f4	0	2	r-endgame
+1grxU	8/2p5/1p1p1kp1/1P1Pr1p1/2PK2P1/4R2P/8/8 b - -	e5e3 d4e3 f6e5 e3d3 e5f4	0	2	r-endgame
+1M1Z3	8/8/8/8/7p/6pK/R3rkP1/8 w - -	a2e2 f2e2 h3h4 e2f2 h4h3	0	2	r-endgame
+1RUiC	8/2R5/2p2krp/5p1p/4p3/4P1PK/5P2/8 w - -	c7c6 f6f7 c6g6 f7g6 h3h4 g6h7 h4h5	0	2	r-endgame
+2bYrZ	8/8/8/8/1p1k4/1Pp5/2P1Rr2/3K4 b - -	f2f1 e2e1 f1e1 d1e1 d4e3	0	2	r-defence,r-endgame
+2WFir	8/5r2/4p1kp/4P3/5RPK/8/8/8 w - -	f4f7 g6f7 h4h5 f7g7 g4g5 h6g5 h5g5	0	2	r-endgame
+3fWUv	8/8/5p2/5kP1/4r1Rp/5K1P/5P2/8 b - -	e4g4 h3g4 f5g5	0	2	r-endgame
+3ikHq	8/8/8/6p1/5kP1/8/r5R1/6K1 b - -	a2g2 g1g2 f4g4	0	2	r-endgame
+3mEzG	8/8/8/p7/1p3k2/1Pp2P2/P1Pr4/2KR4 b - -	d2d1 c1d1 f4f3 d1e1 f3e3	0	2	r-defence,r-endgame
+499WP	8/8/8/r7/1p2k3/1P6/2KR4/8 b - -	a5a2 c2c1 a2d2 c1d2 e4d4	0	2	r-defence,r-endgame
+4LHki	8/8/5k2/4r3/3RpK2/4P3/8/8 w - -	d4d6 e5e6 d6e6 f6e6 f4e4	0	2	r-attack,r-endgame
+4Yr5X	4k3/5p2/4r1p1/4Q1P1/5K2/8/8/8 b - -	e6e5 f4e5 e8e7	0	2	r-defence
+5NuWw	8/8/6p1/5p2/1p1kp2P/1Pr1R1P1/3K1P2/8 w - -	e3c3 b4c3 d2c2 e4e3 f2e3	0	2	r-endgame
+6jfqQ	8/5p2/1r3Pk1/5R2/6K1/8/8/8 b - -	b6b4 f5f4 b4f4 g4f4 g6f6	0	2	r-endgame
+77PdT	8/5p2/3k1Pp1/4R1Pp/8/2r2NKP/8/8 b - -	c3f3 g3f3 d6e5 h3h4 e5f5	0	2	
+7axlP	8/5p2/R2rk1p1/6K1/6P1/8/8/8 w - -	a6d6 e6d6 g5f6 g6g5 f6f7 d6e5 f7g6 e5f4 g6h5	0	2	r-endgame
+7FTCf	8/5p2/1p2p3/1k1pPpPp/p1rR3P/P1PK2P1/1P6/8 w - -	d4c4 d5c4 d3d4 b5c6 d4c4	0	2	r-endgame
+7oPCa	8/3r2p1/1p1k1p2/1pRp1P2/1P1K2P1/P7/8/8 w - -	c5d5 d6c7 d5d7 c7d7 d4d5 d7c7 d5e6	0	2	r-endgame
+82hs2	8/8/1p2r3/1P2k1p1/6P1/5K2/2R5/8 w - -	c2e2 e5f6 e2e6 f6e6 f3e4	0	2	r-defence,r-endgame
+83ZlD	8/7p/p7/Pp1k2p1/1Pr1p3/1KR4P/5PP1/8 w - -	c3c4 b5c4 b3c3	0	2	r-endgame
+8chsq	8/3r4/6p1/5p2/4p1kP/1R2K1P1/5P2/8 b - -	d7d3 b3d3 e4d3 e3d2 g4f3 d2d3 f3f2	0	2	r-endgame
+8oFyv	8/5kpK/6R1/7P/6r1/8/8/8 b - -	g4g6 h5g6 f7f6 h7h8 f6g6	0	2	r-endgame
+8t8wA	8/8/2K1p3/3r1k2/3P3R/8/8/8 w - -	h4h5 f5e4 h5d5 e6d5 c6c5	0	2	r-endgame
+9DZB9	1r6/8/3p1k2/p1p3p1/P1P1K1P1/1P2R3/8/8 b - -	b8e8 e4d3 e8e3 d3e3 f6e5 e3f3 e5d4	0	2	r-endgame
+9RQwZ	8/1k4p1/1pR2r1p/pP1K1p1P/P4P2/6P1/8/8 b - -	f6c6 b5c6 b7c7 d5e6 c7c6	0	2	r-endgame
+A4Tdf	8/4R3/1p2r2p/p3k1pP/P1P1p1P1/4K3/8/8 w - -	e7e6 e5e6 e3e4 e6d6 e4f5 d6c5 f5g6 c5c4 g6h6	0	2	r-endgame
+aa3cs	2r5/8/1p3p2/p3k3/P2pP3/1P1P4/2P1KR2/8 b - -	c8c2 e2e1 c2f2 e1f2 e5f4	0	2	r-endgame
+agMic	r7/8/Rk1p4/1P1P1p1p/2K2Pp1/6P1/6P1/8 b - -	a8a6 b5a6 b6a6 c4b4 a6b6	0	2	r-defence,r-endgame
+AOIi0	8/8/6q1/7k/8/5PRK/8/8 w - -	g3g6 h5g6 h3g4	0	2	r-defence
+ArVIL	8/5p2/4k1p1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 e6f5 g3g4 h5g4	0	2	r-endgame
+baL0R	6R1/8/5k2/5p1p/6rP/5KP1/8/8 w - -	g8g4 f5g4 f3f4	0	2	r-endgame
+bBzin	8/8/1p1k2p1/p2Pp2p/P5r1/1P2K1R1/6PP/8 w - -	g3g4 h5g4 e3e4	0	2	r-endgame
+bFca8	8/8/6pk/2R2rP1/8/6K1/8/8 b - -	f5g5 c5g5 h6g5	0	2	r-endgame
+bOC91	8/pp2r2p/4k1p1/6P1/PP1R1K1P/8/8/8 w - -	d4e4 e6d7 e4e7 d7e7 f4e5	0	2	r-attack,r-defence,r-endgame
+BZjdt	8/8/p2k2p1/P4p2/3R1P1P/3rPK2/8/8 b - -	d3d4 e3d4 d6d5 f3e3 d5c4	0	2	r-endgame
+c8c7s	3R4/8/4k3/1pr2p2/5Pp1/P2K2P1/8/8 b - -	c5d5 d8d5 e6d5 d3c3 d5e4 c3b4 e4f3 b4b5 f3g3	0	2	r-endgame
+cKgd7	8/8/R1pk4/3Pp1p1/4P2p/3K1PpP/6P1/2r5 w - -	a6c6 c1c6 d5c6 d6c6 d3c4	0	2	r-defence,r-endgame
+cvSh4	8/8/6p1/4k2p/5RrP/5KP1/8/8 b - -	g4f4 g3f4 e5f5	0	2	r-endgame
+d1Vl1	3R4/5k2/2P5/3K4/8/8/8/4r3 b - -	e1d1 d5e5 d1d8 c6c7 d8c8 e5d6 f7e8	0	2	r-skewer,r-defence,r-endgame,r-lucena
+d4gLI	8/2k2p2/1r1Rp1p1/2K1P2p/5P2/6P1/7P/8 b - -	b6d6 e5d6 c7d7 c5d4 d7d6	0	2	r-endgame
+D7L0g	8/8/8/p4k2/5r1p/1P2R2P/4K3/8 b - -	f4e4 e3e4 f5e4	0	2	r-endgame
+dazB4	8/8/1p2rk1p/pPp1R1p1/2P1K1P1/P5P1/8/8 w - -	e5e6 f6e6 a3a4 e6d6 e4f5	0	2	r-quiet,r-endgame
+dQVv3	8/6p1/1k3p2/1P2pP2/3rP1P1/3RK3/8/8 b - -	d4d3 e3d3 b6b5 d3c3 b5c5	0	2	r-defence,r-endgame
+EijZu	8/5p2/p1p3p1/P1Pp1kP1/1P1RrP2/8/5K2/8 w - -	d4e4 d5e4 f2e3	0	2	r-endgame
+ekawC	8/8/4k2p/2rRp1p1/1pP1KpP1/1P3P1P/P7/8 b - -	c5d5 c4d5 e6d6 e4f5 d6d5	0	2	r-endgame
+eLx4A	8/6p1/6p1/5kP1/r6P/5K1R/8/8 b - -	a4a3 f3g2 a3h3 g2h3 f5f4 h3g2 f4g4	0	2	r-endgame
+En3xm	8/8/1p1r4/1k3p1p/pP4pP/P3P1P1/3RKP2/8 b - -	d6d2 e2d2 b5c4 d2c2 b6b5 c2b2 c4d3	0	2	r-quiet,r-endgame
+eOB24	8/5pk1/5rp1/7p/5R1P/5PK1/6P1/8 w - -	f4f6 g7f6 g3f4 f6e7 f4g5	0	2	r-endgame
+etv7H	8/8/6r1/4p1k1/p1p1P3/P1P2K2/8/7R w - -	h1g1 g5h6 g1g6 h6g6 f3g4	0	2	r-defence,r-endgame
+F3BPz	8/6p1/1p1k1p1p/p1p1rP1P/P1P1r1P1/1P2RK2/4R3/8 b - -	e4e3 e2e3 e5e3 f3e3 d6e5 e3f3 e5d4	0	2	r-endgame
+FC31a	8/8/8/p2r2k1/7p/5K1P/P4R2/8 b - -	d5f5 f3e2 f5f2 e2f2 g5f4 a2a4 f4e4	0	2	r-attack,r-defence,r-endgame
+FlxI5	8/5K2/8/3p4/3P4/1r5R/2k5/8 w - -	h3b3 c2b3 f7e6 b3c4 e6e5 c4c3 e5d5	0	2	r-endgame
+foiIv	8/7p/p2kp1p1/1p1rR1P1/2pPK3/P1P4P/1P6/8 b - -	d5e5 d4e5 d6c5 a3a4 b5a4	0	2	r-endgame
+fuAbN	8/8/8/8/7p/6pK/R3rkP1/8 w - -	a2e2 f2e2 h3h4 e2f2 h4h3	0	2	r-endgame
+FurDl	8/5p2/5kp1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 f6f5 g3g4 h5g4	0	2	r-endgame
+fWNbY	8/6p1/5k1p/3pR1rP/3P1K2/8/8/8 w - -	e5g5 h6g5 f4g4 f6f7 g4g5	0	2	r-endgame
+G48Bw	8/5pp1/3k4/4rP1P/6K1/8/8/4R3 w - -	e1e5 d6e5 g4g5 f7f6 g5g6	0	2	r-endgame
+GG4RR	8/2p5/1p1kR2r/1P1P4/2K5/8/8/8 b - -	h6e6 d5e6 d6e6 c4d4 e6d6	0	2	r-defence,r-endgame
+gK6Gn	8/8/p2k4/1p1P1p2/1P3P2/P2RK3/8/6r1 b - -	g1g3 e3e2 g3d3 e2d3 d6d5 d3e3 d5c4	0	2	r-endgame
+gw2GR	8/5p1R/4kP1K/4P3/8/8/8/4r3 b - -	e1h1 h6g7 h1h7 g7h7 e6e5 h7g7 e5e6	0	2	r-endgame
+hbBjb	8/8/8/1r2RKp1/6Pk/7P/8/8 b - -	b5e5 f5e5 h4h3 e5f5 h3h4	0	2	r-endgame
+HBhqq	8/8/8/p2k4/Pp5r/1P1K4/3R4/8 b - -	h4d4 d3c2 d4d2 c2d2 d5d4	0	2	r-attack,r-defence,r-endgame
+hFqq7	8/8/p2pk1p1/1p3pP1/1P1K1P2/P1R1P3/r7/8 b - -	a2d2 c3d3 d2d3 d4d3 e6d5	0	2	r-defence,r-endgame
+HgyRe	8/8/1p2r3/p1p1k1p1/P1P3P1/1P1R1K2/8/8 w - -	d3e3 e5f6 e3e6 f6e6 f3e4 e6f6 e4d5	0	2	r-endgame
+hqSUN	8/5p1p/2k1p1pP/1pr1P1P1/pR2KP2/P7/1P6/8 b - -	c5c4 b4c4 b5c4 e4d4 c6b5 d4c3 b5c5	0	2	r-defence,r-endgame
+Hwqkg	8/8/8/7p/6pK/5kP1/R3r3/8 w - -	a2e2 f3e2 h4h5 e2f3 h5h4	0	2	r-endgame
+HzY9D	8/8/3p3p/1p4p1/1P1k1pP1/rR1P1P1P/2PK4/8 b - -	a3b3 c2b3 d6d5 d2e2 d4c3	0	2	r-quiet,r-endgame
+IBNIH	8/p1p5/Pp3k2/1PpPp1r1/2P1P3/5KR1/8/8 b - -	g5g3 f3g3 f6g5	0	2	r-defence,r-endgame
+IGPPn	8/1r3Rp1/2k1p1Pp/1p1pP3/1Kp3P1/2P5/2P5/8 w - -	f7b7 c6b7 b4b5 b7c7 b5c5	0	2	r-endgame
+ilfpj	8/5R2/8/6p1/5r2/4kPK1/8/8 w - -	f7f4 g5f4 g3g4	0	2	r-endgame
+j0eY6	8/8/6R1/3rk2p/5p1P/5Pp1/4K1P1/8 w - -	g6g5 e5e6 g5d5 e6d5 e2d3	0	2	r-defence,r-endgame
+j5gGf	5k2/4rp2/6p1/4R1P1/4PK2/8/8/8 w - -	e5e7 f8e7 f4e5	0	2	r-defence,r-endgame
+jF6o6	8/6R1/p1kr3p/1p5P/1P6/P1K5/8/8 w - -	g7g6 c6d5 g6d6 d5d6 c3d4	0	2	r-defence,r-endgame
+jMfjD	8/5k2/3R2p1/4K1Pp/7P/8/5q2/8 w - -	d6f6 f2f6 g5f6 g6g5 h4g5	0	2	r-fork,r-queenrook
+JQSXW	8/3r4/8/3R1p2/3K1Pk1/6P1/8/8 b - -	d7d5 d4d5 g4g3 d5e5 g3g4	0	2	r-endgame
+jWx97	8/2Rr1p2/p3k1p1/1p1p2P1/1P1K1P2/P7/8/8 w - -	c7d7 e6d7 d4d5	0	2	r-endgame
+k9pQJ	8/8/4k3/3r1p1p/1RK1pP1P/8/5P2/8 w - -	b4b6 d5d6 b6d6 e6d6 c4d4	0	2	r-endgame
+KMAgC	8/8/8/K1p3R1/1r1k4/1P6/8/8 w - -	g5g4 d4c3 g4b4 c5b4 a5a4	0	2	r-endgame
+KmZdv	8/8/1k2p3/2RpPp2/1Pr5/2PK1P2/8/8 b - -	c4c5 b4c5 b6c5 d3e3 c5c4	0	2	r-endgame
+KNCBQ	8/p7/4k2p/1p1pr1p1/1P4P1/P1P1RK2/7P/8 b - -	e5e3 f3e3 e6e5	0	2	r-defence,r-endgame
+KNlnG	8/4rk2/7R/4pK2/4P3/8/8/8 w - -	h6h7 f7f8 h7e7 f8e7 f5e5	0	2	r-endgame
+knsiM	8/8/p7/P1k2p2/2b1pP2/3pK3/1R6/8 w - -	b2b6 d3d2 e3d2	0	2	
+kOdpZ	8/4rp2/3k2p1/p1p3Pp/Pp2R2P/1P1PK3/2P5/8 b - -	e7e4 d3e4 d6e5 e3f3 e5d4	0	2	r-endgame
+KpVnv	8/8/p2rk1p1/1p3p1p/1P3P1P/P2RK1P1/8/8 w - -	d3d6 e6d6 e3d4 d6c6 d4e5	0	2	r-endgame
+KUYPU	8/8/6pK/6R1/5k1P/6r1/8/8 b - -	g3g5 h4g5 f4f5 h6h7 f5g5	0	2	r-endgame
+kXHVG	8/4k3/p2r2p1/1p2K1P1/1P2R3/P7/8/8 b - -	d6e6 e5f4 e6e4 f4e4 e7e6	0	2	r-defence,r-endgame
+kxQCo	8/4r1p1/2pkr1p1/3pR1K1/1P3P2/2P5/4R3/8 w - -	e5e6 e7e6 e2e6 d6e6 g5g6 d5d4 c3d4	0	2	r-endgame
+kylnT	2R5/r5k1/3K1p2/5p1p/4p2P/4P1P1/5P2/8 w - -	c8c7 a7c7 d6c7	0	2	r-endgame
+labnJ	8/6p1/8/7p/3rkP1P/R5K1/8/8 b - -	d4d3 a3d3 e4d3 g3f3 d3d4 f4f5 d4e5	0	2	r-endgame
+lF4Uv	8/7p/p7/1p1pkr2/2pR2KP/2P5/PP6/8 w - -	d4d5 e5d5 g4f5	0	2	r-deflection,r-endgame
+LFQKE	4k3/1R1r4/8/3pK3/3P4/8/8/8 w - -	b7d7 e8d7 e5d5	0	2	r-endgame
+LiKVO	6R1/8/5k2/5p1p/6rP/5KP1/8/8 w - -	g8g4 f5g4 f3f4	0	2	r-endgame
+LizFw	4R3/r5k1/3K1p2/6p1/7p/5P1P/6P1/8 w - -	e8e7 a7e7 d6e7 g7g6 e7e6	0	2	r-endgame
+LkgpZ	8/8/8/p1p1pkpr/Pp1p4/1P1P1P1R/2P2KP1/8 b - -	h5h3 g2h3 f5f4 f2g2 f4e3	0	2	r-endgame
+lLafn	8/1r6/1P3Kp1/2kp3p/2p4P/2P3P1/8/1R6 b - -	b7b6 b1b6 c5b6 f6e5 b6c5	0	2	r-defence,r-endgame
+LPWHr	8/8/5p1R/p6p/1p3rkP/1P2K3/P7/8 w - -	h6g6 g4f5 g6f6 f5f6 e3f4	0	2	r-deflection,r-endgame
+LYENH	8/8/5k2/2p1p2p/2Pr3R/4KPP1/8/8 b - -	d4h4 g3h4 f6f5 e3d2 f5f4	0	2	r-endgame
+MhK7C	8/8/2k1p3/3p1p2/3P1P2/1RK2PP1/1p3r2/8 b - -	f2f3 c3b2 f3b3 b2b3 c6b5	0	2	r-defence,r-endgame
+mMqZt	8/8/7p/1p1kp1p1/1Pr1R1P1/1K3P2/8/8 w - -	e4c4 b5c4 b3c3	0	2	r-endgame
+MnBsp	8/8/8/5kpK/6Rp/6rP/6P1/8 b - -	g3g4 h3g4 f5f4 h5g6 f4g4	0	2	r-endgame
+MoZeP	8/5p2/1Rrkp3/5pp1/3K4/5PPP/8/8 w - -	b6c6 d6c6 d4e5 f5f4 g3f4	0	2	r-endgame
+mRCh9	8/8/p7/Kp6/1P1r4/3k4/8/2R5 w - -	c1d1 d3c4 d1d4 c4d4 a5a6 d4c4 a6a5	0	2	r-endgame
+mVncD	8/8/3k2p1/1p1P3p/1P1K3P/3R2P1/8/3r4 b - -	d1d3 d4d3 d6d5 g3g4 h5g4	0	2	r-endgame
+Mw1IF	8/8/3r2p1/4k1Pp/5R1P/6K1/8/8 b - -	d6d3 f4f3 d3f3 g3f3 e5f5	0	2	r-endgame
+myNlh	8/5p2/5Pk1/r7/3K1R2/8/8/8 b - -	a5a4 d4e3 a4f4 e3f4 g6f6	0	2	r-endgame
+nDnXB	8/8/3r4/1p1k4/1P1pR3/P2K4/8/8 w - -	e4d4 d5e6 d4d6 e6d6 d3d4	0	2	r-defence,r-endgame
+njSAZ	8/8/p1p2kr1/1p1p1pR1/1P1PpK1P/P1P1P3/8/8 b - -	g6g5 h4g5 f6g6 f4e5 g6g5	0	2	r-endgame
+NonRp	8/8/8/1r2k1p1/1p1R2P1/1P1K4/8/8 b - -	b5d5 d4d5 e5d5 d3e3 d5e5	0	2	r-pin,r-defence,r-endgame
+NtLIJ	8/8/8/5k2/p5p1/P1K1R1P1/1r6/8 b - -	b2b3 c3d4 b3e3 d4e3 f5e5	0	2	r-defence,r-endgame
+O36Qm	8/4K3/1p1R4/kP6/P2r4/8/8/8 b - -	d4d6 e7d6 a5a4 d6c6 a4a5	0	2	r-endgame
+O55UY	8/p2Rrk2/1p4p1/2p3P1/2p2K2/2P5/PP6/8 w - -	d7e7 f7e7 f4e5	0	2	r-defence,r-endgame
+oeWyh	8/8/p4k2/r5p1/4K1Pp/P3R2P/8/8 b - -	a5e5 e4d3 e5e3 d3e3 f6e5	0	2	r-defence,r-endgame
+OF0UD	8/8/8/8/1p5k/1P6/5KRr/8 b - -	h2g2 f2g2 h4g4 g2f2 g4f4 f2e2 f4e4	0	2	r-defence,r-endgame
+Okqi5	8/5p2/R4rk1/7p/7P/5PK1/8/8 w - -	a6f6 g6f6 g3f4	0	2	r-defence,r-endgame
+oLzKz	8/8/2p5/1kP5/6r1/2RK4/8/8 b - -	g4g3 d3c2 g3c3 c2c3 b5c5	0	2	r-attack,r-endgame
+oSS0b	5r2/8/8/8/3pKB2/2kP4/3R4/8 b - -	f8f4 e4f4 c3d2 f4e4 d2c3	0	2	
+OwKBl	8/5pk1/5rp1/7p/5R1P/5PK1/6P1/8 w - -	f4f6 g7f6 g3f4 f6e6 f4g5	0	2	r-endgame
+OzJCx	8/5pk1/5rp1/7p/5R1P/5KP1/5P2/8 w - -	f4f6 g7f6 f3f4 f6e6 f4g5	0	2	r-endgame
+P8e5r	6R1/8/4p3/4Pk1p/5P1r/6K1/8/8 b - -	h4g4 g8g4 h5g4	0	2	r-endgame
+P8zQd	8/8/8/6p1/4K1R1/r4P1k/8/8 b - -	a3a4 e4f5 a4g4 f3g4 h3h4	0	2	r-endgame
+pA29X	2R5/8/4kr2/8/5pK1/5P2/8/8 w - -	c8c6 e6f7 c6f6 f7f6 g4f4	0	2	r-attack,r-endgame
+pD4D2	8/8/3r4/3Rk1pp/2P5/3K2P1/8/8 b - -	d6d5 c4d5 e5d5 d3e3 d5e5	0	2	r-defence,r-endgame
+Pgont	8/8/R3rk2/4p1p1/6P1/4KP2/8/8 w - -	a6e6 f6e6 e3e4 e6f6 e4d5	0	2	r-endgame
+Pl4Nd	8/8/2p5/2Pk1p2/3Pr3/4RK2/8/8 w - -	e3e4 f5e4 f3e3 d5e6 e3e4	0	2	r-endgame
+PP0ht	8/7p/6p1/p1pk1pP1/P1R1rP1P/1P3K2/8/8 w - -	c4e4 f5e4 f3e3	0	2	r-endgame
+Ppflh	8/8/8/3p1k2/p1p1p3/PpP1P1KP/1P2R3/5r2 w - -	e2f2 f1f2 g3f2 f5g5 f2g3	0	2	r-defence,r-endgame
+PtWiu	8/8/p1k4p/Pp1RK2P/1P6/1r6/8/8 b - -	b3e3 e5d4 e3d3 d4d3 c6d5	0	2	r-deflection,r-endgame
+pvQ7V	8/5p2/4kr2/3p4/3P1R2/4KP2/8/8 w - -	f4f6 e6f6 e3f4	0	2	r-defence,r-endgame
+pYczJ	8/p4p2/3k1p2/2p2P2/P1P1P3/4KR1r/8/8 b - -	h3f3 e3f3 d6e5 f3e3 a7a5 e3f3 e5d4 f3f4 d4c4	0	2	r-quiet,r-endgame
+pzQnv	8/8/5p2/5k1p/6pP/4P1P1/1r1RK3/8 b - -	b2d2 e2d2 f5e4 d2e2 f6f5 e2f2 e4d3	0	2	r-quiet,r-endgame
+QC9cz	8/8/8/2p1R3/1kP1K3/1P6/r7/8 b - -	a2e2 e4f5 e2e5 f5e5 b4b3 e5d5 b3b4	0	2	r-endgame
+QeKv5	6R1/8/8/8/5k2/6p1/3K4/5r2 w - -	g8f8 f4e4 f8f1 g3g2 f1g1 e4f3 d2e1	0	2	r-skewer,r-defence,r-endgame,r-lucena
+QEUYQ	8/8/1p1pk2p/p1pRr1p1/P1P1P1P1/1P2K2P/8/8 b - -	e5d5 e4d5 e6e5 e3f3 e5d4	0	2	r-endgame
+qpvJr	8/8/3k4/6p1/2PpR1r1/3K4/7P/8 b - -	g4e4 d3e4 d6c5 e4d3 g5g4	0	2	r-defence,r-endgame
+qVrBq	8/p6p/8/1P3p2/P2kp3/2p3P1/RrK2P1P/8 w - -	a2b2 c3b2 c2b2 d4c4 b2a3	0	2	r-defence,r-endgame
+R06Wt	8/5pk1/5rp1/7p/5R1P/5KP1/5P2/8 w - -	f4f6 g7f6 f3f4 g6g5 h4g5	0	2	r-endgame
+RAg2G	8/8/6p1/p1k2p1p/2p4P/2PrRKP1/P7/8 w - -	e3d3 c4d3 f3e3 c5c4 e3d2 a5a4 a2a3	0	2	r-defence,r-endgame
+RaQku	8/8/8/8/6p1/5pK1/4kP2/R2r4 w - -	a1d1 e2d1 g3g4 d1e2 g4g3	0	2	r-endgame
+rBkHx	8/8/p7/1p1k4/1Pp4r/P1P1K3/4R3/8 b - -	h4e4 e3d2 e4e2 d2e2 d5e4	0	2	r-attack,r-defence,r-endgame
+RFNzj	6R1/8/6r1/3p2k1/3P2p1/4P1K1/8/8 w - -	g8g6 g5g6 g3g4 g6f6 g4f4	0	2	r-defence,r-endgame
+RJBdP	8/8/4R1Kp/6p1/6P1/3kr3/8/8 w - -	e6e3 d3e3 g6h6 e3f4 h6h5	0	2	r-endgame
+RjvXg	8/8/4p3/2RrPkp1/7p/4KP2/7P/8 w - -	c5d5 e6d5 e3d4 f5e6 h2h3	0	2	r-defence,r-endgame
+rKYPF	8/8/8/7p/6pK/R3r1P1/5k2/8 w - -	a3e3 f2e3 h4h5 e3f3 h5h4	0	2	r-endgame
+rWi5r	8/5p2/6p1/r3R2k/5PpP/6K1/6P1/8 b - -	a5e5 f4e5 g6g5 h4g5 h5g5	0	2	r-endgame
+sFYkw	8/4k3/7p/R6P/3K4/6p1/4r1P1/8 w - -	a5e5 e2e5 d4e5 e7f7 e5f5	0	2	r-defence,r-endgame
+SHowH	1r1R4/4Kp2/5Pk1/6P1/8/8/8/8 b - -	b8d8 e7d8 g6g5 d8e7 g5g6	0	2	r-endgame
+SJWqT	8/8/8/4k3/r5p1/4K1P1/4R3/8 b - -	a4e4 e3d2 e4e2 d2e2 e5e4	0	2	r-attack,r-defence,r-endgame
+srfPZ	8/8/8/p2kp2r/P1pP4/2P5/3KR3/8 w - -	e2e5 h5e5 d4e5 d5e5 d2e3	0	2	r-defence,r-endgame
+SSRNJ	8/5p2/7k/r4P1p/5K1R/7P/8/8 b - -	a5a4 f4g3 a4h4 g3h4 f7f6 h4g3 h6g5	0	2	r-quiet,r-endgame
+Sz24t	8/5r2/3p2kp/1p1PpR2/p1p1P1PK/P1P5/1P6/8 w - -	f5f7 g6f7 h4h5 f7g7 g4g5 h6g5 h5g5	0	2	r-endgame
+T53ne	8/8/8/8/6p1/5pK1/4kP2/R2r4 w - -	a1d1 e2d1 g3g4 d1e2 g4g3	0	2	r-endgame
+t5APd	8/p1k3p1/1p3p1p/1P3P1P/P2R2P1/3K4/8/6r1 b - -	g1d1 d3c4 d1d4 c4d4 c7d6 d4c4 d6e5	0	2	r-attack,r-endgame
+T95si	8/8/8/8/4kp2/5R1K/4r1P1/8 b - -	e2e3 h3g4 e3f3 g2f3 e4e3	0	2	r-endgame
+tD5dI	8/3kr1pp/2p5/4R3/4KP2/2P4P/8/8 w - -	e5e7 d7e7 e4e5	0	2	r-defence,r-endgame
+tgTVW	8/8/4kr2/5R2/4Kp2/5P2/8/8 w - -	f5f6 e6f6 e4f4	0	2	r-endgame
+TlwpP	8/p5p1/3k3p/1p1r1p2/1P3P2/3RK1P1/P6P/8 b - -	d5d3 e3d3 d6d5 d3e3 d5c4	0	2	r-endgame
+TMyny	8/3rk3/5p2/2KR1P2/8/8/8/8 w - -	d5d7 e7d7 c5d5	0	2	r-defence,r-endgame
+tRRpt	8/8/8/4pB2/4Pk2/6p1/4rpK1/5R2 b - -	e2e1 f1f2 g3f2	0	2	r-advanced
+UAwKC	5R2/8/8/5p1p/6pk/4P2r/5PK1/8 w - -	f8f5 h3f3 f5f3 g4f3 g2f3	0	2	r-endgame
+uDIQM	8/5kp1/4R3/4K3/4P3/8/8/4r3 b - -	e1e4 e5e4 f7e6	0	2	r-deflection,r-endgame
+uNHTZ	8/3rk3/3Rp2p/4P1p1/K5P1/7P/8/8 w - -	d6d7 e7d7 a4b5 d7c7 b5c5	0	2	r-defence,r-endgame
+uo59s	8/8/6p1/4k1Pp/7P/3r1RK1/8/8 b - -	d3f3 g3f3 e5f5	0	2	r-endgame
+USS5j	8/8/2p3p1/1p1k4/1P1p2KP/P2PrR2/8/8 w - -	f3e3 d4e3 g4f3 d5d4 f3e2 d4e5 e2e3	0	2	r-endgame
+uznyR	8/5R2/2rk2p1/p4p1p/P4P1P/1K4P1/8/8 w - -	f7f6 d6c5 f6c6 c5c6 b3c4	0	2	r-attack,r-defence,r-endgame
+v5sRn	8/3kr3/1R6/4pK2/4P3/8/8/8 w - -	b6b7 d7d6 b7e7 d6e7 f5e5	0	2	r-endgame
+vaiB0	8/6k1/5p1p/4r2P/5KP1/8/4R3/8 w - -	e2e5 f6e5 f4e5 g7f7 e5f5	0	2	r-defence,r-endgame
+vGnSD	8/4R1p1/5r1k/4KP2/8/8/8/8 w - -	e7e6 h6g5 e6f6 g7f6 e5e6 g5f4 e6f6	0	2	r-endgame
+VIQVF	8/8/2p5/1kP3r1/2R5/1K6/8/8 b - -	g5g3 c4c3 g3c3 b3c3 b5c5	0	2	r-attack,r-endgame
+vPAAf	8/5p2/4p1p1/2k1P1P1/3RKP2/2r5/8/8 b - -	c3c4 d4c4 c5c4	0	2	r-endgame
+w2hEk	8/8/6Rp/2k2p2/2r2P2/3K3P/8/8 w - -	g6c6 c5c6 d3c4	0	2	r-deflection,r-endgame
+WD04G	8/8/2R1p3/2K1Pk2/5P2/5r2/8/8 b - -	f3c3 c5b5 c3c6 b5c6 f5f4 c6d6 f4f5	0	2	r-endgame
+WESlg	2R5/8/6p1/7p/5krP/7K/6P1/8 w - -	c8c4 f4f5 c4g4 h5g4 h3g3 f5e5 g3g4	0	2	r-endgame
+wmWhx	8/1R6/1p1kr3/2p5/2Pp1K2/3P4/8/8 w - -	b7b6 d6d7 b6e6 d7e6 f4e4	0	2	r-endgame
+WpcPo	6R1/8/5k2/5p1p/6rP/5KP1/8/8 w - -	g8g4 f5g4 f3f4	0	2	r-endgame
+WRCac	8/5pk1/5rp1/7p/5R1P/5PK1/6P1/8 w - -	f4f6 g7f6 g3f4 g6g5 h4g5	0	2	r-endgame
+wZaEK	8/7R/5Kp1/3k1p2/5P2/3r4/8/8 w - -	h7d7 d5e4 d7d3 e4d3 f6g6 d3e4 g6g5	0	2	r-endgame
+x1emg	8/5pk1/5R2/5KPp/7P/8/r7/8 b - -	a2f2 f5e5 f2f6 g5f6 g7g6 e5e4 g6f6	0	2	r-endgame
+X2FTq	8/5p2/3K1Pk1/5r2/7p/5R2/7P/8 w - -	f3f5 g6f5 d6e7 f5g6 h2h3 g6g5 e7f7	0	2	r-quiet,r-endgame
+x2P3f	8/8/8/1p1pk1p1/1P1R1rP1/2P1K3/8/8 w - -	d4f4 g5f4 e3f3 e5f6 f3f4	0	2	r-endgame
+xaVso	8/1p3k2/1Pp2P2/p1P1K3/P2R4/8/8/3r4 b - -	d1d4 e5d4 f7f6 d4e4 f6e6	0	2	r-defence,r-endgame
+xgRIX	8/8/1p2k1p1/p1r1R3/P4PP1/1P3K2/8/8 b - -	c5e5 f4e5 e6e5 f3e3 g6g5	0	2	r-defence,r-endgame
+xltfl	8/8/R1p3k1/3p1r2/3P2K1/2P5/8/8 w - -	a6c6 f5f6 c6f6 g6f6 g4f4	0	2	r-attack,r-defence,r-endgame
+XmnCN	3r4/p5p1/4k2p/5p2/5P2/3RK1P1/P6P/8 b - -	d8d3 e3d3 e6d5	0	2	r-defence,r-endgame
+xOO6B	8/8/p2k2p1/Pp1p1p2/2rR1P1P/2P1K3/1P6/8 w - -	d4c4 b5c4 e3d4 d6c6 d4e5	0	2	r-endgame
+xuwg8	8/8/8/8/7p/6pK/R3r1P1/5k2 w - -	a2e2 f1e2 h3h4 e2f2 h4h3	0	2	r-endgame
+XXl5a	8/r5p1/Pk1p1p1p/R1pPpP1P/KpP1P3/4P3/8/8 b - -	a7a6 a5a6 b6a6 a4b3 a6a5 b3a2 a5a4 a2b2 b4b3	0	2	r-endgame
+Y4Jye	8/8/1p1k3p/p1p1r1p1/P1P3P1/1P1KR2P/8/8 b - -	e5e3 d3e3 d6e5 h3h4 g5h4	0	2	r-endgame
+y4LYz	8/6p1/1p2k2p/3r3P/P1RpK1P1/8/8/8 w - -	c4c6 d5d6 c6d6 e6d6 e4d4	0	2	r-attack,r-endgame
+Y5AJw	8/8/8/1R3r2/6k1/4Kp2/5P2/8 w - -	b5f5 g4f5 e3f3	0	2	r-endgame
+YACtd	8/8/r3R1p1/3K2Pk/7P/8/8/8 b - -	a6e6 d5e6 h5h4 e6f6 h4h5	0	2	r-endgame
+yBfuh	8/5k2/7p/1p6/1Rr4K/7P/1P6/8 w - -	b4c4 b5c4 h4h5 f7g7 h3h4 g7h7 h5g4	0	2	r-quiet,r-defence,r-endgame
+YEO0j	8/1R6/1p3r1p/4p1kp/2PpP3/3P2PK/8/8 w - -	b7g7 f6g6 g7g6 g5g6 h3h4 g6h7 h4h5	0	2	r-endgame
+YiTym	8/8/p4k2/1p1prp1p/1P4pP/P1PKR1P1/6P1/8 b - -	e5e3 d3e3 f6e5	0	2	r-defence,r-endgame
+yJr6J	8/6p1/2k1p3/1p2P3/pPrp1P1P/P2K4/1PR5/8 b - -	c4c2 d3c2 c6d5 c2d3 g7g6	0	2	r-defence,r-endgame
+YsZSY	8/pR3r2/P3k2p/7P/5K2/8/8/8 w - -	b7f7 e6f7 f4f5	0	2	r-defence,r-endgame
+Z8rNI	8/8/5p2/1r3P1k/4K1Rp/7P/6P1/8 b - -	b5b4 e4f3 b4g4 h3g4 h5g5 f3e3 g5g4	0	2	r-endgame
+ZhcIf	8/8/5k2/p1p1r3/2P2K2/1P1R4/8/8 w - -	d3d6 e5e6 d6e6 f6e6 f4e4	0	2	r-attack,r-defence,r-endgame
+ZOxhh	5rk1/3RK2p/6p1/8/5P2/6P1/8/8 b - -	f8f7 e7e6 f7d7 e6d7 g8f7	0	2	r-defence,r-endgame
+01VR8	8/5p2/1k2p3/pp1rPp1p/5P1P/1P2K1P1/P2R4/8 w - -	d2d5 e6d5 e3d4 b6c6 a2a3	0	3	r-defence,r-endgame
+08Oqo	8/4k3/2R1r3/2Pp4/7p/3K2pP/6P1/8 w - -	c6e6 e7e6 d3d4	0	3	r-endgame
+0LLbt	8/8/4R3/6p1/6k1/7r/5PK1/8 w - -	e6e4 g4f5 g2h3 f5e4 h3g4 e4d3 g4g5	0	3	r-deflection,r-endgame
+1IUSt	8/8/3p4/p2Kp2k/P3P1r1/8/8/6R1 w - -	g1g4 h5g4 d5d6 g4f4 d6d5 f4f3 d5e5	0	3	r-endgame
+1WUp0	8/6p1/5pk1/7p/7P/2r2RP1/5PK1/8 b - -	c3f3 g2f3 g6f5 f3e2 f5g4	0	3	r-endgame
+1yInx	8/8/6p1/5kP1/6r1/6RK/8/8 b - -	g4g3 h3g3 f5g5	0	3	r-endgame
+2E2TQ	8/7p/6k1/1r3Rp1/6P1/6KP/8/8 b - -	b5f5 g4f5 g6f5 g3f3 h7h5	0	3	r-defence,r-endgame
+2h9xx	8/8/8/5p1k/4p2P/r6R/5PK1/8 b - -	a3h3 g2h3 f5f4 h3g2 h5h4	0	3	r-quiet,r-endgame
+3m2Y1	5R2/5rp1/4pkp1/3p1p2/3P1K1P/4P1P1/8/8 w - -	f8f7 f6f7 f4g5 f7e7 g5g6	0	3	r-endgame
+3WlFk	8/8/5p2/5k2/2r3Rp/5K1P/5P2/8 b - -	c4g4 h3g4 f5g5	0	3	r-endgame
+3zwyk	8/5pk1/4r1p1/4R1Pp/5P2/5K1P/8/8 w - -	e5e6 f7e6 f3e4 g7f7 e4e5 f7e7 h3h4 e7f7 e5d6	0	3	r-quiet,r-endgame
+466P7	8/8/4pk2/6R1/6K1/1r4P1/8/8 b - -	b3g3 g4g3 f6g5 g3f3 g5f5 f3e3 f5e5	0	3	r-deflection,r-defence,r-endgame
+48LDR	8/6pp/2k2p2/p1B4P/P1K2PP1/2N4r/8/8 b - -	h3c3 c4c3 c6c5 c3d3 c5b4	0	3	r-deflection
+4BlnZ	8/6p1/7k/r4R2/6KP/8/8/8 b - -	a5f5 g4f5 h6h5 f5f4 h5h4	0	3	r-endgame
+4qnM7	8/R4r2/4k1p1/6P1/2K5/8/8/8 w - -	a7f7 e6f7 c4d5 f7e7 d5e5	0	3	r-defence,r-endgame
+5HbFm	8/6p1/3k2p1/1p1rRpP1/3p1P2/1P1K3P/8/8 w - -	e5d5 d6d5 b3b4 d5e6 d3d4	0	3	r-quiet,r-endgame
+5Xm8Y	8/8/8/5rk1/5R2/5pK1/5P2/8 w - -	f4f5 g5f5 g3f3	0	3	r-endgame
+66HtT	8/8/5kp1/R4r1p/4Kp1P/6P1/8/8 w - -	a5f5 g6f5 e4f4 f6g6 f4e5	0	3	r-endgame
+6tKnj	8/7r/4k1p1/4P3/8/4RK2/8/8 b - -	h7h3 f3e4 h3e3 e4e3 e6e5 e3f3 e5f5 f3g3 f5g5	0	3	r-attack,r-defence,r-endgame
+6YdsJ	8/5pk1/5rp1/7p/5R1P/5PK1/6P1/8 w - -	f4f6 g7f6 g3f4 f6e7 f4g5	0	3	r-endgame
+6zv2H	8/8/6k1/8/2r2RKp/5P2/5P2/8 b - -	c4f4 g4f4 g6h5 f4e3 h4h3	0	3	r-endgame
+7Eool	8/p5pk/8/Pr3RpP/6P1/6K1/8/8 b - -	b5f5 g4f5 h7h6 g3g4 a7a6 g4f3 h6h5 f3g3 g5g4	0	3	r-quiet,r-defence,r-endgame
+7sYQm	8/1kp5/1r6/2K5/2Q5/8/8/8 b - -	b6c6 c5b4 c6c4 b4c4 b7c6	0	3	r-skewer,r-defence,r-queenrook
+7xdKj	8/6p1/7k/3r3P/6RK/8/8/8 b - -	d5h5 h4g3 h5g5 g3f4 g5g4 f4g4 h6g6	0	3	r-defence,r-endgame
+88aAI	8/8/8/4kp2/2r1P2R/8/4K3/8 b - -	c4e4 h4e4 e5e4 e2f2 e4f4	0	3	r-defence,r-endgame
+89m67	8/5pk1/4r3/3KQ3/8/8/8/8 b - -	e6e5 d5e5 g7g6 e5f4 g6f6	0	3	r-defence
+8vmqd	8/8/8/5Kp1/6R1/5Prk/8/8 b - -	g3g4 f3g4 h3h4	0	3	r-endgame
+98cGT	8/8/2p1k3/1p1pr1p1/pP4P1/P1P1RP2/5K2/8 w - -	e3e5 e6e5 f2e3 c6c5 b4c5	0	3	r-endgame
+9ekZt	8/5p2/5kp1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 f6f5 f3e3 f5g4	0	3	r-endgame
+9S3hD	8/5p2/4k3/3pP3/3P2K1/5R2/8/5r2 b - -	f1f3 g4f3 e6f5	0	3	r-endgame
+9sLm7	8/1p1R1r2/p1p1p1k1/2P5/1P2P1K1/8/8/8 w - -	d7f7 g6f7 g4g5	0	3	r-defence,r-endgame
+9y1tH	4r3/3k4/p5pp/1p2Rp2/2pP1P1P/P1P1K3/1P6/8 w - -	e5e8 d7e8 d4d5 e8e7 e3d4 e7d6 a3a4 b5a4 d4c4	0	3	r-deflection,r-quiet,r-endgame
+A5HQi	8/8/6k1/5r2/1R3pK1/5P2/8/8 w - -	b4b6 f5f6 b6f6 g6f6 g4f4	0	3	r-attack,r-endgame
+A9TyM	8/r7/4k3/4Pp2/P4K1R/8/8/8 b - -	a7a4 f4g3 a4h4 g3h4 e6e5 h4g3 e5e4 g3f2 e4f4	0	3	r-defence,r-endgame
+AB91r	8/8/8/7p/6pk/4p1r1/6PK/4R3 w - -	e1e2 h4g5 h2g3	0	3	r-endgame
+aCZ3A	8/8/6p1/4k3/6KR/5P2/7r/8 b - -	h2h4 g4h4 e5f4 h4h3 f4f3 h3h4 f3f4	0	3	r-defence,r-endgame
+AItJB	8/8/4k3/8/2R1pK2/6P1/8/4r3 w - -	c4e4 e1e4 f4e4 e6f7 e4f5 f7g7 f5g5	0	3	r-defence,r-endgame
+AJxVc	8/5pk1/5rp1/7p/5R1P/4K1P1/5P2/8 w - -	f4f6 g7f6 e3f4 f6e6 f4g5	0	3	r-endgame
+Akxtu	4k3/p3r1p1/1p4Rp/1P1K2p1/P5P1/7P/8/8 w - -	g6e6 e7e6 d5e6	0	3	r-endgame
+Ar9pV	8/8/3p1kp1/3R3p/4PK1P/3r1P2/8/8 b - -	d3d5 e4d5 g6g5 h4g5 f6g6 f4e3 g6g5	0	3	r-endgame
+b2Z4F	8/8/6pp/5k2/5P1P/r4RK1/8/8 b - -	a3f3 g3f3 h6h5 f3g3 f5e4	0	3	r-quiet,r-endgame
+bAD3E	8/8/5kp1/5p2/1p2rP2/1P2R1K1/5P2/8 w - -	e3e4 f5e4 g3g4 e4e3 f2e3	0	3	r-endgame
+bC32j	8/8/p3k3/5p1p/1P3P1P/r2R4/3K4/8 b - -	a3d3 d2d3 e6d5 d3c3 d5e4	0	3	r-endgame
+bC7X6	8/5p2/6k1/4R3/6P1/4K3/8/5r2 b - -	f1e1 e3d4 e1e5 d4e5 g6g5 e5e4 g5g4	0	3	r-endgame
+bqnFP	8/5kp1/5rRp/4K2P/6P1/8/8/8 w - -	g6f6 g7f6 e5f5 f7g7 f5e6	0	3	r-endgame
+bRApb	8/8/4Kpk1/5p1p/4r2P/6P1/4RP2/8 w - -	e2e4 f5e4 e6d5 g6f5 d5d4 e4e3 d4e3	0	3	r-endgame
+bxwWh	8/1p3p2/r4k2/PR3P1p/5K1P/8/8/8 w - -	b5b6 a6b6 a5b6 f6e7 f4g5	0	3	r-endgame
+byY2M	8/8/6p1/7k/3r3P/6RK/8/8 b - -	d4h4 h3g2 h4g4 g2f3 g4g3 f3g3 h5g5	0	3	r-defence,r-endgame
+C3alH	8/1K6/p7/1p2k3/1P1r3R/8/8/8 w - -	h4d4 e5d4 b7a6 d4c4 a6a5	0	3	r-endgame
+CHb39	8/8/8/5pk1/1R5r/5K2/6P1/8 w - -	b4h4 g5h4 f3f4 h4h5 f4f5	0	3	r-endgame
+cNFE4	8/8/4p3/3k4/5P2/4K3/r3R3/8 b - -	a2e2 e3e2 d5e4 f4f5 e6f5 e2f2 e4f4	0	3	r-defence,r-endgame
+cniaw	8/8/1p4k1/1Pr2Rp1/4K1P1/8/8/8 b - -	c5f5 g4f5 g6f6	0	3	r-endgame
+cvg7I	8/6pp/5k2/5P1P/2r2RK1/8/8/8 b - -	c4f4 g4f4 h7h6 f4e4 f6g5 e4e5 g5h5 f5f6 g7f6	0	3	r-quiet,r-endgame
+D06kn	8/5p2/4k1p1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 e6f5 f3e3 f5g4	0	3	r-endgame
+D2mLy	8/5p2/2k1p3/1p1rP3/pP1RK3/P7/8/8 w - -	d4d5 e6d5 e4d4 c6b6 d4d5	0	3	r-endgame
+d6qw7	2r5/5k2/4R3/2N1p3/2K5/8/8/8 b - -	c8c5 c4c5 f7e6 c5c4 e6f5 c4d3 f5f4 d3e2 f4e4	0	3	r-defence
+d7pCA	8/3R1p2/3K1Pk1/6P1/8/8/8/4r3 b - -	e1d1 d6e7 d1d7 e7d7 g6g5 d7e7 g5g6	0	3	r-endgame
+D7SHr	8/8/1p1kr3/1R6/2KP4/8/8/8 w - -	b5b6 d6d7 b6e6 d7e6 c4c5 e6d7 c5d5	0	3	r-defence,r-endgame
+d8sFc	r7/8/2p2k1p/1p1p3P/3P1P2/R4K2/1P6/8 b - -	a8a3 b2a3 f6f5 f3g3 f5e4 f4f5 e4f5	0	3	r-endgame
+dbCTt	4r3/p2kr3/1p3p1p/3p1P1P/1P6/P1K5/4R3/4R3 w - -	e2e7 e8e7 e1e7 d7e7 c3d4 e7d7 d4d5 a7a6 a3a4	0	3	r-attack,r-defence,r-endgame
+Dyc6i	8/8/5p2/6kp/5RP1/r4R1K/8/8 b - -	a3f3 f4f3 h5g4 h3g2 g4f3 g2f3 g5f5	0	3	r-fork,r-attraction,r-defence,r-endgame
+ei02A	8/5pk1/1R3rp1/7p/7P/4K1P1/5P2/8 w - -	b6f6 g7f6 e3f4 f6e7 f4g5	0	3	r-endgame
+Ese5l	8/8/8/6p1/4kr1p/5R1P/5KP1/8 b - -	f4f3 g2f3 e4f4 f2e2 f4g3	0	3	r-endgame
+et2ng	8/8/3k1p2/1p3P2/p3KP2/P1R4r/1P6/8 b - -	h3c3 b2c3 d6c5 e4d3 c5d5 c3c4 b5c4	0	3	r-endgame
+ex3tB	8/8/p2k1p1p/Pp5P/1Pp2KP1/2PrR3/8/8 b - -	d3e3 f4e3 d6e5 e3f3 f6f5 g4f5 e5f5	0	3	r-endgame
+ExN0M	8/8/5p2/4p2k/4PrR1/5PK1/8/8 b - -	f4g4 f3g4 h5g5 g3f3 g5h4	0	3	r-endgame
+F1en9	8/6p1/4rpk1/8/5KP1/4R1P1/8/8 b - -	e6e3 f4e3 g6g5 e3f3 g7g6 f3g2 g5g4	0	3	r-quiet,r-endgame
+F84G6	8/8/4pkr1/6R1/5P2/6K1/8/8 b - -	g6g5 f4g5 f6g5 g3f3 g5f5 f3e3 f5e5	0	3	r-defence,r-endgame
+fgoAu	8/8/2pR4/1p1r1kp1/p4p2/P1P4P/1P3KP1/8 w - -	d6d5 c6d5 f2f3 d5d4 c3d4	0	3	r-endgame
+fKSOw	4R3/8/p3rk2/1p4p1/4K1P1/P7/1P6/8 w - -	e8e6 f6e6 b2b4 a6a5 b4a5	0	3	r-quiet,r-endgame
+FKwB5	8/8/5k1p/6p1/4PrRP/8/4K3/8 w - -	g4f4 g5f4 e2f3 f6e5 h4h5	0	3	r-defence,r-endgame
+FKyVU	8/8/8/4pk2/3r2P1/6R1/6K1/8 b - -	d4g4 g3g4 f5g4 g2f2 g4f4 f2e2 f4e4	0	3	r-defence,r-endgame
+FQHXZ	8/5p2/4k1p1/7p/7P/r4RP1/5PK1/8 b - -	a3f3 g2f3 e6f5 f3e3 f5g4	0	3	r-endgame
+fQkQI	8/5p2/5kp1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 f6f5 f3e3 f5g4	0	3	r-endgame
+FW93E	8/8/2p2rk1/1p3Rp1/p2PK1P1/P1P5/1P6/8 b - -	f6f5 g4f5 g6f6 e4f3 f6f5	0	3	r-endgame
+gDSwt	8/8/p7/1p1rkpp1/1P4P1/5K2/P2R4/8 w - -	d2d5 e5d5 g4f5 d5e5 f3g4 e5f6 a2a3	0	3	r-defence,r-endgame
+Gpntx	8/8/8/6p1/5Pk1/8/3r1R2/5K2 b - -	d2f2 f1f2 g4f4 f2g2 f4g4	0	3	r-defence,r-endgame
+hdKkF	8/8/6p1/4kr1p/5R1P/5KP1/8/8 b - -	f5f4 g3f4 e5f5 f3g3 f5e4	0	3	r-endgame
+hgED8	8/8/8/5K2/5p1p/5PkP/4R1r1/8 w - -	e2g2 g3g2 f5g4 g2f2 g4f4	0	3	r-endgame
+hVXNi	8/5k2/8/3R1pK1/3P4/8/8/5r2 w - -	d5f5 f1f5 g5f5 f7e7 f5e5 e7d7 e5d5	0	3	r-defence,r-endgame
+iCdNW	8/8/4k1p1/pp1p1p1p/2rR1P1P/P1P1K1P1/1P6/8 w - -	d4c4 b5c4 e3d4 e6d6 a3a4 d6c6 d4e5	0	3	r-quiet,r-endgame
+IJj42	8/p3r1p1/6P1/R5K1/P3k3/8/8/8 b - -	e7e5 a5e5 e4e5 a4a5 a7a6	0	3	r-defence,r-endgame
+IMdlq	8/1p6/p3k1p1/P3r1P1/1P1K2R1/8/8/8 w - -	g4e4 e5e4 d4e4 e6d6 e4d4	0	3	r-pin,r-defence,r-endgame
+IS6eM	4k3/4r1R1/8/6p1/3K4/5P2/8/8 w - -	g7e7 e8e7 d4e5 g5g4 f3g4 e7f7 e5f5 f7g7 f5g5	0	3	r-defence,r-endgame
+IsZ34	8/8/8/5p2/2r2Pk1/5R2/6K1/8 b - -	c4c2 f3f2 c2f2 g2f2 g4f4	0	3	r-attack,r-endgame
+iZGz9	8/5p2/5Pk1/5r2/5RK1/8/8/8 b - -	f5f4 g4f4 g6f6	0	3	r-endgame
+j07Mq	8/6p1/7k/4rR1P/6KP/8/8/8 b - -	e5f5 g4f5 h6h5 f5f4 h5h4	0	3	r-endgame
+Ja092	8/8/1pk3p1/p5Rp/P1P3rP/2K3P1/8/8 b - -	g4g5 h4g5 c6c5 c3d3 c5b4	0	3	r-endgame
+ja1jk	8/p3r3/1p2k2p/2pR2p1/2P1K1P1/1P5P/P7/8 w - -	d5e5 e6d7 e5e7 d7e7 e4e5	0	3	r-attack,r-defence,r-endgame
+jII4h	5R2/8/5rp1/4k1p1/5p2/5K1P/6P1/8 w - -	f8f6 e5f6 f3g4 f6g7 g4g5	0	3	r-endgame
+jL6HC	8/1p6/8/R7/1P1k1pK1/r4P2/8/8 b - -	a3a5 b4a5 d4e3 g4f5 e3f3 a5a6 b7a6	0	3	r-endgame
+jOdzp	8/2R5/3kp3/1p1r1p2/1P1P1K2/4P3/8/8 w - -	c7c5 d5c5 d4c5	0	3	r-endgame
+jQNej	8/6p1/6k1/r4Rp1/4K1P1/5P2/8/8 b - -	a5f5 g4f5 g6f6 e4d4 f6f5	0	3	r-endgame
+JWdrT	8/2R5/p7/1k6/1P1rp3/P7/2K5/8 b - -	d4c4 c7c4 b5c4 a3a4 c4b4	0	3	r-endgame
+jwUCn	8/6RN/4k3/8/7n/6KP/5r2/8 b - -	f2g2 g3h4 g2g7 h7g5 e6f5	0	3	r-skewer
+JzT8i	5k2/1R4p1/2p5/1r6/1P6/p7/P6P/6K1 w - -	b7b5 c6b5 g1f2 f8e7 f2e3 e7d6 e3d4	0	3	r-defence,r-endgame
+k5Owr	4R3/8/8/4r3/3k4/4pK2/6P1/8 w - -	e8e5 d4e5 f3e3 e5f6 e3f4 f6g6 f4g4	0	3	r-defence,r-endgame
+KDRHb	8/4rk2/6p1/1p3p1p/1Pp2P1P/2P1R3/4K1P1/8 w - -	e3e7 f7e7 e2e3 e7e6 e3d4 e6d6 g2g3 d6c6 d4e5	0	3	r-quiet,r-endgame
+KOn7Y	8/4k3/8/1r2pK2/6P1/4R3/8/8 w - -	e3e5 b5e5 f5e5 e7f7 e5f5 f7g7 f5g5	0	3	r-defence,r-endgame
+KTJyX	8/8/6p1/6k1/R4r1p/5P1K/6P1/8 w - -	a4f4 g5f4 h3h4	0	3	r-endgame
+kUtyb	8/5p2/5kp1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 f6f5 f3e3 f5g4	0	3	r-endgame
+Kx7LU	8/5p2/4k1p1/7p/7P/1r3RP1/4KP2/8 b - -	b3f3 e2f3 e6f5 f3e3 f5g4	0	3	r-endgame
+ky82k	3r4/3P4/p3k1pp/1p3p2/1P1R1P1P/P2K2P1/8/8 b - -	d8d7 d4d7 e6d7 d3d4 d7d6	0	3	r-defence,r-endgame
+lsEs2	4r3/pp6/3k2p1/1P2R1P1/P2p1P2/3P1K2/8/8 b - -	e8e5 f4e5 d6e5 f3g4 b7b6 g4g3 e5f5 g3f3 f5g5	0	3	r-quiet
+lYLCL	8/6k1/4p1p1/3rR1P1/8/2K5/8/8 w - -	e5d5 e6d5 c3d4 g7f7 d4d5 f7e7 d5e5	0	3	r-defence,r-endgame
+LYlKT	8/8/1p2k2p/6p1/1PrRp1P1/4P2P/4K3/8 b - -	c4d4 e3d4 e6d5 e2e3 b6b5	0	3	r-defence,r-endgame
+m2DEP	8/3R4/p2r2p1/Pp1k1p1p/1P3P1P/3K2P1/8/8 w - -	d7d6 d5d6 d3d4 d6d7 d4d5	0	3	r-defence,r-endgame
+M3dSy	8/R3rk1p/4p1p1/4K1P1/7P/5P2/8/8 w - -	a7e7 f7e7 f3f4 e7f7 e5d6	0	3	r-quiet,r-endgame
+m7Akd	8/8/6p1/5k1p/R5rP/5p1K/5P2/8 w - -	a4g4 h5g4 h3g3 f5e4 g3g4	0	3	r-endgame
+MULsl	8/8/8/p3kr2/R7/8/5PK1/8 w - -	a4a5 e5e6 a5f5 e6f5 g2f3	0	3	r-defence,r-endgame
+MW5LH	8/8/p1kr2p1/1p3p1p/1P3P1P/P1KR2P1/8/8 b - -	d6d3 c3d3 c6d5 d3d2 d5d4	0	3	r-defence,r-endgame
+n4Xhh	8/8/5R2/6p1/5r2/4kPK1/8/8 w - -	f6f4 g5f4 g3g4	0	3	r-endgame
+n9KXR	8/8/5kp1/p2p4/Pp1P2KP/1Pr2R2/8/8 b - -	c3f3 g4f3 f6f5 f3g3 f5e4	0	3	r-endgame
+nAyeo	5R2/8/4p1k1/2r2P2/8/5K2/8/8 b - -	c5f5 f8f5 g6f5 f3e3 f5e5	0	3	r-defence,r-endgame
+NGirR	8/p7/4p3/r4k1p/PR2p2P/6PK/5P2/8 w - -	b4b5 a5b5 a4b5 f5e5 g3g4	0	3	r-endgame
+nhWca	8/4r1k1/4p1p1/6Kp/4RP1P/4P3/8/8 b - -	e7f7 e4e5 f7f5 e5f5 e6f5 e3e4 f5e4	0	3	r-endgame
+NQSfr	8/5pk1/8/4Q2r/4K3/8/8/8 b - -	h5e5 e4e5 g7g6 e5f4 g6f6	0	3	r-defence
+nZmW8	8/5p2/1pr2k2/p5p1/P2KP1Pp/1P1R3P/8/8 b - -	c6d6 d4c3 d6d3 c3d3 f6e5 d3e3 f7f6 e3f3 e5d4	0	3	r-quiet,r-endgame
+ObDi7	8/8/5kp1/5rRp/4K2P/6P1/8/8 w - -	g5f5 g6f5 e4f4 f6g6 f4e5	0	3	r-endgame
+odGVM	8/8/n1kr4/R7/2Kp4/1P6/8/8 w - -	a5a6 c6c7 a6d6 c7d6 c4d4 d6c6 d4c4 c6b6 c4b4	0	3	r-hanging,r-defence
+ODQ8w	8/5p2/8/4k1p1/4P3/5PK1/r5R1/8 b - -	a2g2 g3g2 e5f4 g2f2 f7f6	0	3	r-defence,r-endgame
+Oe5CS	8/6p1/1R2rk2/6pP/8/7K/6P1/8 w - -	b6e6 f6e6 h3g4 e6f6 g2g3 f6e6 g4g5	0	3	r-quiet,r-endgame
+oFbt8	8/4rk2/2p3p1/1pPpR2p/pP1P1K1P/P5P1/8/8 w - -	e5e7 f7e7 f4e5 e7f7 e5d6	0	3	r-endgame
+ohHxI	8/4R3/1p2r1p1/2pk2P1/P2p1P2/1P3K2/8/8 w - -	e7e6 d5e6 f3e4 d4d3 e4d3	0	3	r-endgame
+OIRLQ	8/7p/2krR3/p1p3pP/P5P1/1P2K3/8/8 w - -	e6d6 c6d6 e3e4 d6e6 h5h6 e6d6 e4f5	0	3	r-endgame
+oveOa	1R6/8/4k3/4rp2/6pP/6P1/5K2/8 w - -	b8e8 e6d6 e8e5 d6e5 f2e3 f5f4 g3f4 e5f5 h4h5	0	3	r-defence,r-endgame
+P4h5e	8/8/1p3k1p/p7/P6P/1P3rRK/8/8 b - -	f3g3 h3g3 f6f5	0	3	r-defence,r-endgame
+P6I3T	8/8/8/7p/4kq2/5R1K/6P1/8 w - -	f3f4 e4f4 h3h4 f4e3 h4h5 e3f2 g2g4	0	3	r-defence
+PfzgX	8/8/2p2r2/p4k1p/P3R3/1P4KP/8/8 w - -	e4f4 f5e6 f4f6 e6f6 g3f4	0	3	r-defence,r-endgame
+PicQA	8/8/8/8/R3nkPK/6r1/8/8 w - -	a4e4 f4e4 h4g3 e4e5 g3h4 e5f6 h4h5 f6g7 h5g5	0	3	r-deflection,r-defence
+PIrqN	5R2/8/3p1rk1/p1p3p1/2P3P1/PP3K2/8/8 w - -	f8f6 g6f6 f3e4 f6e6 a3a4 e6f6 e4d5 f6e7 d5c6	0	3	r-quiet,r-endgame
+PLBY3	8/8/6pK/6R1/5krP/8/8/8 b - -	g4g5 h4g5 f4f5 h6g7 f5g5	0	3	r-endgame
+pLihN	8/8/8/1p1rkp1p/p2R2pP/P1PK2P1/1P6/8 b - -	d5d4 c3d4 e5d5 d3e3 d5c4 d4d5 c4d5	0	3	r-endgame
+PLzJu	8/4p3/p1r3p1/P1p2kPp/2R2P1P/4KP2/8/8 w - -	c4e4 c6e6 e4e6 f5e6 e3e4	0	3	r-defence,r-endgame
+PRGg6	8/8/5pp1/5k1p/7P/5KP1/r3RP2/8 b - -	a2e2 f3e2 f5g4	0	3	r-endgame
+pVjVS	8/1R6/1p1r1p2/p1p1kp1p/P1P3pP/4K1P1/1P3P2/8 w - -	b7e7 d6e6 e7e6 e5e6 e3f4 e6f7 f4f5	0	3	r-endgame
+q3Cz6	8/8/8/5q2/5k2/6R1/5PK1/8 w - -	g3f3 f4e4 f3f5 e4f5 g2f3	0	3	r-skewer,r-defence,r-queenrook
+Q3v2P	8/5pk1/4p3/4RrP1/5PK1/8/8/8 b - -	f5e5 f4e5 g7g6 g4h4 g6f5	0	3	r-endgame
+Q9FrL	8/8/5R1p/6pk/6rP/6PK/8/8 w - -	f6h6 h5h6 h3g4 g5h4 g4h4 h6g6 h4g4	0	3	r-deflection,r-defence,r-endgame
+qEx77	8/8/3R2p1/6k1/6r1/2P2K2/8/8 w - -	d6g6 g5g6 f3g4 g6f6 g4f4 f6e6 f4e4 e6d6 e4d4	0	3	r-deflection,r-defence,r-endgame
+QnlTs	8/5p2/4p1p1/1k1pP2p/2rP1P1P/2RK2P1/8/8 w - -	c3c4 d5c4 d3c3 b5c6 c3c4	0	3	r-endgame
+QpH0c	8/8/5pp1/4k3/4P1P1/3rRK2/8/8 b - -	d3e3 f3e3 g6g5 e3f3 e5d4	0	3	r-quiet,r-endgame
+Qrlkv	8/8/6p1/1R3r2/4kPK1/8/8/8 w - -	b5f5 g6f5 g4g5	0	3	r-endgame
+QV6v8	5R2/8/4p3/2p2r2/2P5/3K1Pk1/8/8 w - -	f8f5 e6f5 d3e3 g3h2 e3f4	0	3	r-endgame
+qVX3m	8/6p1/5pk1/5r1p/5R1P/6P1/5PK1/8 b - -	f5f4 g3f4 g6f5 g2f3 g7g6 f3e3 f5g4	0	3	r-quiet,r-endgame
+r220W	8/8/8/6rk/2R4p/7K/5P2/8 w - -	c4h4 h5g6 h4g4 g6f5 g4g5 f5g5 h3g3 g5f5 g3f3	0	3	r-defence,r-endgame
+r87AO	8/5rk1/5R1p/4K1pP/6P1/8/8/8 w - -	f6f7 g7f7 e5f5	0	3	r-endgame
+RBpuV	8/p7/8/1p2k1p1/1P2r1p1/P3R1P1/5PK1/8 b - -	e4e3 f2e3 e5e4 g2f2 e4d3	0	3	r-endgame
+RGusT	8/8/5k2/3K1r2/2pP4/8/8/5R2 w - -	f1f5 f6f5 d5c4 f5e6 c4c5 e6d7 c5d5	0	3	r-defence,r-endgame
+rhjV0	3r4/8/1p2k1pp/p3P3/2PR4/1P1K3P/1P6/8 b - -	d8d4 d3d4 g6g5 c4c5 b6c5	0	3	r-quiet,r-endgame
+RLEJp	8/5pk1/3Rr1p1/4P2p/5K1P/6P1/8/8 w - -	d6e6 f7e6 f4g5 g7f7 g5h6 f7g8 h6g6	0	3	r-endgame
+rsviA	8/8/1kp5/R7/K7/P1r5/8/8 b - -	c3a3 a4a3 b6a5 a3b3 a5b5 b3c3 b5c5	0	3	r-deflection,r-defence,r-endgame
+rWMpf	8/8/3r2p1/5p1p/2k2P1P/4RKP1/8/8 b - -	d6d3 f3e2 d3e3 e2e3 c4c3	0	3	r-defence,r-endgame
+RyCRv	8/6p1/5pk1/7p/7P/2r2RP1/5PK1/8 b - -	c3f3 g2f3 g6f5 f3e3 f5g4	0	3	r-endgame
+s7UsE	8/8/8/2pk1p1p/4rP1P/1P2RK2/8/8 w - -	e3e4 f5e4 f3e3 d5e6 e3e4	0	3	r-endgame
+sbYMJ	8/6p1/5pk1/7p/7P/2r2RP1/5PK1/8 b - -	c3f3 g2f3 g6f5 f3e2 f5g4	0	3	r-endgame
+sczwD	8/8/4k3/8/1r2pK2/4R1P1/8/8 w - -	e3e4 b4e4 f4e4 e6f6 e4f4 f6g6 f4g4	0	3	r-defence,r-endgame
+sg2S0	8/pr6/5pk1/1R4p1/P7/5PK1/5P2/8 b - -	b7b5 a4b5 g6f5 f3f4 g5f4	0	3	r-endgame
+skikR	8/5k2/8/5r2/4Rp2/6K1/5P2/8 w - -	e4f4 f7e6 f4f5 e6f5 g3f3	0	3	r-defence,r-endgame
+SlrRQ	8/8/4kpp1/3p3p/3P3P/3K1RP1/1r3P2/8 b - -	b2b3 d3e2 b3f3 e2f3 e6f5 f3g2 f5e4	0	3	r-endgame
+sm6Rd	3Q4/8/8/4pk2/5n2/4r3/3K4/8 b - -	e3d3 d8d3 f4d3 d2d3 f5f4 d3e2 f4e4	0	3	r-fork,r-defence
+sp9Li	8/r5R1/5pKp/5P1P/6k1/8/8/8 b - -	a7g7 g6g7 g4g5 g7h7 g5h5	0	3	r-endgame
+t1kup	8/8/5p2/3k4/5r1p/2R2P1P/2K5/8 b - -	f4c4 c3c4 d5c4 c2d2 c4d4	0	3	r-defence,r-endgame
+t8slE	8/6p1/5k2/5PR1/6K1/6P1/8/6r1 b - -	g1g3 g4g3 f6g5 f5f6 g7f6	0	3	r-deflection,r-endgame
+tg0IM	8/6R1/6p1/6k1/6r1/4PK2/8/8 w - -	g7g6 g5g6 f3g4 g6f6 g4f4 f6e6 f4e4	0	3	r-deflection,r-defence,r-endgame
+ThtLq	8/3p4/4p1k1/4P1r1/4R2K/6P1/8/8 w - -	e4g4 g5g4 h4g4 d7d5 e5d6	0	3	r-pin,p-enpassant,r-endgame
+TO5Ts	8/8/6pp/5p1k/5P1P/r3RKP1/8/8 b - -	a3e3 f3e3 h5g4 e3f2 g4h3	0	3	r-endgame
+U6kZr	8/5k2/R5p1/4K1Pp/7P/5r2/8/8 w - -	a6f6 f3f6 g5f6 g6g5 h4g5	0	3	r-endgame
+UgJF5	8/3r4/4kpp1/7p/5P1P/3R2P1/3K4/8 b - -	d7d3 d2d3 e6f5 d3e3 f5g4 e3f2 g4h3	0	3	r-endgame
+ul3fP	8/2p1rk2/1p2Rp2/3P1Kp1/2P3P1/8/1P6/8 b - -	e7e6 d5e6 f7e7 b2b4 c7c6 c4c5 b6b5	0	3	r-quiet,r-defence,r-endgame
+uMvwD	8/8/1p2k3/p1r3p1/P5P1/1PR2K2/8/8 w - -	c3c5 b6c5 f3e4 e6d6 e4f5	0	3	r-endgame
+uo4IK	8/3k4/8/1R1pK3/5P2/3r4/8/8 w - -	b5d5 d3d5 e5d5 d7e7 d5e5 e7f7 e5f5	0	3	r-defence,r-endgame
+ur4ys	8/8/5p2/5k1p/5Pr1/7K/6RP/8 w - -	g2g4 h5g4 h3g3 f5g6 g3g4	0	3	r-endgame
+uSp2J	8/8/3rk1pp/1p1R1p2/p1pK1P2/P1P5/1P3P1P/8 w - -	d5d6 e6d6 h2h4 d6e6 d4c5	0	3	r-quiet,r-endgame
+vAG2P	4r3/8/8/5pR1/5P1K/4P3/5k2/8 b - -	e8h8 g5h5 h8h5 h4h5 f2e3 h5g5 e3e4	0	3	r-endgame
+vGrAV	8/8/8/1p3rRp/1P2k2P/7K/8/8 b - -	f5g5 h4g5 e4f5 h3h4 f5g6	0	3	r-endgame
+VnOYC	8/8/p2r2p1/1p1k1p1p/1P3P2/1P2K1P1/6P1/2R5 w - -	c1d1 d5c6 d1d6 c6d6 e3d4 d6c6 d4e5	0	3	r-endgame
+vsShY	5r2/8/2p3k1/1p3Rp1/p1pPK1Pp/P1P4P/1P6/8 b - -	f8f5 g4f5 g6f6 d4d5 c6d5	0	3	r-endgame
+VvE1E	8/p7/1p1k2pp/1Rr1p3/P1P1PpPP/2K2P2/8/8 b - -	c5b5 a4b5 d6c5 c3b3 c5d4	0	3	r-endgame
+VvX7V	8/3kr3/4R3/4pK2/4P3/8/8/8 w - -	e6e7 d7e7 f5e5	0	3	r-endgame
+WCna1	8/8/5kp1/7p/5P1P/2r2R2/6K1/8 b - -	c3f3 g2f3 f6f5 f3g3 f5e4	0	3	r-endgame
+Wt8mR	8/1p5p/p1p3p1/P2k1pP1/1P2rP1P/5K2/4R3/8 w - -	e2e4 f5e4 f3e3 c6c5 b4c5	0	3	r-endgame
+wVxt3	8/8/4k2p/1p2p1pP/1Rr1K1P1/8/1P3P2/8 w - -	b4c4 b5c4 f2f3 e6d6 e4f5	0	3	r-quiet,r-endgame
+X0gEp	8/4k3/3r2R1/1p3p1p/1P1p1P1P/3K4/8/8 w - -	g6d6 e7d6 d3d4 d6e6 d4c5	0	3	r-endgame
+XfBzw	8/8/4r3/3k1p1p/5P1P/1K6/8/4R3 w - -	e1e6 d5e6 b3c4 e6d6 c4d4	0	3	r-defence,r-endgame
+xMFPv	8/6pk/6r1/8/1Q5K/8/8/3b4 b - -	g6g4 b4g4 d1g4 h4g4 h7g6	0	3	r-fork,r-defence
+Xp9LH	8/8/6k1/8/5R1K/5P2/6q1/8 w - -	f4g4 g2g4 h4g4 g6f6 g4f4	0	3	r-fork,r-defence,r-queenrook
+Xr0J0	5R2/8/2p2r2/1p1p1pk1/1P1P4/2P2KP1/8/8 w - -	f8f6 g5f6 f3f4 f6g6 f4e5	0	3	r-endgame
+xVGFp	8/2p5/pp1k2p1/3P4/PPK3Rr/7P/8/8 b - -	h4g4 h3g4 d6e5	0	3	r-endgame
+XYbUd	8/8/6p1/p2k1p1p/1p2rP1P/1P2RKP1/P7/8 w - -	e3e4 f5e4 f3e3 d5c5 e3e4	0	3	r-endgame
+ya4id	8/8/8/3kr1p1/8/8/4Q3/3K4 b - -	e5e2 d1e2 d5e4 e2f2 e4f4 f2g2 f4g4	0	3	r-defence
+Yb8rr	8/4k3/8/r3p1R1/4K1P1/8/8/8 w - -	g5e5 a5e5 e4e5 e7f7 e5f5 f7g7 f5g5	0	3	r-defence,r-endgame
+YEhIR	8/8/8/p2rk1p1/1p3p1p/1P3P1P/P1KR2P1/8 b - -	d5d2 c2d2 e5d4 d2d1 d4d3	0	3	r-defence,r-endgame
+yhcRE	8/8/6p1/3k3p/2p2K1P/2PrR1P1/8/8 w - -	e3d3 c4d3 f4e3 d5c4 e3d2	0	3	r-endgame
+YmAJf	8/8/8/7p/4p1k1/4PrP1/4KR2/8 w - -	f2f3 e4f3 e2f2 g4g5 f2f3	0	3	r-endgame
+YwcSa	8/8/5rk1/5R2/5pK1/5P2/8/8 w - -	f5f6 g6f6 g4f4	0	3	r-endgame
+YyOom	8/8/6kp/R4q2/8/7P/5KP1/8 w - -	a5f5 g6f5 f2f3	0	3	r-defence
+ZqrpB	8/5p2/5Pk1/5r2/5R2/6K1/8/8 b - -	f5f4 g3f4 g6f6	0	3	r-endgame
+ZVP65	8/8/1p2k3/p1p1r2p/P1P1Rp2/1P3P1P/5K2/8 b - -	e5e4 f3e4 e6e5 f2f3 h5h4 f3g4 e5e4	0	3	r-quiet,r-endgame
+zypSs	1r6/8/8/p1Pkp1pp/P1R5/3K1P2/6PP/8 b - -	b8b3 c4c3 b3c3 d3c3 d5c5	0	3	r-attack,r-endgame
+0RY4o	8/8/8/5rp1/R4Pk1/8/5K2/8 b - -	f5f4 a4f4 g4f4	0	4	r-endgame
+0uidm	4r3/1RPk4/1K4p1/6p1/6p1/5P2/8/8 w - -	b7b8 e8c8 b8c8 d7c8 f3g4 c8d7 b6b7	0	4	r-defence,r-endgame
+1pao6	8/8/1p2R3/1P4p1/1K1k1pP1/2r2P2/8/8 w - -	e6d6 d4e5 b4c3 e5d6 c3d4 d6e6 d4e4	0	4	r-deflection,r-endgame
+1qJWu	8/8/6pk/5p1p/p3rP2/P3R1PK/7P/8 w - -	e3e4 f5e4 h3g2 h6g7 g2f2 g7f6 f2e3 f6f5 h2h3	0	4	r-defence,r-endgame
+1sVTB	8/5p2/5k1p/1R3prP/5KP1/5P2/8/8 w - -	b5f5 g5f5 g4f5 f6e7 f4e5 f7f6 e5d5	0	4	r-defence,r-endgame
+3Djwg	8/8/5k2/4p1p1/3R1rP1/4KP2/8/8 w - -	d4f4 e5f4 e3d4 f6e6 d4e4	0	4	r-endgame
+3Okev	8/8/1p6/2kr2pp/2p2p2/P4P1P/1PKR2P1/8 b - -	d5d2 c2d2 c5d4 d2e2 c4c3 b2c3 d4c3	0	4	r-endgame
+3QQsK	8/8/4q2k/8/5RPP/8/6PK/8 w - -	f4f6 e6f6 g4g5 f6g5 h4g5 h6g6 h2h3 g6g5 h3g3	0	4	r-fork,r-sac,r-attack,r-defence,r-queenrook
+4AAYC	6R1/8/5p1p/5p1k/6rP/5KP1/5P2/8 w - -	g8g4 f5g4 f3f4 f6f5 f4e5 h5g6 e5e6	0	4	r-endgame
+4uSGG	8/6p1/7k/5r1P/6RK/8/8/8 b - -	f5h5 h4g3 h5g5 g3f3 g5g4 f3g4 h6g6	0	4	r-defence,r-endgame
+5PB8v	R2r4/4k3/4p2p/4P1p1/2K3P1/7P/8/8 w - -	a8d8 e7d8 c4b5 d8c7 b5c5	0	4	r-defence,r-endgame
+5VZjA	8/k7/P7/1p2r3/8/8/4R3/4K3 b - -	e5e2 e1e2 a7a6 e2d1 a6a5 d1c1 a5a4 c1b2 a4b4	0	4	r-defence,r-endgame
+61xBP	8/4kp2/2Rr2p1/3p1PP1/2pP2K1/2P5/8/8 w - -	c6d6 e7d6 g4f4	0	4	r-defence,r-endgame
+6WN7c	8/8/2R4r/6k1/2p1P3/8/3K4/8 w - -	c6h6 g5h6 d2c3 h6g5 c3c4 g5f6 c4d5 f6e7 d5e5	0	4	r-defence,r-endgame
+73ixm	8/7p/3k4/5pP1/5P2/8/r3RK2/8 b - -	a2e2 f2e2 d6c5 e2d3 c5d5	0	4	r-defence,r-endgame
+77IPm	8/8/8/1r2Rk1p/5PpP/6P1/6K1/8 b - -	b5e5 f4e5 f5e5 g2f1 e5d4 f1e2 d4e4	0	4	r-defence,r-endgame
+7O15X	8/8/5kp1/4r1Rp/5P1P/6K1/8/8 b - -	e5g5 f4g5 f6e5 g3f3 e5f5	0	4	r-endgame
+7SeB4	8/p1R5/1p3kp1/2r4p/7P/1P4K1/2P2P2/8 w - -	c7c5 b6c5 g3f4 c5c4 b3b4	0	4	r-defence,r-endgame
+89uci	8/8/7k/6q1/8/6R1/5PK1/8 w - -	g3g5 h6g5 g2g3 g5f5 g3f3	0	4	r-defence
+8F5xt	8/2k5/3p4/3Pp1p1/r3P1P1/3KR3/8/8 b - -	a4a3 d3e2 a3e3 e2e3 c7b6 e3d3 b6b5 d3c3 b5c5	0	4	r-endgame
+8iQjk	8/3r4/1p2kp2/1P1R2p1/4K1P1/5P2/8/8 w - -	d5d7 e6d7 e4d5	0	4	r-defence,r-endgame
+8Tf2x	8/1p6/1p5R/2p4r/2P1K1k1/PP3p1p/5P2/8 w - -	h6h5 g4h5 e4f3 h5h4 a3a4 h3h2 f3g2 h2h1b g2h1	0	4	r-quiet,r-endgame
+8UzxM	8/8/7r/4pk2/8/4K3/3R3P/8 b - -	h6h3 e3e2 h3h2 e2d1 h2d2 d1d2 f5f4 d2e2 f4e4	0	4	r-attack,r-defence,r-endgame,r-interference
+9cK7E	8/8/5k2/pp3P2/2r5/P3KR2/8/8 b - -	c4c3 e3e4 c3f3 e4f3 f6f5 f3e3 f5e5 e3d3 e5d5	0	4	r-defence,r-endgame
+9CqOm	8/8/4p3/1p1kr1p1/1P4P1/4pP2/2R1K3/8 w - -	c2c5 d5d4 c5e5 d4e5 e2e3 e5d5 f3f4 g5f4 e3f4	0	4	r-endgame
+9n9LW	8/8/3p4/pRr5/P4p2/1P1K1Pk1/8/8 w - -	b5c5 d6c5 d3e4 g3g2 e4f4	0	4	r-endgame
+9wCUt	8/5p2/4k1p1/1r2P1K1/6Pp/7P/8/4R3 b - -	b5e5 e1e5 e6e5 g5h4 e5f4 g4g5 f4f5 h4g3 f5g5	0	4	r-endgame
+9xCZn	8/3r4/p4k1p/1p4p1/1P2K1P1/P3R2P/8/8 b - -	d7e7 e4f3 e7e3 f3e3 f6e5 e3e2 e5e4	0	4	r-defence,r-endgame
+A4vPe	8/8/3r2p1/1p1k1p1p/1P3P1P/4KP2/2R5/8 w - -	c2d2 d5e6 d2d6 e6d6 e3d4 d6c6 d4e5	0	4	r-endgame
+A5PGf	1r6/8/8/5kp1/p1p5/P1P1K3/1P2R1P1/8 b - -	b8e8 e3f2 e8e2 f2e2 f5e4	0	4	r-attack,r-defence,r-endgame
+Abh1p	8/1Rr5/3k1p2/5Ppp/3K4/6PP/8/8 w - -	b7c7 d6c7 d4c5 c7d7 c5d5	0	4	r-defence,r-endgame
+abr8Y	8/3k1p2/3P3r/8/3R1K2/8/8/8 b - -	h6h4 f4e5 h4d4 e5d4 d7d6 d4e4 d6e6 e4f4 e6f6	0	4	r-defence,r-endgame
+AEaKf	8/2pk2p1/R4r2/3P4/3KP3/8/8/8 w - -	a6f6 g7f6 d4c5 d7e7 c5c6	0	4	r-endgame
+AFaM5	8/8/1r6/5PRK/7p/7k/8/8 b - -	b6f6 g5g1 f6f5	0	4	r-endgame
+amttU	8/5p2/5pk1/5r1p/5RpP/4P1P1/5PK1/8 w - -	f4f5 g6f5 f2f3 g4f3 g2f3	0	4	r-endgame
+amXzZ	8/5pk1/7p/4KPr1/3R4/5P2/8/8 w - -	d4g4 f7f6 e5e6	0	4	r-defence,r-endgame
+aopGI	8/5p2/4p3/1p2Pk1p/5P1P/1P2rRK1/P7/8 b - -	e3f3 g3f3 b5b4 f3g3 f5e4	0	4	r-quiet,r-endgame
+AtuOz	8/8/2k4p/2P4P/KP2r3/8/4p3/4R3 b - -	e4e3 b4b5 c6c5	0	4	r-quiet,r-endgame
+AyZaj	8/2Rrk3/p4p1p/1p3P2/1P6/P4K1P/8/8 w - -	c7d7 e7d7 f3g4 d7d6 g4h5 d6e5 h5g6	0	4	r-endgame
+aZSap	8/8/2R5/p3p3/1pK1P1k1/1P5r/P1P5/8 b - -	h3c3 c4b5 c3c6 b5c6 g4f3 c6d5 f3f4	0	4	r-endgame
+b2ZQe	8/pp4k1/2p1r1p1/2P3P1/1P3R2/P4K2/8/8 w - -	f4e4 g7f7 e4e6 f7e6 f3e4	0	4	r-defence,r-endgame
+Behvn	8/p4pK1/1p1k1pp1/3r4/6P1/1P6/P2R4/8 w - -	d2d5 d6d5 g7f6 g6g5 f6f7 d5e5 f7g6 e5f4 g6h5	0	4	r-endgame
+bGKGW	8/p1pk4/3r3R/1PK5/2P5/8/8/8 w - -	h6d6 c7d6 c5d5 d7e7 d5c6	0	4	r-endgame
+BJU7M	8/1p2r3/p1p5/P4k2/1P1Prp1p/2P5/4RKP1/4R3 b - -	e4e2 e1e2 e7e2 f2e2 f5e4	0	4	r-endgame
+BjYYi	8/8/8/6k1/4p3/4P3/2r2RK1/8 b - -	c2f2 g2f2 g5h4 f2g2 h4g4	0	4	r-defence,r-endgame
+cCSrW	8/8/7p/7k/7r/8/p4RP1/B4K2 b - -	h4h1 f1e2 h1a1 e2f3 h5g5 f3g3 h6h5 f2d2 h5h4	0	4	r-skewer,r-quiet
+cd40u	8/6p1/1p2p1k1/4P2p/5P2/P1r1RP2/5K1P/8 b - -	c3e3 f2e3 g6f5 h2h4 b6b5 e3d4 f5f4	0	4	r-quiet,r-endgame
+cF6xI	8/1p6/4k3/3p2P1/3PpK2/5r2/1P3R2/8 w - -	f2f3 e4f3 f4f3 e6f5 g5g6 f5g6 f3g4	0	4	r-defence,r-endgame
+Cf8Mu	8/8/5R2/6p1/7P/6k1/3r4/6K1 b - -	d2d1 f6f1 d1f1 g1f1 g3h4 f1g2 h4g4	0	4	r-attack,r-defence,r-endgame
+CFV9O	8/8/2Rpk3/p4r2/Pp1p4/1P1P4/1PK5/8 b - -	f5c5 c6c5 d6c5 c2d1 e6f5 d1e1 f5g4 e1f2 g4f4	0	4	r-defence,r-endgame
+Ciay3	8/5pk1/5rp1/7p/5R1P/5KP1/5P2/8 w - -	f4f6 g7f6 f3f4 f6e7 f4g5	0	4	r-endgame
+cJzwW	5R2/8/3p4/1p2kp2/2p1r3/2P2KP1/1P6/8 w - -	f8e8 e5d5 e8e4 f5e4 f3f4 b5b4 g3g4	0	4	r-defence,r-endgame
+d5MET	8/3r3R/4kp2/7p/7P/5PK1/8/8 w - -	h7d7 e6d7 g3f4 d7e6 f4e4 f6f5 e4d4 e6d6 f3f4	0	4	r-defence,r-endgame
+dc7cr	8/6p1/3k4/3r2pP/4K1P1/3R4/8/8 b - -	d5d3 e4d3 d6d5 d3e3 d5e5	0	4	r-defence,r-endgame
+dhQef	8/5p2/2p2k2/pr4Rp/5K1P/1P3P2/P7/8 w - -	g5b5 c6b5 a2a3	0	4	r-defence,r-endgame
+dpmyh	8/8/1p3r1p/1p2k1p1/1P4P1/P3K2P/5R2/8 w - -	f2f6 e5f6 e3d4 f6e6 d4e4	0	4	r-defence,r-endgame
+dSPNp	8/8/8/1p6/pR6/Pr6/kPK5/8 w - -	b4b3 a4b3 c2c3 a2a1 c3b3 a1b1 b3c3 b1a2 c3c2	0	4	r-defence,r-endgame
+dsxwi	8/8/3k2p1/5pP1/4rP2/4RK2/8/8 b - -	e4e3 f3e3 d6c5 e3d3 c5d5	0	4	r-defence,r-endgame
+dwHeh	8/4p2p/3p1kp1/3P4/3R3P/4K1P1/5P2/3r4 b - -	d1d4 e3d4 f6f5 d4e3 f5e5	0	4	r-endgame
+dXndN	8/8/p1k2pp1/P1r5/2RK2P1/5P2/8/8 b - -	c5c4 d4c4 g6g5 c4d4 c6b5 d4d5 b5a5	0	4	r-quiet,r-endgame
+E3qVX	2r5/7p/4k1p1/5p2/1pPK1P1P/3R4/6P1/8 b - -	c8d8 d4e3 d8d3 e3d3 e6d6 d3d4 d6c6	0	4	r-defence,r-endgame
+e9OFe	8/8/r5R1/5pKp/5P1P/6k1/8/8 b - -	a6g6 g5g6 g3g4 g6f6 g4f4	0	4	r-endgame
+EASyK	8/8/8/4p3/4rPk1/5R2/5K2/8 b - -	e4f4 f3f4 g4f4 f2e2 f4e4	0	4	r-defence,r-endgame
+EfgG6	8/8/8/5kp1/5rRp/5P1P/6K1/8 b - -	f4g4 f3g4 f5e4 g2f2 e4f4	0	4	r-endgame
+eGFLT	8/6r1/5p2/1R4Pk/8/6K1/8/8 b - -	g7g5 b5g5 h5g5 g3f3 g5f5	0	4	r-defence,r-endgame
+ENWlE	8/R2rk3/4p3/4P3/5K2/8/8/8 w - -	a7d7 e7d7 f4g5 d7c6 g5g6 c6c5 g6f7 c5d5 f7f6	0	4	r-endgame
+exfoG	8/6p1/3r1k2/1p4p1/1P6/2KR2PP/8/8 b - -	d6d3 c3d3 f6e5	0	4	r-defence,r-endgame
+f3WLt	8/5pk1/5rp1/7p/5R1P/5PK1/6P1/8 w - -	f4f6 g7f6 g3f4 f6g7 f4e5	0	4	r-defence,r-endgame
+ffdsm	8/1p6/pp6/4ppk1/1PP3Pr/1P1P4/5PK1/7R b - -	h4h1 g2h1 g5g4 h1g2 g4f4	0	4	r-defence,r-endgame,r-intermezzo
+FizrQ	8/8/2p1k3/1p5p/1P4rP/P5RK/8/8 b - -	g4g3 h3g3 e6e5 g3f3 e5f5	0	4	r-defence,r-endgame
+fJQ6f	8/8/8/3kr1p1/5pPp/5P1P/4R3/5K2 b - -	e5e2 f1e2 d5c4 e2d2 c4d4	0	4	r-defence,r-endgame
+FNKAF	8/1p6/p1ppk2p/P3r1p1/1PP3P1/4RP1P/4K3/8 b - -	e5e3 e2e3 e6e5 c4c5 d6d5	0	4	r-defence,r-endgame
+fPdwe	8/5pk1/2R2rp1/7p/7P/5PK1/6P1/8 w - -	c6f6 g7f6 g3f4 f6g7 f4e5	0	4	r-defence,r-endgame
+fXaqM	4R3/8/8/6pp/8/3p1kPP/r4P2/4K3 b - -	a2e2 e8e2 d3e2 h3h4 g5g4 e1d2 f3f2	0	4	r-quiet,r-endgame,r-advanced
+fy3ta	8/5p2/5kp1/5r1p/7P/5RP1/5PK1/8 b - -	f5f3 g2f3 f6f5 f3g2 f5e4	0	4	
+G6oO7	8/5p2/5k1p/1p4pP/1Pr1R1K1/5P2/5P2/8 b - -	c4e4 f3e4 f6e5 f2f3 f7f6	0	4	r-defence,r-endgame
+gFauW	8/8/6rk/4R2p/7K/5P2/8/8 w - -	e5h5 h6g7 h5g5 g7f6 g5g6 f6g6 h4g4 g6f6 g4f4	0	4	r-defence,r-endgame
+gLnyO	8/8/7k/7q/8/7R/5KP1/8 w - -	h3h5 h6h5 f2f3 h5g5 f3g3	0	4	r-defence
+gqCzL	8/5k2/6p1/6p1/6K1/2R3P1/5r1P/8 w - -	c3f3 f2f3 g4f3 f7g7 f3g4 g7f6 h2h3 f6g7 g4g5	0	4	r-quiet,r-endgame
+Gt0BS	8/7p/6pk/r3Rp2/5P1P/6PK/8/8 b - -	a5e5 f4e5 h6g7 h3g2 g7f7 g2f3 f7e6 f3f4 h7h6	0	4	r-defence,r-endgame
+gW2ow	8/8/8/4k3/4r1p1/1p1K2P1/1P1R4/8 b - -	e4d4 d3e2 d4d2 e2d2 e5d4 d2e2 d4e4	0	4	r-attack,r-defence,r-endgame
+hTIJQ	4r3/P7/5R1p/6pk/5p2/7P/6K1/8 w - -	f6a6 e8a8 g2f3 g5g4 h3g4	0	4	r-endgame
+Htl6C	8/1R5r/pKp5/P1P5/1k5p/7P/6P1/8 b - -	h7b7 b6b7 b4b5	0	4	r-endgame
+i5ly9	8/8/5r2/4p3/4kP1R/8/5K2/8 b - -	f6f4 h4f4 e4f4 f2e2 f4e4	0	4	r-defence,r-endgame
+IDQ7C	8/8/1rk5/6R1/1p6/1KP5/8/8 w - -	g5g6 c6c7 g6b6 c7b6 b3b4 b6c6 b4c4	0	4	r-defence,r-endgame
+IFifg	8/5kp1/4R2p/8/5rP1/6KP/8/8 b - -	f4g4 g3g4 f7e6 g4f4 e6f6	0	4	r-defence,r-endgame
+Ijlod	8/6p1/8/p1p2k1p/P1P1p2P/4PrP1/5RK1/8 b - -	f3f2 g2f2 f5g4 f2g2 g7g6 g2h2 g4f3	0	4	r-quiet,r-endgame
+IPBUE	8/6rk/1R5p/7K/6P1/8/8/8 w - -	b6h6 h7g8 h6g6 g8f7 g6g7 f7g7 h5g5	0	4	r-defence,r-endgame
+ivEPo	8/8/8/6p1/7k/1r5P/6RK/8 b - -	b3h3 h2g1 h3g3 g1f2 g3g2 f2g2 h4g4	0	4	r-defence,r-endgame
+IVKld	1r6/5p2/1k4p1/p2pPpP1/2p2P2/K1P1P3/R7/8 w - -	a2b2 b6c7 b2b8 c7b8 a3a4 b8c7 a4a5 c7c6 a5a6	0	4	r-defence,r-endgame
+ixSiI	8/8/4rkp1/4Rp1p/5K1P/5PP1/8/8 w - -	e5e6 f6e6 f4g5 e6f7 g5h6 f5f4 g3f4 f7f6 h6h7	0	4	r-endgame
+IZlw0	8/8/2p1k3/1pP1r1pp/pP1KR3/P6P/6P1/8 b - -	e5e4 d4e4 h5h4	0	4	r-defence,r-endgame
+JgfwA	8/3k4/p2p2p1/1p3pPp/P1rR1P1P/2P2K2/1P6/8 w - -	d4c4 b5c4 f3e3 d6d5 e3d4 d7d6 a4a5 d6c6 d4e5	0	4	r-quiet,r-endgame
+jkH76	8/8/p2p4/8/2P2p2/2R1rPk1/P7/5K2 w - -	c3e3 f4e3 f1e2 g3f4 a2a3 a6a5 a3a4 d6d5 c4d5	0	4	r-quiet,r-endgame
+JQTpA	8/8/8/4kpp1/6Pp/5P1P/3r1R2/6K1 b - -	d2f2 g1f2 f5g4 f3g4 e5f4	0	4	r-endgame
+JSKaM	8/8/4p1p1/1r2Rk2/5P1p/5K1P/5P2/8 b - -	b5e5 f4e5 g6g5	0	4	r-defence,r-endgame
+k0yuL	8/3r3R/2pk4/p3p3/1pP1K3/1P6/1P6/8 w - -	h7d7 d6d7 e4e5 d7e7 c4c5	0	4	r-defence,r-endgame
+k2OQJ	8/pp6/8/3p4/1P1Pr1k1/P2KR1p1/6P1/8 b - -	e4e3 d3e3 b7b5 e3e2 g4f4	0	4	r-quiet,r-defence,r-endgame
+kaKZr	8/8/3BkP2/4P2p/p5pP/P5P1/3r4/4K3 b - -	d2g2 f6f7 e6f7	0	4	
+KBMHm	8/r4R2/4pKp1/4P1P1/5k2/8/8/8 b - -	a7f7 f6f7 f4f5 f7e7 f5e5	0	4	r-endgame
+KdaL6	4R3/8/4r1p1/2ppk3/4p2P/2P1K1P1/5P2/8 w - -	e8e6 e5e6 e3f4	0	4	r-endgame
+kFudQ	8/8/5k2/4R3/1p1K4/1P6/2r5/8 b - -	c2d2 d4e3 f6e5 e3d2 e5d4	0	4	r-deflection,r-defence,r-endgame
+kgfw7	8/6p1/5k1p/1p6/1P3K2/3rR2P/6P1/8 b - -	d3e3 f4e3 f6e5	0	4	r-defence,r-endgame
+KNJhb	8/p5p1/4kpp1/8/5P1P/1P3P2/r3RK2/8 b - -	a2e2 f2e2 e6f5 e2e3 a7a5 e3d3 f5f4	0	4	r-quiet,r-endgame
+kRu6i	8/8/p7/1p2pk1p/PRr4P/4KP2/1P6/8 w - -	b4c4 b5c4 a4a5 f5e6 e3e4 e6d6 e4f5	0	4	r-quiet,r-endgame
+kufSp	8/8/8/1p2K3/2rR4/k1P5/8/8 w - -	d4c4 b5c4 e5d5 a3b3 d5d4 b3b2 d4c4	0	4	r-endgame
+Kux6j	8/5r2/3k2p1/6Pp/3K3P/R7/8/8 w - -	a3a6 d6e7 a6a7 e7e6 a7f7 e6f7 d4d5 f7e7 d5e5	0	4	r-attack,r-defence,r-endgame
+L6wg2	6R1/1rk3p1/4p3/4P3/2K5/8/8/8 w - -	g8g7 c7c6 g7b7 c6b7 c4b5 b7c7 b5c5	0	4	r-defence,r-endgame
+l7bKt	8/8/8/6p1/3k2P1/2p2P2/3r4/3RK3 w - -	d1d2 c3d2 e1d2 d4d5 d2d3 d5e5 d3e3	0	4	r-defence,r-endgame
+lHLlS	8/8/8/5kp1/4r1Rp/5P1P/6K1/8 b - -	e4g4 f3g4 f5e4 g2f2 e4f4	0	4	r-endgame
+liaRL	8/8/1p2k3/1prp2p1/PR1K2Pp/2P4P/1P6/8 b - -	c5c4 b4c4 b5c4 d4e3 e6e5 e3d2 e5f4	0	4	r-endgame
+MmBrk	8/8/5k2/4p1p1/4RrP1/4KP2/8/8 w - -	e4f4 e5f4 e3d4 f6e6 d4e4	0	4	r-endgame
+mnOTQ	8/5pk1/5rp1/7p/5R1P/5KP1/5P2/8 w - -	f4f6 g7f6 f3f4 f6g7 f4e5	0	4	r-defence,r-endgame
+msDnV	8/8/8/8/4p2k/4P3/r5R1/6K1 b - -	a2g2 g1g2 h4g4	0	4	r-defence,r-endgame
+Mvbmp	8/7p/6p1/5p2/1k5P/p2K2P1/PrR2P2/8 w - -	c2b2 a3b2 d3c2 b4a3 c2b1 h7h6 f2f3	0	4	r-defence,r-endgame
+N0ORV	8/8/3r2R1/4p1K1/2k1P3/8/8/8 b - -	d6g6 g5g6 c4d3 g6f5 d3d4 f5f6 d4e4	0	4	r-endgame
+n6tVq	8/8/5kp1/4r1Rp/5P1P/6K1/8/8 b - -	e5g5 f4g5 f6e5 g3f3 e5f5	0	4	r-endgame
+nFN4B	2r5/8/4k3/1p3p2/1P1K1P2/3R4/8/8 b - -	c8d8 d4e3 d8d3 e3d3 e6d5	0	4	r-defence,r-endgame
+NJf2A	8/5p2/4k1p1/4PrRp/4K2P/8/6P1/8 b - -	f5g5 h4g5 h5h4 e4f4 e6d5 e5e6 f7e6	0	4	r-quiet,r-endgame
+nn6EE	8/8/2p1R3/1k6/1r2p3/1P2K3/2P5/8 w - -	e6e4 c6c5 e4b4 b5b4 e3d3	0	4	r-defence,r-endgame
+NoYWO	2r5/8/p4k2/PpR4p/1PpK1P1P/8/8/8 b - -	c8c5 b4c5 f6e6 d4c3 e6d5	0	4	r-endgame
+nuqU2	8/8/5kp1/4r1Rp/5P1P/6K1/8/8 b - -	e5g5 f4g5 f6e5 g3f3 e5f5	0	4	r-endgame
+nVCCT	8/r1bR4/2P4p/p4p1k/P7/5KP1/8/8 w - -	d7g7 a7a8 g7c7	0	4	
+OBNni	8/1pr5/p7/4k2p/P1R1p1pP/2K1P1P1/5P2/8 b - -	c7c4 c3c4 b7b6 c4c3 e5d5	0	4	r-quiet,r-defence,r-endgame
+OBwgZ	8/3k4/2R5/2pKP3/8/4r3/8/8 b - -	e3e5 d5e5 d7c6 e5e4 c6b5 e4d3 b5b4 d3c2 b4c4	0	4	r-deflection,r-defence,r-endgame
+OdEup	8/8/8/3kp2p/6pP/6P1/2r1RP2/5K2 b - -	c2e2 f1e2 d5e4	0	4	r-defence,r-endgame
+ODtHH	5R2/5r2/2p1p1k1/2PpP3/3Pp1K1/8/5P2/8 w - -	f8f7 g6f7 g4h5 f7g7 h5g5 e4e3 f2e3	0	4	r-endgame
+OfCOg	8/8/KR1r4/p1p5/P1P5/1k6/8/8 b - -	d6b6 a6b6 b3b4 b6c6 b4c4	0	4	r-endgame
+OHSoX	6k1/5r2/5R2/5K2/6p1/5P2/8/8 w - -	f6f7 g8f7 f3g4 f7g7 f5g5	0	4	r-defence,r-endgame
+OM4Io	8/8/2Rr1p1p/p3kPp1/P5P1/2K4P/8/8 w - -	c6d6 e5d6 c3d4 d6c6 d4c4	0	4	r-defence,r-endgame
+oPgSq	8/8/6k1/5p1p/5RrP/5KP1/8/8 w - -	f4g4 f5g4 f3e4 g6f6 e4f4	0	4	r-endgame
+oWTz8	8/8/4k1p1/Rp1r3p/1P2KPp1/6P1/6P1/8 w - -	a5a6 d5d6 a6d6 e6d6 e4d4	0	4	r-attack,r-defence,r-endgame
+p7nK6	8/8/1pr2k2/pRP1p1p1/P1K3P1/7P/8/8 b - -	c6c5 b5c5 b6c5 c4c5 f6e6 c5c4 e6d6	0	4	r-defence,r-endgame
+pCJpK	8/5p2/4pk2/5r1p/3PK2P/5RP1/8/8 b - -	f5f3 e4f3 f6f5 g3g4 h5g4 f3g3 f7f6 h4h5 f5g5	0	4	r-quiet,r-endgame
+PDbim	8/7p/p7/1p2pP1k/1K1rR2P/8/2P5/8 w - -	e4d4 e5d4 b4c5 a6a5 c5b5	0	4	r-endgame
+PHt36	8/8/5p2/R6p/5krP/7K/6P1/8 w - -	a5a4 f4f5 a4g4 h5g4 h3g3 f5e4 g3g4	0	4	r-endgame
+PLxD8	8/8/8/4k3/6p1/6P1/1r3RK1/8 b - -	b2f2 g2f2 e5d4 f2e2 d4e4	0	4	r-defence,r-endgame
+pNPk0	8/8/p6k/P2p4/3Pr3/4R3/5K2/8 b - -	e4e3 f2e3 h6g5 e3f3 g5f5	0	4	r-defence,r-endgame
+PPG6z	8/8/p3r1R1/1p1k3p/1P5P/P4K2/8/8 w - -	g6e6 d5e6 f3e4	0	4	r-defence,r-endgame
+pWX3D	8/8/4r1R1/5pKp/5P1P/6k1/8/8 b - -	e6g6 g5g6 g3g4 g6f6 g4f4	0	4	r-endgame
+QaqpH	8/8/6k1/6r1/5RpK/5P2/8/8 w - -	f4g4 g5g4 h4g4 g6f6 g4f4	0	4	r-defence,r-endgame
+qjQqm	8/3r3p/3Rk1p1/4PpP1/5P1P/5K2/8/8 b - -	d7d6 e5d6 e6d6 f3e3 d6c5 e3d3 c5d5	0	4	r-defence,r-endgame
+QNGQF	7R/1p5r/p1p3k1/2P2p1p/PP5P/4K3/8/8 w - -	h8h7 g6h7 e3f4 h7g6 f4e5 g6f7 e5f5 a6a5 b4a5	0	4	r-endgame
+QpQtC	8/8/p2rk3/1p1R1p1p/1PPK1PpP/6P1/8/8 b - -	d6d5 c4d5 e6d6 d4c3 d6d5	0	4	r-endgame
+roBS0	8/6k1/6p1/4p1Pp/3r3P/3RK3/8/8 w - -	d3d4 e5d4 e3d4 g7f8 d4d5 f8e7 d5e5	0	4	r-defence,r-endgame
+ScRDT	8/p1r5/K1k1p3/4P3/3P4/8/3R4/8 w - -	d2c2 c6d7 c2c7 d7c7 a6a7 c7c6 a7b8 c6d7 b8b7	0	4	r-attack,r-defence,r-endgame
+STCUy	8/6p1/p2rpk2/1p5p/1P2KP1P/P2R2P1/8/8 b - -	d6d3 e4d3 f6f5 d3e3 f5g4 e3f2 g4h3	0	4	r-endgame
+t5Sxl	8/4kr2/2p1p3/6p1/3P2Pp/3KP2P/5R2/8 w - -	f2f7 e7f7 d3c4 f7e8 c4c5 e8d7 e3e4 e6e5 d4d5	0	4	r-quiet,r-endgame
+TcmBR	8/3r3p/1p1k2p1/3pR1P1/P3KP2/8/8/8 w - -	e5d5 d6e7 d5d7 e7d7 e4d5 h7h5 g5h6	0	4	p-enpassant,r-endgame
+tikMW	8/5pk1/6p1/5r1p/5R1P/5PK1/5P2/8 b - -	f5f4 g3f4 g7f6 f4e4 g6g5 f3f4 g5h4 e4f3 f6f5	0	4	r-endgame
+tJdSQ	8/8/5k1p/r4P2/6PK/8/p7/R7 b - -	a5a3 g4g5 h6g5	0	4	r-quiet,r-endgame
+TmjG6	8/8/5p2/R1rk2p1/2p3P1/2P1K1P1/8/8 w - -	a5c5 d5c5 e3e4 c5d6 e4d4	0	4	r-endgame
+Toikd	8/8/3k2p1/pp1p1p1p/2rR1P2/2P1K1PP/PP6/8 w - -	d4c4 b5c4 e3d4 a5a4 a2a3 d6e6 d4c5	0	4	r-quiet,r-endgame
+TSxFk	8/1p6/4k1p1/3p2Pp/7P/1PP1rRK1/8/8 b - -	e3f3 g3f3 e6f5	0	4	r-endgame
+tu7eF	8/8/2p1k3/1pPrp3/pP3p1p/P2R1P1P/4K1P1/8 b - -	d5d3 e2d3 e6d5 d3d2 d5d4	0	4	r-endgame
+tvbkq	8/2pr4/1p2k3/1P1R4/3KP3/8/8/8 b - -	d7d5 e4d5 e6d6 d4c4 d6e5 d5d6 c7d6	0	4	r-endgame
+tXZTe	4R3/8/7k/5p1p/4rp1P/5KP1/8/8 w - -	e8e4 f5e4 f3f4 e4e3 f4e3 h6g6 e3e4 g6f6 e4f4	0	4	r-defence,r-endgame
+U0PDk	8/8/6k1/5p1p/5RrP/5KP1/8/8 w - -	f4g4 f5g4 f3e4 g6f6 e4f4	0	4	r-endgame
+u1QTa	8/p7/1p1pk1p1/2pRr1p1/2P1P1P1/1P2K2P/P7/8 b - -	e5d5 e4d5 e6e5 a2a3 a7a6 a3a4 a6a5 e3f3 e5d4	0	4	r-quiet,r-endgame
+U2edB	6k1/5r2/6p1/5RPp/4K2P/8/8/8 w - -	f5f7 g8f7 e4d5 f7e7 d5e5	0	4	r-defence,r-endgame
+U3obW	8/8/6p1/4rpk1/8/4R1P1/5PK1/8 b - -	e5e3 f2e3 g5g4 g2f2 g4h3	0	4	r-endgame
+Uatlx	8/8/7p/2K3pP/p1p3P1/PkP5/1r4R1/8 w - -	g2b2 b3b2 c5b4 b2c2 b4c4	0	4	r-endgame
+UcZE3	8/8/1R3rk1/6p1/6Pp/4K2P/8/8 w - -	b6f6 g6f6 e3d4 f6e6 d4e4	0	4	r-defence,r-endgame
+UhciE	8/8/p1Rr3p/1p2k1p1/1P4P1/P3K2P/8/8 w - -	c6d6 e5d6 e3d4 a6a5 b4a5	0	4	r-endgame
+uJjZ4	8/1Rrk4/5p2/5P2/3K4/8/8/8 w - -	b7c7 d7c7 d4c5 c7d7 c5d5	0	4	r-defence,r-endgame
+uLLsF	8/2k5/2P4p/p5p1/r3p1P1/P3K3/2R3P1/8 w - -	c2c3 c7b8 c6c7 b8c8 g2g3 a4b4 a3b4	0	4	r-attack,r-quiet,r-endgame,r-advanced
+ulScn	8/3r1p2/4p1p1/1k2P1P1/3R1P2/3K4/8/8 b - -	d7d4 d3d4 b5b4 d4d3 b4b3	0	4	r-defence,r-endgame
+UnB6q	8/8/4ppp1/3p1k1p/3P1P1P/4PKP1/5R2/5r2 b - -	f1f2 f3f2 f5e4 f2e2 f6f5 e2d2 e4f3	0	4	r-quiet,r-endgame
+UxKN5	8/4r2p/6p1/2k2p2/5P2/4RP1P/3K4/8 b - -	e7e3 d2e3 c5c4 e3d2 c4d4	0	4	r-defence,r-endgame
+uxPjH	8/ppRr4/3pk3/PP2p1p1/4P2p/5P2/6PK/8 w - -	c7d7 e6d7 h2h3 d7e7 h3g4 e7f6 g4h5	0	4	r-endgame
+uZM9f	7r/8/5R2/4kpKP/8/8/8/8 b - -	h8h5 g5h5 e5f6 h5h4 f6e5 h4g3 e5e4 g3f2 e4f4	0	4	r-deflection,r-defence,r-endgame
+vbTtt	8/8/3k4/5p1p/5P1P/r3RK2/8/8 b - -	a3e3 f3e3 d6c5 e3d3 c5d5	0	4	r-defence,r-endgame
+VFUKn	8/8/5kp1/4r1Rp/5P1P/6K1/8/8 b - -	e5g5 f4g5 f6e5 g3f3 e5f5	0	4	r-endgame
+vg04u	8/1R6/1r3p1p/p1k2Pp1/P5P1/3K2P1/8/8 w - -	b7b6 c5b6 d3d4 b6c6 d4c4	0	4	r-defence,r-endgame
+vKhFP	8/p7/1p3k2/7r/2P1K3/P3R2p/7P/8 b - -	h5e5 e4f3 e5e3 f3e3 f6e5 e3d3 e5f4	0	4	r-defence,r-endgame
+vmeeU	8/8/5pkp/3Rr3/4p1P1/4P1K1/5P2/8 w - -	d5e5 f6e5 g3h4 g6g7 h4h5 g7h7 g4g5 h6g5 h5g5	0	4	r-endgame
+VPzC0	8/8/p1p1k2p/1pPpr1p1/1P4P1/P3RP1P/5K2/8 b - -	e5e3 f2e3 e6e5 e3d3 e5f4	0	4	r-endgame
+w3Jx4	8/5pk1/8/5P2/r3RKpP/8/8/8 b - -	a4e4 f4e4 g7h6 e4f4 h6h5 f4g3 f7f6 g3g2 h5h4	0	4	r-quiet,r-endgame
+wtRiZ	8/8/8/8/4pRK1/5r2/4kP2/8 w - -	f4f3 e4f3 g4g3	0	4	r-endgame
+X8KxS	5k2/3R1p2/4P1p1/5rP1/4K3/8/8/8 w - -	d7f7 f5f7 e6f7 f8f7 e4d5 f7e7 d5e5	0	4	r-defence,r-endgame,r-advanced
+xFUum	8/1R6/p4pk1/1r6/5K2/1P3P2/8/8 w - -	b7b5 a6b5 b3b4 f6f5 f4e5	0	4	r-quiet,r-endgame
+xG1Cg	8/4r3/5k1p/6pP/4r1P1/4RK2/4R3/8 b - -	e4e3 e2e3 e7e3 f3e3 f6e5	0	4	r-defence,r-endgame
+XG4gE	8/8/4kp2/3p2r1/2pP2R1/2P3K1/5P2/8 w - -	g4g5 f6g5 g3g4 e6f6 f2f4 g5f4 g4f4	0	4	r-endgame
+XghBs	4r3/5k2/4r2p/p1p3p1/PpP1R3/1P3K1P/6P1/4R3 w - -	e4e6 e8e6 e1e6 f7e6 f3e4 h6h5 g2g3 e6d6 e4f5	0	4	r-quiet,r-endgame
+XjErd	8/8/5k1r/5p2/5Pp1/6P1/6K1/7R b - -	h6h1 g2h1 f6e6 h1g2 e6d5 g2f1 d5d4 f1e2 d4e4	0	4	r-endgame
+xpOJQ	8/8/4kp2/3r1Rp1/4P1P1/5K2/8/8 b - -	d5f5 e4f5 e6d5 f3e3 d5e5	0	4	r-endgame
+xqBJZ	3r4/4k3/3Rp1pp/2K1P3/5P2/8/6P1/8 b - -	d8d6 e5d6 e7d7 g2g3 h6h5	0	4	r-defence,r-endgame
+XqCVT	8/8/6k1/5p1p/5RrP/5KP1/8/8 w - -	f4g4 f5g4 f3e4 g6f6 e4f4	0	4	r-endgame
+Xqy4W	8/8/6p1/5p1p/1pk1pP1P/3rP1P1/P2RK3/8 w - -	d2d3 e4d3 e2d2 c4c5 d2d3	0	4	r-endgame
+XTDcV	8/2r3R1/5pKp/5P1P/7k/8/8/8 b - -	c7g7 g6g7 h4g5 g7f7 g5f5	0	4	r-endgame
+xYmOY	8/1R2rk2/5p2/5P2/6K1/8/8/8 w - -	b7e7 f7e7 g4h5 e7d6 h5h6 d6d5 h6g7 d5e5 g7g6	0	4	r-endgame
+Y7VQe	8/1p4p1/p1p4p/2Ppk2P/1P1Rr1P1/P3PK2/8/8 w - -	d4e4 d5e4 f3g3 e5d5 g3f4	0	4	r-endgame
+YPG0Z	8/3rk3/5p2/3R1P2/7K/8/8/8 w - -	d5d7 e7d7 h4h5 d7d6 h5h6 d6d5 h6g7 d5e5 g7g6	0	4	r-endgame
+YZdDa	8/2k5/2p5/2P1p3/1R3r2/4K3/8/8 w - -	b4f4 e5f4 e3f4 c7d7 f4f5 d7e7 f5e5	0	4	r-defence,r-endgame
+z8v32	8/7p/1p6/p1p1k1p1/P1P1P1P1/1P1RK2P/8/3r4 b - -	d1d3 e3d3 e5f4 d3d2 f4e4	0	4	r-endgame
+ZBsXY	8/8/8/5pk1/6P1/3r4/5KR1/8 b - -	d3d2 f2f1 d2g2 f1g2 g5g4 g2f2 g4f4	0	4	r-defence,r-endgame
+ZDvXH	5R2/8/4p3/5rk1/4K1p1/4P1P1/8/8 w - -	f8f5 e6f5 e4e5 g5g6 e5e6	0	4	r-endgame
+Zep4J	8/8/1kr4R/p7/KP6/8/8/8 w - -	h6c6 b6c6 a4a5 c6b7 a5b5	0	4	r-defence,r-endgame
+ZlG4t	8/8/5pp1/5k1p/5P1P/2r1RKP1/8/8 b - -	c3e3 f3e3 f5g4 e3f2 g4h3	0	4	r-endgame
+zN0tK	8/8/5r1R/5p1K/3k1P2/8/8/8 b - -	f6h6 h5h6 d4e3 h6g5 e3e4	0	4	r-endgame
+0I0wv	8/6k1/1pp1Rr1p/3p1P1P/5K2/2P5/1P6/8 b - -	f6e6 f5e6 g7f6 e6e7 f6e7 f4e5 b6b5	0	5	r-defence,r-endgame
+0VUHj	8/1p6/p1p3k1/P2p2pp/1P1P3P/2Pr1RP1/6K1/8 b - -	d3f3 g2f3 g5h4 g3h4 g6f5	0	5	r-defence,r-endgame
+15Zuk	8/p2rR2p/2pP1kp1/2P2p2/3K4/6P1/P6P/8 b - -	d7e7 d6e7 f6f7 e7e8r f7e8 d4e5 e8e7	0	5	r-defence,r-endgame
+1zgid	8/8/4pp2/5k1p/5P1P/6P1/2r1R3/5K2 b - -	c2e2 f1e2 f5g4 e2f2 g4h3	0	5	r-endgame
+25s2D	8/5pp1/1pk3p1/p1r1P1P1/P1pK1P1P/8/8/2R5 w - -	c1c4 c5c4 d4c4 c6d7 c4d5	0	5	r-defence,r-endgame
+2JC5u	8/8/p1r2k1p/P5p1/6P1/1R4KP/8/8 w - -	b3b6 c6e6 g3f3 f6e7 b6e6 e7e6 f3e4 e6e7 e4e5	0	5	r-defence,r-endgame
+2kOUH	8/8/r6k/PR4p1/7p/2r5/1R4PK/8 w - -	b5b6 a6b6 a5b6 c3c8 b6b7 c8b8 h2h3 h6h5 b2b5	0	5	r-endgame,r-advanced
+2rvJA	8/5R2/kp6/r1p5/2P5/1P6/1K6/8 w - -	f7c7 b6b5 c7c6 a6b7 c6c5	0	5	r-endgame
+2Wdip	8/8/p7/8/4p3/3p4/1P1R3r/2K1k3 w - -	d2h2 e4e3 h2h1 e1e2 b2b4	0	5	r-hanging,r-defence,r-endgame
+3yQOJ	8/8/8/4kpp1/1pRr4/1P2K1P1/1P6/8 b - -	d4c4 b3c4 b4b3 c4c5 e5d5 c5c6 d5c6	0	5	r-endgame
+4a90T	8/1p6/8/1p1prk2/1Pp5/P1P1RKP1/8/8 w - -	e3e5 f5e5 f3e3 d5d4 c3d4 e5f5 e3f3	0	5	r-defence,r-endgame
+4AHh0	8/8/5k2/6r1/4R1pK/5P2/8/8 w - -	e4f4 g5f5 h4g4 f5f4 g4f4	0	5	r-deflection,r-endgame
+4dhkO	8/3R4/8/4pp2/4r3/4PKP1/8/4k3 w - -	d7d5 e4a4 d5e5	0	5	r-endgame
+4Jy3e	4r3/p4k2/1p4p1/6Pp/3PRK1P/1P6/8/8 b - -	e8e4 f4e4 f7e6 d4d5 e6d6 e4d4 a7a6	0	5	r-defence,r-endgame
+4wV0H	8/2rk4/p3p1pp/1pR1Pp2/1P1K1P2/P7/6PP/8 w - -	c5c7 d7c7 d4c5 g6g5 f4g5 h6g5 h2h3 f5f4 c5d4	0	5	r-quiet,r-defence,r-endgame
+5ElKO	8/5p2/5kp1/7p/5P1P/1r3RP1/6K1/8 b - -	b3f3 g2f3 f6f5 f3f2 f5g4 f2g2 f7f6	0	5	r-defence,r-endgame
+5hhVU	q3k3/P1K5/3B4/R7/8/8/8/8 w - -	a5a6 a8d8 c7b7 d8d7 d6c7 d7d5 b7b8	0	5	r-quiet,r-defence
+5hjRr	3R4/8/8/5p1p/3rk2P/8/5PK1/8 w - -	d8d4 e4d4 g2f3 d4e5 f3e3 f5f4 e3d3 f4f3 d3e3	0	5	r-endgame
+5KYVQ	8/5kp1/p2p4/1p1P1P2/3KR2r/8/PP6/8 b - -	h4e4 d4e4 f7f6 e4f4 a6a5	0	5	r-defence,r-endgame
+5Rkmh	8/8/6p1/3pk3/5R1P/4PK2/8/r7 b - -	a1f1 f3g4 f1f4 e3f4 e5f6	0	5	r-defence,r-endgame
+5WvcB	1r6/pp5R/4k3/PPK5/8/8/8/8 w - -	h7c7 a7a6 b5b6 b8f8 c7b7	0	5	r-endgame
+5zNpT	8/8/5p1p/4pk2/7P/1r2RKP1/5P2/8 b - -	b3e3 f3e3 f5g4 e3e4 h6h5 e4d5 g4f3	0	5	r-quiet,r-endgame
+6APNe	8/3k1pp1/4p2p/2RrP3/3PK3/7P/6P1/8 b - -	d5c5 d4c5 d7c6 e4d4 c6b5 h3h4 h6h5	0	5	r-defence,r-endgame
+6dvDF	1r6/1pR5/1Pp5/2Kp1k2/3P4/8/8/8 w - -	c7e7 f5f4 c5d6 b8h8 d6c7	0	5	r-endgame
+6eSXg	8/1p6/3p3p/1prRk1p1/2P1P1P1/1P3K1P/8/8 b - -	c5d5 c4d5 e5d4 b3b4 b7b6 h3h4 g5h4	0	5	r-quiet,r-endgame
+6Od6U	8/8/7p/8/4p3/R2qk1KP/4p1P1/6R1 w - -	g1a1 h6h5 h3h4 d3a3 a1a3 e3d2 a3a2	0	5	r-pin,r-quiet,r-queenrook
+6rZnH	8/8/6p1/5p1p/2k2P1P/3rR1P1/5K2/8 b - -	d3e3 f2e3 c4c3 e3e2 c3c2	0	5	r-defence,r-endgame
+6YGIl	8/8/5R2/6pp/6r1/6PK/8/6k1 w - -	f6f5 g4c4 f5g5	0	5	r-endgame
+6Yv5f	8/5p2/p2k1p2/Pp1P3p/1P1RrP1P/2K3P1/8/8 b - -	e4d4 c3d4 f6f5 g3g4 f5g4	0	5	r-quiet,r-endgame
+7BOP2	8/3R4/1p1r2p1/3k1p1p/1P5P/3K2P1/5P2/8 w - -	d7d6 d5d6 d3d4 d6e6 d4c4 e6e5 c4b5	0	5	r-endgame
+7f5XF	8/1p6/p1p5/P1P5/1P2r3/6k1/3KR3/8 b - -	e4e2 d2e2 g3f4 e2d3 f4f3	0	5	r-defence,r-endgame
+7GZKl	4k3/8/5K2/5P2/8/3R4/p7/r7 w - -	d3d2 a1b1 d2a2	0	5	r-endgame
+7NRo8	8/8/2Rrk3/5ppp/8/4K1P1/5P1P/8 w - -	c6d6 e6d6 f2f4 g5g4 e3d4	0	5	r-defence,r-endgame
+7TWnW	5k2/6p1/6P1/6K1/1p1R4/pP6/P4r2/8 w - -	d4f4 f2f4 g5f4 f8e8 f4e4 e8e7 e4e5	0	5	r-defence,r-endgame
+8lcky	8/7p/2pk1r2/1p1p4/1P5P/P4RP1/4K3/8 b - -	f6f3 e2f3 d6e5 g3g4 d5d4 h4h5 h7h6 g4g5 h6g5	0	5	r-quiet,r-endgame
+8ogWa	8/8/pk4r1/8/KPP5/8/6p1/6R1 b - -	g6g3 b4b5 a6a5 c4c5 b6c5 b5b6 c5b6	0	5	r-quiet,r-endgame
+8VQ1T	8/1pp5/p2p4/3P2k1/1PP5/P2R1r2/2K5/8 b - -	f3d3 c2d3 b7b5 d3e4 g5g4	0	5	r-defence,r-endgame
+9CHBh	8/5p2/5kp1/5r2/3PKPR1/8/8/8 w - -	g4g5 f6e6 d4d5 e6d6 g5f5 g6f5 e4d4 f7f6 d4c4	0	5	r-deflection,r-defence,r-endgame
+9fpw7	8/p7/1p3rk1/1Pp4p/P1PpP2P/5R2/4K3/8 b - -	f6f3 e2f3 g6f6 f3f4 f6e6 e4e5 d4d3 f4e3 e6e5	0	5	r-endgame
+9l1oh	8/8/p2k3p/P2r2p1/1P2R1P1/4K3/8/8 w - -	e4d4 d6e6 d4d5 e6d5 e3d3 d5d6 d3d4 d6c7 d4c5	0	5	r-defence,r-endgame
+9LMYP	8/2p5/p2k2p1/1p4Pp/1P3K1P/P2R4/2Pr4/8 b - -	d2d3 c2d3 d6d5 f4e3 d5e5	0	5	r-defence,r-endgame
+9W7n7	8/pR4r1/P4k2/5p2/7p/4PK2/5P2/8 w - -	b7g7 f6g7 f3g2 g7f6 g2h3 f6g5 f2f3 f5f4 e3e4	0	5	r-quiet,r-defence,r-endgame
+A49d6	8/1r6/3RP1p1/1P4P1/8/4k3/3p3P/5K2 b - -	b7b5 h2h4 b5e5 e6e7 e5e7	0	5	r-endgame
+A5Akz	8/p3K3/1pRp3r/1P6/3k4/P7/8/8 w - -	c6d6 h6d6 e7d6 d4c3 d6c7 c3c4 c7c6	0	5	r-endgame
+AeJk4	1r6/1P6/6p1/5p2/5K2/7k/8/1R6 w - -	b1b2 g6g5 f4g5	0	5	r-quiet,r-endgame
+aGvWz	8/p7/1p6/k1p5/P1P5/1P6/2R4r/1K6 b - -	h2c2 b1c2 a5b4 c2b2 a7a6 b2a2 b4c3	0	5	r-quiet,r-endgame
+AiE4n	2r5/3k2p1/1P1p1p2/7p/1K3P2/2R3P1/8/8 w - -	c3c8 d7c8 f4f5 c8b7 b4b5 d6d5 b5c5 d5d4 c5d4	0	5	r-quiet,r-endgame
+AmAdn	1r6/6pk/8/6KP/6P1/1p6/1R6/8 b - -	b8b4 g5h4 h7h6	0	5	r-endgame
+B8snB	8/R6r/4p1k1/p7/4P1K1/1P6/8/8 w - -	a7h7 g6h7 g4g5 h7g7 e4e5	0	5	r-defence,r-endgame
+BVKWM	8/5p2/R2rk1p1/7p/5K1P/5P2/6P1/8 w - -	a6d6 e6d6 f4g5 d6e5 g2g3 e5e6 f3f4 f7f6 g5g6	0	5	r-quiet,r-endgame
+chVw2	8/3k4/3P1pp1/3Rr3/4PK1P/8/8/8 b - -	e5d5 e4d5 d7d6 f4e4 d6c5	0	5	r-endgame
+CkeJN	8/8/4R3/p3r3/2p2k2/P1P5/4K3/8 w - -	e6e5 f4e5 e2f3 a5a4 f3e3	0	5	r-defence,r-endgame
+cKhdF	8/6p1/5k2/4p1p1/3rR1K1/5PP1/4P3/8 w - -	e4d4 e5d4 f3f4 g7g6 g4f3	0	5	r-defence,r-endgame
+cKXbr	8/4k3/p5p1/1p4P1/1P3r2/P4R2/6K1/8 b - -	f4f3 g2f3 e7d6 f3e4 d6e6	0	5	r-defence,r-endgame
+ClRVj	8/8/3prkp1/p1p4p/P1P1RK1P/1P6/6P1/8 w - -	e4e6 f6e6 f4e4 e6e7 e4d5 e7d7 g2g3 d7c7 d5e6	0	5	r-quiet,r-endgame
+CQNYp	8/6k1/6p1/7p/5RrP/6PK/8/8 w - -	f4g4 h5g4 h3g4 g7h6 g4f3 g6g5 f3g4 g5h4 g4h4	0	5	r-endgame
+dAeqa	8/3k1p2/5P2/2pKP3/2P5/r7/p7/R7 b - -	a3a5 e5e6 f7e6 d5e5 a5a6	0	5	r-quiet,r-defence,r-endgame
+dGdf1	8/8/4kpr1/1p6/1Pp3RK/2P2P2/8/8 b - -	g6g4 h4g4 e6e5 g4g3 e5f5	0	5	r-defence,r-endgame
+DJPlx	2r5/2P5/8/6K1/7p/5p1k/5P2/2R5 w - -	c1c2 c8g8 g5f4 g8f8 f4e3	0	5	r-quiet,r-defence,r-endgame
+Dsxs5	2r5/2k5/1p5R/pP6/P2K4/8/8/8 w - -	h6c6 c7b7 c6c8 b7c8 d4e5 c8d7 e5d5	0	5	r-defence,r-endgame
+E5VeM	7R/1r5P/8/8/5p2/5k2/8/4K3 b - -	b7d7 h8f8 d7h7	0	5	r-endgame
+eev7N	8/1p6/p2k4/Pr4RK/1P5p/6pP/6P1/8 b - -	b5g5 h5g5 d6e5 g5h4 e5f4 h4h5 f4e3 h5g5 e3f2	0	5	r-endgame
+EhExm	8/7p/1p2p3/1k2R2r/1P3P1P/2K5/8/8 b - -	h5e5 f4e5 b5a4 c3c4 h7h5	0	5	r-defence,r-endgame
+eO9aG	8/pk6/1p2r3/1RP5/1K6/1P6/8/8 b - -	e6e4 b4a3 b7c6 b5b4 e4b4 a3b4 b6b5 b4c3 c6c5	0	5	r-quiet,r-endgame
+ETnKx	8/5pp1/p1k1p3/2r3Pp/K1R2P1P/1P6/P7/8 b - -	c5c4 b3c4 c6c5 a4b3 c5d4	0	5	r-endgame
+F7iAD	8/5p2/5kp1/7p/5P1P/r4RP1/6K1/8 b - -	a3f3 g2f3 f6f5 f3f2 f5g4 f2g2 f7f6 g2f2 g4h3	0	5	r-quiet,r-endgame
+FHq8u	1r6/6k1/4p3/4p1PB/4P1KP/5P2/8/8 b - -	b8h8 g5g6 g7h6 f3f4 e5f4	0	5	
+fjq20	8/p3k3/2p5/2R2K2/1P6/P6r/8/8 b - -	h3h5 f5f4 h5c5 b4c5 e7f6	0	5	r-defence,r-endgame
+fmCoR	8/8/4kp1p/p3r3/4RKP1/P6P/8/8 w - -	e4e5 f6e5 f4e4 e6f6 h3h4 a5a4 e4d5 h6h5 g4h5	0	5	r-quiet,r-endgame
+fQQCx	8/4k3/p3p2p/P1PrRp2/5P1P/2P2K2/8/8 b - -	d5e5 f4e5 e7d7 f3e3 d7c6 e3d4 c6b5 c5c6 b5c6	0	5	r-endgame
+FV4e9	R7/P7/8/6pp/3K2k1/6P1/4r3/8 b - -	e2e7 d4d5 g4g3 a8g8 e7a7	0	5	r-endgame
+G3g2x	8/8/4p3/3p1kp1/3P2R1/4P1K1/r4P2/8 b - -	a2e2 f2f3 e2e3 g3f2 e3e4 g4g1 e4d4	0	5	r-endgame,r-interference
+G5Jsu	8/8/p4r1p/R1P1Kp2/P1k5/6PP/8/8 b - -	f6c6 h3h4 h6h5 e5f5 c4b4	0	5	r-quiet,r-endgame
+GCMqR	8/5p2/4p2k/4P2p/5r2/5R1P/4KP2/8 b - -	f4f3 e2f3 h6g5 f3g3 h5h4 g3f3 g5f5	0	5	r-endgame
+ge83D	8/6pp/1r3k2/8/p5PP/P1R2K2/8/8 b - -	b6b3 c3e3 g7g5 h4h5 h7h6 f3e2 b3e3 e2e3 f6e5	0	5	r-quiet,r-defence,r-endgame
+GgdwO	2K5/4r1k1/6p1/6Pp/2R4P/8/8/8 w - -	c4c7 g7f8 c7e7 f8e7 c8c7 e7e6 c7d8	0	5	r-defence,r-endgame
+gIWbi	8/7p/6p1/3k1pP1/R1rp1P1P/5K2/P7/8 w - -	a4c4 d5c4 f3e2 c4c3 e2d1 d4d3 d1c1 c3b4 c1d2	0	5	r-endgame
+GiyH6	8/8/5k2/4R3/5Kp1/6P1/6r1/8 b - -	g2f2 f4e3 f6e5 e3f2 e5d4 f2e2 d4e4	0	5	r-deflection,r-defence,r-endgame
+glRna	8/R3KP2/8/6k1/4pr2/8/8/8 w - -	a7a1 f4f7 e7f7 g5f5 a1e1 f5e5 f7e7	0	5	r-quiet,r-defence,r-endgame
+gotxs	8/p5pp/5p2/3k4/3r1PP1/P2RK2P/8/8 b - -	d4d3 e3d3 g7g6 h3h4 f6f5	0	5	r-quiet,r-endgame
+gRK3V	3R4/8/p2r4/4kp2/1P2p1p1/1K2P1P1/5P2/8 w - -	d8d6 e5d6 b3a4 d6d5 b4b5 a6b5 a4b5	0	5	r-endgame
+GXibu	2r5/5p2/8/4P2p/2RK1pk1/8/6PP/8 b - -	c8c4 d4c4 h5h4 c4d5 h4h3 g2h3 g4h3 d5e4 h3g4	0	5	r-quiet,r-defence,r-endgame
+H8mYu	8/pp6/3K1rk1/1P5p/2P3p1/6P1/4RP2/8 w - -	e2e6 f6e6 d6e6 b7b6 e6d6 g6f5 d6d5	0	5	r-pin,r-defence,r-endgame
+hEop1	8/8/8/p7/Pp6/1P1KR3/2r3k1/8 b - -	c2c3 d3e4 c3e3 e4e3 g2f1 e3d2 f1f2	0	5	r-attack,r-defence,r-endgame
+HndhS	8/3k4/pRr4p/2PK2p1/8/6P1/7P/8 b - -	c6b6 c5b6 g5g4 d5c5 d7c8 c5c6 c8b8	0	5	r-quiet,r-defence,r-endgame
+hRWc2	8/1p6/2rk3p/1KR3p1/1P4P1/7P/8/8 w - -	c5c6 b7c6 b5b6 d6d7 b6b7	0	5	r-endgame
+hsDV5	8/8/6p1/p4pP1/1k1p1P2/1r1P4/1PKR4/8 w - -	d2e2 b4a4 e2e6 b3b6 e6f6	0	5	r-quiet,r-endgame
+hwYrv	8/8/6pp/5p2/2k1p2P/3rP1P1/3RKP2/8 w - -	d2d3 e4d3 e2d2 g6g5 f2f3 g5g4 f3g4 f5g4 h4h5	0	5	r-quiet,r-defence,r-endgame
+iaa5N	8/8/7p/3k1p2/5P2/4rRK1/7P/8 b - -	e3f3 g3f3 d5d4 f3g3 d4e4	0	5	r-endgame
+IDrf1	8/8/1pk5/8/r4R2/P4K2/8/8 b - -	a4f4 f3f4 c6d5 f4e3 d5c4	0	5	r-defence,r-endgame
+Ietcl	8/8/8/7p/3kp3/3r4/4K1PP/3R4 b - -	d3d1 e2d1 d4d3 g2g3 d3e3 d1e1 e3f3	0	5	r-endgame
+iOTRM	8/2p5/5k2/6p1/4K1Rp/5P1P/2r3P1/8 b - -	c2c4 e4d5 c4g4 h3g4 c7c5	0	5	r-defence,r-endgame
+iPosM	8/6k1/p5P1/3p4/3P4/1P6/r3RK2/8 b - -	a2e2 f2e2 g7g6 e2f3 g6g5 b3b4 g5f5	0	5	r-defence
+iTuCj	8/8/2p1kppp/p1p5/P1P1PKPP/1P3R2/5r2/8 b - -	f2f3 f4f3 e6e5 f3e3 h6h5 e3f3 h5g4	0	5	r-endgame
+ixHBX	8/8/1pp1pk1p/4r1p1/1PK1R1P1/3P1P1P/8/8 b - -	e5e4 f3e4 f6e5 c4c3 b6b5	0	5	r-defence,r-endgame
+Ixtaa	4rk2/p5p1/1p1p2p1/1PpP1p2/P1P1R3/5P1P/5PK1/8 w - -	e4e8 f8e8 g2g3 e8f7 g3h4 f7f6 f3f4 g6g5 f4g5	0	5	r-quiet,r-endgame
+J25Eo	4r3/ppp2k1p/8/4R3/1P2K1P1/2P5/P7/8 b - -	e8e5 e4e5 f7g6 e5f4 b7b5 g4g5 g6h5	0	5	r-quiet,r-endgame
+JKWVA	8/8/8/pk3rp1/2p3K1/5R2/PP5P/8 b - -	f5f3 g4f3 b5b4 f3e4 a5a4 e4d4 g5g4	0	5	r-quiet,r-defence,r-endgame
+JOmAZ	8/1p3r2/p2pk3/P4R2/5KP1/8/8/8 w - -	f5f7 e6f7 f4f5 f7e7 f5g6	0	5	r-defence,r-endgame
+JW4vo	8/R5qk/8/7p/8/7P/6P1/6K1 w - -	a7g7 h7g7 g1f2 g7f6 g2g3 f6e6 f2e2	0	5	r-quiet,r-defence
+k0sbG	8/pp6/4k3/6Rp/PP5P/2r2rRK/8/8 b - -	f3g3 g5g3 c3g3 h3g3 e6e5 g3f3 e5f5	0	5	r-defence,r-endgame
+k0uPB	8/6p1/4k3/6Pp/7P/4rRK1/8/8 b - -	e3f3 g3f3 e6e5 f3e3 e5f5	0	5	r-endgame
+K9Et8	8/7p/2pk2p1/p7/1rRK2P1/1P6/P6P/8 w - -	c4b4 c6c5 d4c4 a5b4 g4g5 d6c6 h2h3 c6d6 c4b5	0	5	r-quiet,r-endgame
+KhT6P	8/1pp5/4k2p/p3pRr1/2P1K1P1/P6P/1P6/8 b - -	g5f5 g4f5 e6f6 b2b4 a5a4	0	5	r-defence,r-endgame
+KWb8K	5r2/5P2/5R2/6p1/4k1P1/4p3/4K3/8 w - -	f6f5 e4d4 e2f3 d4d3 f5d5	0	5	r-endgame
+lenDD	8/3k4/p1r3p1/1pR2p1p/1P6/P4PPP/4K3/8 w - -	c5c6 d7c6 f3f4 c6d5 e2d3 a6a5 b4a5	0	5	r-quiet,r-endgame
+LhMbO	8/8/3Rrkp1/5p2/5P1K/7P/8/8 w - -	d6e6 f6e6 h4g5 e6f7 g5h6 f7f6 h3h4 f6f7 h6h7	0	5	r-quiet,r-endgame
+Li3BY	7k/R5r1/3p4/3P3K/8/8/8/8 w - -	a7g7 h8g7 h5g5 g7f7 g5f5	0	5	r-defence,r-endgame
+LjH29	8/7p/3k2p1/5p2/1pPK1P2/1r2R1PP/8/8 b - -	b3e3 d4e3 d6c5 e3d3 h7h6	0	5	r-defence,r-endgame
+LkFwt	8/pp2r3/2p2kpp/1PP1R3/P2PK2P/8/8/8 b - -	e7e5 d4e5 f6e6 a4a5 c6b5 a5a6 b7a6	0	5	r-endgame
+ly1tA	3R4/8/6r1/3p3k/3Pp2p/4P2K/8/8 w - -	d8d5 g6g5 d5c5 h5g6 h3h4 g5g2 c5e5	0	5	r-endgame
+lzFed	4r3/4P1R1/8/8/8/7p/5K1k/8 w - -	g7f7 e8b8 f7f8	0	5	r-quiet,r-endgame
+m3vK0	8/8/5p2/1p2k1p1/p1rRP1Pp/P1PK3P/8/8 w - -	d4c4 b5c4 d3e3	0	5	r-defence,r-endgame
+mb4TD	8/5p2/4rk2/7p/4RP1P/4K3/8/8 b - -	e6e4 e3e4 f6e6 f4f5 e6d6 e4d4 f7f6	0	5	r-defence,r-endgame
+MHlF8	8/1r3p2/k3p1p1/pR1pP1Pp/P2K1P1P/8/1P6/8 w - -	b5b7 a6b7 d4c5 b7a6 b2b3 a6a7 c5b5 d5d4 b5c4	0	5	r-quiet,r-endgame
+miqCZ	8/8/3r2p1/7p/3R1PkP/3K2P1/8/8 b - -	d6d4 d3d4 g4g3 d4e5 g3g4 e5e6 g4f4	0	5	r-endgame
+mlqjU	8/7p/6pk/5p2/7P/3K2P1/2R2P2/2r5 b - -	c1c2 d3c2 h6h5 c2d3 h5g4 d3e2 h7h6	0	5	r-defence,r-endgame
+mOFJv	8/8/8/p7/kbK5/4p3/8/6R1 w - -	g1a1 b4a3 a1a2 e3e2 a2e2 a3b4 e2a2	0	5	
+mRCbx	8/8/R3rk2/4p1pp/4K2P/6P1/8/8 w - -	a6e6 f6e6 h4g5 e6d6 e4f5 e5e4 f5e4 d6e6 e4f4	0	5	r-defence,r-endgame
+mSf1X	8/5p2/4p3/4P1pk/4Rr1P/5PK1/8/8 w - -	e4f4 g5f4 g3h3 h5h6 h3g4	0	5	r-endgame
+msUjx	8/8/2p2k2/5pr1/2PP1K1R/8/8/8 w - -	h4h6 g5g6 h6g6 f6g6 f4e5 f5f4 e5f4	0	5	r-endgame
+muxgx	8/6p1/4k2p/1p2r3/p3R2P/P1P2PK1/1P6/8 b - -	e5e4 f3e4 e6e5 g3f3 g7g6	0	5	r-defence,r-endgame
+MvYMs	8/p7/2pkp2p/R4r1P/1P6/P3P1K1/8/8 w - -	a5f5 e6f5 g3f4 d6e6 a3a4 a7a6 e3e4 f5e4 f4e4	0	5	r-quiet,r-endgame
+N9MF6	8/2p5/ppPpk3/3Rr1p1/PPPK1pP1/5P2/8/8 w - -	d5e5 d6e5 d4e4 e6d6 e4f5 a6a5 b4b5 e5e4 f5e4	0	5	r-quiet,r-endgame
+NAEHm	8/8/8/5pK1/4kN2/2r4N/8/8 b - -	c3f3 g5f6 f3f4	0	5	
+NJSJv	8/6pk/5r1p/3p4/3Pp3/1p2P2P/1P3RPK/8 w - -	f2f6 g7f6 h2g3 h7g7 g3g4 g7g6 g4f4	0	5	r-endgame
+NmvpE	6R1/6r1/5pk1/5p1p/5P2/5KPP/8/8 w - -	g8g7 g6g7 f3e3 g7f7 e3d4 f7e6 d4c5 e6d7 c5d5	0	5	r-defence,r-endgame
+NOmPh	8/5pk1/6p1/p1r1R3/P4PKP/8/8/8 b - -	c5e5 f4e5 g7h6 h4h5 g6h5 g4f5 h5h4	0	5	r-defence,r-endgame
+nSmfx	3k4/8/2K5/2P5/4R3/8/7p/7r w - -	e4e2 h1b1 e2h2	0	5	r-endgame
+ntdsh	8/1p1r3R/p1kP4/2P5/2K5/8/8/8 w - -	h7d7 c6d7 c4b4 d7c6 b4a5	0	5	r-endgame
+NWEqh	8/6p1/p6p/1P2kP1P/r5P1/R4K2/1n6/8 w - -	a3a4 b2a4 b5a6 a4b6 a6a7 b6a8 f3e3	0	5	r-defence,r-defender,r-advanced
+nXsBP	8/4k3/1R1r1p2/5Pp1/6K1/5P2/8/8 w - -	b6d6 e7d6 g4h5 d6d5 h5h6 d5d4 h6g7 d4e5 g7g6	0	5	r-endgame
+nYSzg	8/4k3/5rp1/6p1/8/5R1P/5KP1/8 w - -	f3f6 e7f6 f2f3 f6f5 f3g3	0	5	r-defence,r-endgame
+OobM3	8/8/8/5pp1/8/6Pk/2r1RP2/5K2 b - -	c2c1 e2e1 c1e1 f1e1 h3g2 f2f4 g5g4	0	5	r-defence,r-endgame
+oPxBX	8/5pk1/7p/7P/5PK1/6R1/8/6r1 b - -	g1g3 g4g3 g7f6 g3f3 f6f5	0	5	r-endgame
+oXtii	8/5pp1/4p1k1/4P1p1/3rR3/5KP1/5P1P/8 b - -	d4e4 f3e4 g5g4 e4f4 g6h5	0	5	r-quiet,r-defence,r-endgame
+P23xC	8/6p1/5p1p/7P/3rkPP1/5RK1/8/8 b - -	d4d3 f3d3 e4d3 g3f3 d3d4 f4f5 d4d3	0	5	r-defence,r-endgame
+pf2Mc	8/3R1rk1/7p/6pP/1p6/1P4K1/6P1/8 w - -	d7f7 g7f7 g3f3 f7e6 f3e4 e6f6 g2g3	0	5	r-defence,r-endgame
+pfhTp	8/8/8/1k1p4/1p4r1/1P6/P1RK4/8 b - -	g4g2 d2c1 g2c2 c1c2 b5c5 c2d3 c5c6	0	5	r-attack,r-defence,r-endgame
+PlSwv	7R/7r/6pk/5p2/5K2/4P3/5P2/8 w - -	h8h7 h6h7 f4e5	0	5	r-endgame
+ppZaY	1R6/1P6/8/6p1/2kp1p1p/1r3P1P/6P1/6K1 b - -	b3b1 g1h2 c4d3 b8g8 b1b7	0	5	r-endgame
+PWsA6	8/3r1k2/4R1p1/p2r2Pp/2K5/1P6/6P1/4R3 w - -	e6e7 d7e7 e1e7 f7e7 c4d5 h5h4 d5e5	0	5	r-defence,r-endgame
+q6Fxi	8/6pp/4k3/p3p3/1pPr3P/1P1R2P1/P3K3/8 w - -	d3d4 e5d4 e2d3 e6e5 g3g4 h7h6 h4h5	0	5	r-quiet,r-defence,r-endgame
+Qgk22	8/6p1/3k3p/8/rRKPp3/6P1/7P/8 b - -	a4b4 c4b4 d6d5 b4c3 h6h5 h2h3 g7g5 g3g4 h5h4	0	5	r-quiet,r-defence,r-endgame
+QgYcF	8/5p2/6p1/7p/5P1P/6P1/5K2/2krR3 b - -	d1e1 f2e1 f7f5 e1e2 c1c2	0	5	r-quiet,r-defence,r-endgame
+qhNa5	8/8/4rkp1/2K2p1p/5P1P/1R4P1/8/8 w - -	b3b6 e6b6 c5b6 f6f7 b6b7 f7e6 b7c6 e6e7 c6c7	0	5	r-defence,r-endgame
+QjIZf	8/7p/6p1/6P1/1R5r/P1k5/5K2/8 b - -	h4b4 a3b4 c3b4 f2f3 b4c5 f3e4 c5c4 e4e5 c4d3	0	5	r-defence,r-endgame
+QNnAw	8/1pk2pp1/p1rRp3/P1P1K3/1P3PP1/8/8/8 b - -	c6d6 c5d6 c7c6 d6d7 c6d7	0	5	r-endgame
+qOu0O	8/r3R3/k5K1/2p5/2p5/2P5/1P6/8 w - -	e7a7 a6a7 g6f5 a7a6 f5e6	0	5	r-defence,r-endgame
+qukJG	8/8/6R1/4kp1p/r6P/2P3K1/8/8 b - -	a4g4 g6g4 f5g4 g3f2 e5f4	0	5	r-defence,r-endgame
+R1gSm	8/8/2p5/1pkr2p1/3R3p/2PK3P/2P3P1/8 b - -	d5d4 c3d4 c5b4 c2c3 b4b3	0	5	r-endgame
+rAOD4	8/8/2p5/3pPk1r/3P1P2/4K2p/7R/8 b - -	h5h4 e5e6 f5e6 e3f3 e6f5	0	5	r-endgame
+Ro9Q0	8/8/R3p1k1/1p1bKp2/5Pp1/6P1/8/8 w - -	a6b6 d5c4 b6b7	0	5	
+rOKQX	8/8/3p1R2/p1pPp3/PpP3k1/1P5p/4K3/6q1 w - -	f6g6 g4f4 g6g1 h3h2 g1h1 f4g3 e2f1 e5e4 f1e2	0	5	r-skewer,r-defence,r-queenrook
+ruyXJ	8/8/1R2rk2/4p1pp/4K2P/6P1/8/8 w - -	b6e6 f6e6 h4g5 e6d6 e4f5 e5e4 f5e4 d6e6 e4f4	0	5	r-defence,r-endgame
+rYkp9	8/5p2/4p1p1/rk1pP1P1/3K3p/R6P/2P5/8 w - -	a3a5 b5a5 d4c5 a5a4 c2c4 d5d4 c5d4 a4b4 d4d3	0	5	r-defence,r-endgame
+Sirbk	8/8/8/p4p2/P1p2q1k/1PR4P/6K1/8 w - -	c3c4 h4g5 c4f4 g5f4 g2f2 f4e4 f2e2	0	5	r-pin,r-defence,r-queenrook
+SJWxJ	5r2/1p6/p7/2p1k1pp/2P1P3/1P3RKP/P4P2/8 b - -	f8f3 g3f3 e5d4 f3g2 d4e4	0	5	r-endgame
+SKBa5	8/8/p7/Pp1pk3/1P2pr2/2P1K2P/5R2/8 b - -	f4f2 e3f2 e5f4 f2g2 f4e3	0	5	r-defence,r-endgame
+sMy6E	8/2p5/3p4/3P1q2/1p2kp1P/5R2/P4R1K/8 w - -	f3f4 f5f4 f2f4 e4f4 h2h3 f4f5 h3g3 f5e5 h4h5	0	5	r-fork,r-defence,r-queenrook
+STA4R	4k3/8/5K2/5P2/8/8/6Rp/7r w - -	g2d2 h1a1 d2h2	0	5	r-endgame
+STgcd	8/4k3/p2r4/1p1R2p1/1P4P1/1P1K4/8/8 w - -	d5d6 e7d6 d3d4 d6e6 d4e4	0	5	r-defence,r-endgame
+sZyY3	8/8/8/1p2k2p/6rP/1P4RK/P7/8 b - -	g4g3 h3g3 b5b4 g3f3 e5f5	0	5	r-quiet,r-defence,r-endgame
+t2qmH	8/5p2/4k1p1/3pP1P1/3PrR2/8/5K2/8 w - -	f4e4 d5e4 f2e2 e6d5 e2e3	0	5	r-endgame
+TECTX	8/5k2/4rp2/7p/4RK1P/5P2/8/8 w - -	e4e6 f7e6 f4e4 f6f5 e4d4 e6d6 f3f4	0	5	r-defence,r-endgame
+U1m80	8/4R3/1p2r3/1p1k1p2/1Pp2K2/P1P5/5P2/8 w - -	e7e6 d5e6 f4g5 e6e5 f2f3	0	5	r-defence,r-endgame
+uAp3p	8/2p5/1p1p3k/pP1Pp2b/2P1Pr2/4K2Q/P7/8 b - -	f4f3 h3f3 h5f3 e3f3 h6h5 f3g3 a5a4	0	5	r-fork,r-defence
+UvGCM	8/1p3p2/2r1p1p1/kp1pP1Pp/3P3P/PPRKP3/8/8 b - -	c6c3 d3c3 b5b4 c3b2 b4a3 b2a3 a5b5	0	5	r-attraction,r-defence,r-endgame
+uVojE	8/5p2/6k1/1pr1P2p/1R2K2P/6P1/8/8 b - -	c5c4 b4c4 b5c4 e4d4 g6f5 d4c4 f5e4 g3g4 h5g4	0	5	r-endgame
+VMSof	8/8/5pp1/5k1p/7P/5KP1/3rRP2/8 b - -	d2e2 f3e2 f5g4 e2f1 g4f3 f1e1 f6f5 e1f1 f5f4	0	5	r-quiet,r-endgame
+vNc1t	8/5p2/8/4kPp1/6Pp/7P/r4R2/5K2 b - -	a2f2 f1f2 e5e4 f5f6 e4f4	0	5	r-endgame
+vOGSl	8/8/6p1/p3k1p1/P1rR2P1/2P1K2P/8/8 b - -	c4c3 d4d3 c3d3 e3d3 e5d5 d3c3 d5c5	0	5	r-attack,r-defence,r-endgame
+vP1pZ	8/6p1/5p2/p3pP1p/Pp1k4/1Pr1R2P/3K1PP1/8 w - -	e3c3 b4c3 d2c2 h5h4 f2f3 d4e3 c2c3	0	5	r-quiet,r-endgame
+vrood	8/8/4k2p/p2r2p1/P1R1K1P1/7P/8/8 w - -	c4c6 d5d6 c6d6 e6d6 e4d4 d6c6 d4c4	0	5	r-attack,r-defence,r-endgame
+VtpgY	8/3k4/7p/r3P1p1/4K1P1/1p6/1R5P/8 b - -	a5b5 e4f5 b5b6 e5e6 d7e7	0	5	r-quiet,r-defence,r-endgame
+VVIGD	1r6/1P6/8/8/1R3pk1/4p2p/4K2P/8 w - -	b4b5 g4h4 e2f3 e3e2 f3e2	0	5	r-quiet,r-endgame
+VwA0I	8/1p6/8/1R2pk2/P7/1r3PK1/8/8 b - -	b3b5 a4b5 e5e4 f3f4 b7b6	0	5	r-defence,r-endgame
+vwsI9	5r2/6k1/5R2/1p3Kp1/1P6/P7/8/8 w - -	f6f8 g7f8 f5g5 f8e7 g5f5 e7d6 f5f6 d6d5 f6e7	0	5	r-defence,r-endgame
+vz7pT	8/6p1/4k3/1p2rp2/pP3K1P/P2R4/5P2/8 w - -	d3e3 e5e3 f2e3 g7g6 e3e4 f5e4 f4e4	0	5	r-endgame
+Vzzke	5r2/7p/5k2/p6K/1p6/5pP1/PP6/5R2 w - -	f1f3 f6e7 f3f8 e7f8 h5h6 f8g8 b2b3	0	5	r-defence,r-endgame
+weaJY	8/5p2/p3k1p1/Rr4Kp/7P/P5P1/5P2/8 w - -	a5b5 a6b5 f2f4 e6e7 f4f5	0	5	r-quiet,r-endgame
+WgqrF	8/2R2p2/4p1k1/3p2r1/3P1KP1/4P3/8/8 w - -	c7e7 f7f6 e7e6 g6f7 e6e5 g5g8 e5d5	0	5	r-endgame,r-interference
+wkJwR	8/p7/4k2p/5p2/P4P2/4K3/2rR3P/8 b - -	c2d2 e3d2 e6d5 d2d3 h6h5	0	5	r-defence,r-endgame
+wQA0o	8/1p6/1p3k1p/8/3rRpKP/1P1P4/P7/8 b - -	d4e4 d3e4 f6e5 g4f3 b6b5 a2a4 b5b4 h4h5 b7b6	0	5	r-quiet,r-defence,r-endgame
+Ww0S4	8/6k1/5r2/4RbK1/4P3/8/8/8 w - -	e5e7 f6f7 e7f7 g7f7 g5f5 f7e7 f5e5	0	5	r-attack,r-defence
+wwZsd	8/8/4p1k1/3r4/5PKP/8/3p4/3R4 b - -	d5d3 h4h5 g6f6 g4h4 f6f5	0	5	r-quiet,r-defence,r-endgame
+xFwDa	8/1R6/4p1K1/4kr1p/7P/6P1/8/8 w - -	b7b5 e5e4 b5f5 e6f5 g6g5 e4f3 g5f5	0	5	r-endgame
+XgTqj	8/5k2/4r1p1/2K2p1p/5P1P/4R1P1/8/8 w - -	e3e6 f7e6 c5c6 e6e7 c6c7	0	5	r-defence,r-endgame
+XlCDk	6R1/6r1/7k/4p2p/5p1K/5P2/6P1/8 w - -	g8g7 h6g7 h4g5 h5h4 g5f5	0	5	r-endgame
+YaqNF	8/8/6p1/p5k1/1p4P1/1P6/P1r1RK1P/8 b - -	c2e2 f2e2 g5g4 e2f2 g4f4	0	5	r-endgame
+yb0Tr	8/8/7R/1p5p/1Pq3kP/6P1/5P1K/8 w - -	h6f6 c4e4 f2f3 e4f3 f6f3 g4f3 h2h3	0	5	r-fork,r-quiet,r-defence,r-queenrook
+yI2Y6	8/8/5p2/7p/5p2/4kB1P/4prP1/4R1K1 b - -	f2f3 g2f3 e3f3 h3h4 f6f5	0	5	r-defence
+yi354	8/8/1p1p4/1P6/2P1k3/R1K5/7r/8 b - -	h2h3 c3b4 h3a3 b4a3 e4e3	0	5	r-defence,r-endgame
+YvPpH	8/1p6/p1p5/P2p2k1/1P1Pp1pr/2P1K3/5PPR/8 w - -	h2h4 g5h4 e3f4 g4g3 f2f3 e4e3 f4e3	0	5	r-endgame
+yWBxi	8/8/7p/1r3kpP/1P2R3/4K3/8/8 b - -	b5e5 e4e5 f5e5 e3d3 e5d5 d3c3 d5e4 c3d2 e4d4	0	5	r-defence,r-endgame
+z1MO6	8/8/8/7p/3r2pP/2k3P1/4RK2/8 b - -	d4d2 f2e3 d2e2 e3e2 c3c2 e2e3 c2d1 e3f2 d1d2	0	5	r-defence,r-endgame
+zLr2T	8/2p5/1p3k2/p1rR2p1/P1P2pK1/1P3P2/6P1/8 b - -	c5d5 c4d5 f6g6 g2g3 f4g3 g4h3 g6f6	0	5	r-defence,r-endgame
+ZR6gp	8/8/1r4p1/1PK3Rp/k6P/8/8/8 b - -	b6b5 c5d4 b5g5 h4g5 a4b4	0	5	r-defence,r-endgame
+ZSsDO	8/6p1/8/7p/3pk3/4r1PP/2P1RK2/8 w - -	e2e3 d4e3 f2e2 e4d4 e2f3	0	5	r-endgame
+zvXig	8/8/k1p5/Pr6/K7/R7/8/8 b - -	b5a5 a4b3 a5a3 b3a3 a6a5 a3b3 a5b5 b3c3 b5c5	0	5	r-defence,r-endgame

@@ -1,16 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><clipPath id="c"><rect width="64" height="64" rx="16"/></clipPath></defs>
-  <g clip-path="url(#c)">
-    <rect width="64" height="64" fill="#111"/>
-    <g stroke="#fff" stroke-width="5" opacity=".9">
-      <path d="M-10 18 L22 -14"/><path d="M-10 34 L38 -14"/><path d="M-10 50 L54 -14"/>
-      <path d="M-10 66 L70 -14"/><path d="M6 82 L86 2"/><path d="M22 82 L86 18"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 184 184" color="#15141b">
+  <style>@media (prefers-color-scheme: dark) { :root { color: #fff } }</style>
+  <defs>
+    <path id="zr-solid" d="M20 20H166L132 55H20Z"/>
+    <!-- one bar of the Z with its zebra slashes cut out; the bottom bar is the same, turned round -->
+    <path id="zr-bar" fill-rule="evenodd" d="M20 20H166L132 55H20ZM38 20H50Q50 38 34 50Q42 34 38 20ZM62 55H74Q74 38 90 26Q84 40 62 55ZM100 20H112Q112 36 96 48Q104 34 100 20Z"/>
+    <path id="zr-body" d="M0-84C17-60 25-26 25 3C25 21 22 35 18 46H-18C-22 35-25 21-25 3C-25-26-17-60 0-84Z"/>
+    <path id="zr-fin" d="M22 4C34 14 40 30 39 54L17 42Z"/>
+    <path id="zr-fire" d="M-14 50H14C15 65 8 74 0 86C-8 74-15 65-14 50Z"/>
+    <clipPath id="zr-clip"><use href="#zr-body"/></clipPath>
+    <mask id="zr-gap" maskUnits="userSpaceOnUse" x="-4000" y="-200" width="8200" height="600">
+      <rect x="-4000" y="-200" width="8200" height="600" fill="#fff"/>
+      <g transform="translate(101 99) rotate(45)" stroke="#000" stroke-width="11" stroke-linejoin="round"><g class="gap">
+        <use href="#zr-body"/><use href="#zr-fin"/><use href="#zr-fin" transform="scale(-1 1)"/><use href="#zr-fire"/>
+      </g></g>
+    </mask>
+  </defs>
+  <!-- "solid" fills the slashes: at a small size they make the top bar look like a W. The big opening hides it. -->
+  <g class="bars" fill="currentColor" mask="url(#zr-gap)"><g class="bar"><use href="#zr-bar"/><use class="solid" href="#zr-solid"/></g><g transform="rotate(180 100 100)"><g class="bar"><use href="#zr-bar"/><use class="solid" href="#zr-solid"/></g></g></g>
+  <g transform="translate(101 99) rotate(45)"><g class="ship">
+    <g class="fire"><use href="#zr-fire" fill="#ff5a1f"/><path d="M-7 50H7C8 59 4 64 0 70C-4 64-8 59-7 50Z" fill="#ffc02e"/></g>
+    <g fill="#ff5a1f"><use href="#zr-fin"/><use href="#zr-fin" transform="scale(-1 1)"/></g>
+    <use href="#zr-body" fill="#fff"/>
+    <g clip-path="url(#zr-clip)" fill="#15141b">
+      <path d="M-30-90H30V-52Q0-42-30-52Z"/>
+      <path d="M30-41Q8-45-12-35Q8-37 30-31Z"/><path d="M-30 15Q-14 19-2 37Q-15 31-30 30Z"/>
+      <!-- the stripes in the middle make an upright R; the window is its hole -->
+      <path transform="rotate(-45) scale(.93)" d="M-18-27Q-6-24 4-25C15-25 20-18 20-9C20-2 16 4 9 6Q13 15 25 25Q8 22-2 7L-5 7Q-5 18-9 29Q-17 17-18-27Z"/>
     </g>
-    <g transform="rotate(45 32 32)">
-      <path d="M32 9c7 6 10 15 10 24v12H22V33c0-9 3-18 10-24z" fill="#ff5a1f" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="32" cy="27" r="4.5" fill="#fff" stroke="#111" stroke-width="2"/>
-      <path d="M22 37l-7 9h7zM42 37l7 9h-7z" fill="#ffb21f" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M26 46h12l-6 10z" fill="#ffd23f" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
-    </g>
-  </g>
+    <use href="#zr-body" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+    <circle transform="rotate(-45)" cx="3" cy="-9.5" r="5.5" fill="#ff5a1f" stroke="#fff" stroke-width="3.5"/>
+  </g></g>
 </svg>
