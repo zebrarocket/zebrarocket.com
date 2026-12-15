@@ -192,3 +192,10 @@ html:not(.js) .favourites, html:not(.js) .star, html:not(.js) .chevron { display
 .intro .top { position: relative; z-index: 21; background: none; }
 .fire { transform-origin: 0 50px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* "Coming soon" (data/site.cjs comingSoon): the home page is only the logo and a few lines. */
+.soon { max-width: 620px; margin: 0 auto; padding: clamp(32px, 9vh, 96px) 0 24px; text-align: center; }
+.soon .logo { margin: 0 auto 8px; width: clamp(120px, 34vw, 170px); height: auto; }
+.soon h1 { font-size: clamp(40px, 9vw, 64px); line-height: 1.05; margin: 12px 0 16px; letter-spacing: -.02em; }
+.soon h1::after { content: ""; display: block; width: 72px; height: 6px; margin: 18px auto 0; border-radius: 3px; background: var(--orange); }
+.soon p { margin: 10px 0; }
